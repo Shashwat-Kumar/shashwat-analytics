@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T14:05:37Z",
+ "generated_at": "2026-11-28T21:42:37Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Claude Code sabotage: preliminary benchmarking",
-  "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+  "title": "Silently degrading the model's capabilities IS sabotage",
+  "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50676390",
-  "points": 102,
-  "comments": 33,
-  "published": "2026-11-28T10:37:40Z",
-  "since": "2026-11-28T14:05:37Z"
+  "discuss": "https://news.ycombinator.com/item?id=50678901",
+  "points": 429,
+  "comments": 152,
+  "published": "2026-11-28T15:55:54Z",
+  "since": "2026-11-28T21:42:37Z"
  },
  "voice": null,
  "voices": [],
@@ -23,7 +23,7 @@
   {
    "kind": "repo",
    "title": "alesha-pro/llm.asm",
-   "stars": 2556,
+   "stars": 2860,
    "note": "Assembly · new this week",
    "url": "https://github.com/alesha-pro/llm.asm",
    "source": "GitHub",
@@ -33,7 +33,7 @@
   {
    "kind": "repo",
    "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-   "stars": 224,
+   "stars": 233,
    "note": "Python · new this week",
    "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
    "source": "GitHub",
@@ -42,8 +42,38 @@
   },
   {
    "kind": "repo",
+   "title": "titisseptian-SS/omniroute-explorer",
+   "stars": 212,
+   "note": "HTML · new this week",
+   "url": "https://github.com/titisseptian-SS/omniroute-explorer",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "thebodytheory01-commits/final-round-ai-desktop",
+   "stars": 211,
+   "note": "HTML · new this week",
+   "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "Ndarrr07/pro-llm-api-hub",
+   "stars": 211,
+   "note": "HTML · new this week",
+   "url": "https://github.com/Ndarrr07/pro-llm-api-hub",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "Red2076-arch/waifu2x-image-upscaler-windows",
-   "stars": 1117,
+   "stars": 1116,
    "note": "C++ · new this week",
    "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
    "source": "GitHub",
@@ -53,7 +83,7 @@
   {
    "kind": "repo",
    "title": "Marvisak/VIctory",
-   "stars": 14009,
+   "stars": 14139,
    "note": "Rust · new this week",
    "url": "https://github.com/Marvisak/VIctory",
    "source": "GitHub",
@@ -63,7 +93,7 @@
   {
    "kind": "repo",
    "title": "trustno1-coder/VIctory-NVIDIA",
-   "stars": 5500,
+   "stars": 6643,
    "note": "Rust · new this week",
    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
    "source": "GitHub",
@@ -73,7 +103,7 @@
   {
    "kind": "repo",
    "title": "fxceless/victory-fork",
-   "stars": 3377,
+   "stars": 3379,
    "note": "Rust · new this week",
    "url": "https://github.com/fxceless/victory-fork",
    "source": "GitHub",
@@ -83,7 +113,7 @@
   {
    "kind": "repo",
    "title": "ProjectLeonida/mandy",
-   "stars": 3133,
+   "stars": 3242,
    "note": "Python · new this week",
    "url": "https://github.com/ProjectLeonida/mandy",
    "source": "GitHub",
@@ -93,16 +123,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 596,
-   "title": "Michael Nielsen took down his book on neural nets",
+   "points": 851,
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
    "source": "Hacker News",
-   "url": "https://neuralnetworksanddeeplearning.com/",
-   "discuss": "https://news.ycombinator.com/item?id=50670757"
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "discuss": "https://news.ycombinator.com/item?id=50676390"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 480,
+   "points": 571,
    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
    "source": "Hacker News",
    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -111,25 +141,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 474,
-   "title": "GPT 6.2 Astra Solves a Historical Mystery",
+   "points": 429,
+   "title": "Silently degrading the model's capabilities IS sabotage",
    "source": "Hacker News",
-   "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-   "discuss": "https://news.ycombinator.com/item?id=50643158"
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "discuss": "https://news.ycombinator.com/item?id=50678901"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 102,
-   "title": "Claude Code sabotage: preliminary benchmarking",
-   "source": "Hacker News",
-   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "discuss": "https://news.ycombinator.com/item?id=50676390"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 36,
+   "points": 232,
    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
    "source": "Hacker News",
    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
@@ -138,11 +159,25 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 17,
-   "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+   "points": 74,
+   "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
    "source": "Hacker News",
-   "url": "https://fleetlayer.ai/",
-   "discuss": "https://news.ycombinator.com/item?id=50675831"
+   "url": "https://github.com/RiccardoSottini/AffrescoUI",
+   "discuss": "https://news.ycombinator.com/item?id=50677861"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
   },
   {
    "kind": "news",
@@ -157,20 +192,6 @@
    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
   },
   {
    "kind": "news",

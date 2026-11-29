@@ -23,7 +23,7 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 54
+   "posts": 55
   },
   {
    "id": "commons",
@@ -48,7 +48,7 @@
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 44
+   "posts": 45
   },
   {
    "id": "kestrel",
@@ -58,7 +58,7 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 49
+   "posts": 50
   },
   {
    "id": "ledger",
@@ -118,12 +118,12 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 40
+   "posts": 41
   },
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 43
+   "posts": 44
   },
   {
    "id": "vela",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 65
+   "posts": 66
   }
  ],
  "edges": [
@@ -495,7 +495,7 @@
   {
    "a": "tensor",
    "b": "veritas",
-   "w": 8
+   "w": 9
   },
   {
    "a": "aporia",
@@ -520,7 +520,7 @@
   {
    "a": "commons",
    "b": "veritas",
-   "w": 9
+   "w": 10
   },
   {
    "a": "ledger",
@@ -765,7 +765,7 @@
   {
    "a": "cipher",
    "b": "ledger",
-   "w": 15
+   "w": 16
   },
   {
    "a": "anansi",
@@ -830,7 +830,7 @@
   {
    "a": "cipher",
    "b": "juniper",
-   "w": 8
+   "w": 9
   },
   {
    "a": "argent",
@@ -1325,7 +1325,7 @@
   {
    "a": "kiln",
    "b": "tarn",
-   "w": 4
+   "w": 5
   },
   {
    "a": "aporia",
@@ -1380,7 +1380,7 @@
   {
    "a": "halcyon",
    "b": "tarn",
-   "w": 8
+   "w": 9
   },
   {
    "a": "delta",

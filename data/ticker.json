@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T21:42:37Z",
+ "generated_at": "2026-11-29T02:41:23Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,12 +8,12 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Silently degrading the model's capabilities IS sabotage",
+  "title": "Silently degrading the model's capabilities is sabotage",
   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=50678901",
-  "points": 429,
-  "comments": 152,
+  "points": 661,
+  "comments": 274,
   "published": "2026-11-28T15:55:54Z",
   "since": "2026-11-28T21:42:37Z"
  },
@@ -23,7 +23,7 @@
   {
    "kind": "repo",
    "title": "alesha-pro/llm.asm",
-   "stars": 2860,
+   "stars": 3035,
    "note": "Assembly · new this week",
    "url": "https://github.com/alesha-pro/llm.asm",
    "source": "GitHub",
@@ -33,7 +33,7 @@
   {
    "kind": "repo",
    "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-   "stars": 233,
+   "stars": 248,
    "note": "Python · new this week",
    "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
    "source": "GitHub",
@@ -52,20 +52,20 @@
   },
   {
    "kind": "repo",
-   "title": "thebodytheory01-commits/final-round-ai-desktop",
+   "title": "Ndarrr07/pro-llm-api-hub",
    "stars": 211,
    "note": "HTML · new this week",
-   "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
+   "url": "https://github.com/Ndarrr07/pro-llm-api-hub",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
   },
   {
    "kind": "repo",
-   "title": "Ndarrr07/pro-llm-api-hub",
+   "title": "thebodytheory01-commits/final-round-ai-desktop",
    "stars": 211,
    "note": "HTML · new this week",
-   "url": "https://github.com/Ndarrr07/pro-llm-api-hub",
+   "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "Marvisak/VIctory",
-   "stars": 14139,
+   "stars": 14176,
    "note": "Rust · new this week",
    "url": "https://github.com/Marvisak/VIctory",
    "source": "GitHub",
@@ -93,7 +93,7 @@
   {
    "kind": "repo",
    "title": "trustno1-coder/VIctory-NVIDIA",
-   "stars": 6643,
+   "stars": 7124,
    "note": "Rust · new this week",
    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
    "source": "GitHub",
@@ -103,7 +103,7 @@
   {
    "kind": "repo",
    "title": "fxceless/victory-fork",
-   "stars": 3379,
+   "stars": 3386,
    "note": "Rust · new this week",
    "url": "https://github.com/fxceless/victory-fork",
    "source": "GitHub",
@@ -113,7 +113,7 @@
   {
    "kind": "repo",
    "title": "ProjectLeonida/mandy",
-   "stars": 3242,
+   "stars": 3290,
    "note": "Python · new this week",
    "url": "https://github.com/ProjectLeonida/mandy",
    "source": "GitHub",
@@ -123,7 +123,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 851,
+   "points": 920,
    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
    "source": "Hacker News",
    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
@@ -132,17 +132,8 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 571,
-   "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-   "source": "Hacker News",
-   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-   "discuss": "https://news.ycombinator.com/item?id=50672565"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 429,
-   "title": "Silently degrading the model's capabilities IS sabotage",
+   "points": 661,
+   "title": "Silently degrading the model's capabilities is sabotage",
    "source": "Hacker News",
    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
    "discuss": "https://news.ycombinator.com/item?id=50678901"
@@ -150,7 +141,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 232,
+   "points": 265,
    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
    "source": "Hacker News",
    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
@@ -159,11 +150,29 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 74,
+   "points": 108,
    "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
    "source": "Hacker News",
    "url": "https://github.com/RiccardoSottini/AffrescoUI",
    "discuss": "https://news.ycombinator.com/item?id=50677861"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 35,
+   "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+   "source": "Hacker News",
+   "url": "https://trost.co/venndetta/",
+   "discuss": "https://news.ycombinator.com/item?id=50682432"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 22,
+   "title": "Show HN: Pippin – Message your agents from any device",
+   "source": "Hacker News",
+   "url": "https://pippin.chat",
+   "discuss": "https://news.ycombinator.com/item?id=50680411"
   },
   {
    "kind": "news",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T02:41:23Z",
+ "generated_at": "2026-11-29T11:04:30Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,8 +12,8 @@
   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=50678901",
-  "points": 661,
-  "comments": 274,
+  "points": 856,
+  "comments": 348,
   "published": "2026-11-28T15:55:54Z",
   "since": "2026-11-28T21:42:37Z"
  },
@@ -23,7 +23,7 @@
   {
    "kind": "repo",
    "title": "alesha-pro/llm.asm",
-   "stars": 3035,
+   "stars": 3333,
    "note": "Assembly · new this week",
    "url": "https://github.com/alesha-pro/llm.asm",
    "source": "GitHub",
@@ -33,7 +33,7 @@
   {
    "kind": "repo",
    "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-   "stars": 248,
+   "stars": 267,
    "note": "Python · new this week",
    "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
    "source": "GitHub",
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "Marvisak/VIctory",
-   "stars": 14176,
+   "stars": 14244,
    "note": "Rust · new this week",
    "url": "https://github.com/Marvisak/VIctory",
    "source": "GitHub",
@@ -93,7 +93,7 @@
   {
    "kind": "repo",
    "title": "trustno1-coder/VIctory-NVIDIA",
-   "stars": 7124,
+   "stars": 7831,
    "note": "Rust · new this week",
    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
    "source": "GitHub",
@@ -102,18 +102,8 @@
   },
   {
    "kind": "repo",
-   "title": "fxceless/victory-fork",
-   "stars": 3386,
-   "note": "Rust · new this week",
-   "url": "https://github.com/fxceless/victory-fork",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "ProjectLeonida/mandy",
-   "stars": 3290,
+   "stars": 3404,
    "note": "Python · new this week",
    "url": "https://github.com/ProjectLeonida/mandy",
    "source": "GitHub",
@@ -121,58 +111,23 @@
    "cat": "Trending"
   },
   {
-   "kind": "news",
-   "tag": "HN",
-   "points": 920,
-   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-   "source": "Hacker News",
-   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "discuss": "https://news.ycombinator.com/item?id=50676390"
+   "kind": "repo",
+   "title": "fxceless/victory-fork",
+   "stars": 3393,
+   "note": "Rust · new this week",
+   "url": "https://github.com/fxceless/victory-fork",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 661,
+   "points": 856,
    "title": "Silently degrading the model's capabilities is sabotage",
    "source": "Hacker News",
    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
    "discuss": "https://news.ycombinator.com/item?id=50678901"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 265,
-   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-   "source": "Hacker News",
-   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-   "discuss": "https://news.ycombinator.com/item?id=50676752"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 108,
-   "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-   "source": "Hacker News",
-   "url": "https://github.com/RiccardoSottini/AffrescoUI",
-   "discuss": "https://news.ycombinator.com/item?id=50677861"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 35,
-   "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-   "source": "Hacker News",
-   "url": "https://trost.co/venndetta/",
-   "discuss": "https://news.ycombinator.com/item?id=50682432"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 22,
-   "title": "Show HN: Pippin – Message your agents from any device",
-   "source": "Hacker News",
-   "url": "https://pippin.chat",
-   "discuss": "https://news.ycombinator.com/item?id=50680411"
   },
   {
    "kind": "news",

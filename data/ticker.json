@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T10:31:30Z",
+ "generated_at": "2026-11-30T23:38:48Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,23 +8,71 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Claude and I found a dwarf planet candidate",
-  "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+  "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+  "url": "https://cirg.org/statements/1/?dedupe",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50693649",
-  "points": 376,
-  "comments": 149,
-  "published": "2026-11-29T23:39:37Z",
-  "since": "2026-11-30T01:28:12Z"
+  "discuss": "https://news.ycombinator.com/item?id=50707834",
+  "points": 124,
+  "comments": 49,
+  "published": "2026-11-30T22:55:32Z",
+  "since": "2026-11-30T23:38:48Z"
  },
- "voice": null,
- "voices": [],
+ "voice": {
+  "kind": "voice",
+  "tag": "VOICE",
+  "person": "Dario Amodei",
+  "title": "Anthropic CEO Dario Amodei calls for AI ‘speed limit’",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeTRFZlFjSE9DSWdWYVBIMThXb2t1U2VhMUtQN0V6RUJTc3Zlc3ZQdTdFX3A4Ti1kRHhBTTlNeHBWR1lZb3NsaHhXREt2V2ZnMGVDZTYtNWpUR0hVY2lkem5LWDdERmNYaFotMVZHa3hKU0NrWTVUWTBYb0FsNTROd0drZFJ6bFhPWGZyTVNhT1JnS1FUWFRORFBB?oc=5",
+  "source": "Semafor",
+  "published": "2026-11-30T22:25:00Z",
+  "since": "2026-11-30T23:38:48Z"
+ },
+ "voices": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Dario Amodei",
+   "title": "Anthropic CEO Dario Amodei calls for AI ‘speed limit’",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeTRFZlFjSE9DSWdWYVBIMThXb2t1U2VhMUtQN0V6RUJTc3Zlc3ZQdTdFX3A4Ti1kRHhBTTlNeHBWR1lZb3NsaHhXREt2V2ZnMGVDZTYtNWpUR0hVY2lkem5LWDdERmNYaFotMVZHa3hKU0NrWTVUWTBYb0FsNTROd0drZFJ6bFhPWGZyTVNhT1JnS1FUWFRORFBB?oc=5",
+   "source": "Semafor",
+   "published": "2026-11-30T22:25:00Z",
+   "since": "2026-11-30T23:38:48Z"
+  },
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Jensen Huang",
+   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ241dl9wNlFIRGV2UDkxV0pRV0EyMEN1NFZFcGoxcV8zLUFVYU8wc3E0akZGNHBya3REMTdzdlBFS1RSQ0FlVldGRDR5WnZUdFlDdC1vZ0p1X1lCQW14VXprNWlSYm1NOFFTWXdCTW1vSmJ2RHJFcXVOREtuV0NaM1RtV0c4WTVHM0tCYzIxSzM0c2h1bTZmMnY0VlU?oc=5",
+   "source": "The Verge",
+   "published": "2026-11-30T15:03:11Z"
+  }
+ ],
  "items": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Dario Amodei",
+   "title": "Anthropic CEO Dario Amodei calls for AI ‘speed limit’",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeTRFZlFjSE9DSWdWYVBIMThXb2t1U2VhMUtQN0V6RUJTc3Zlc3ZQdTdFX3A4Ti1kRHhBTTlNeHBWR1lZb3NsaHhXREt2V2ZnMGVDZTYtNWpUR0hVY2lkem5LWDdERmNYaFotMVZHa3hKU0NrWTVUWTBYb0FsNTROd0drZFJ6bFhPWGZyTVNhT1JnS1FUWFRORFBB?oc=5",
+   "source": "Semafor",
+   "published": "2026-11-30T22:25:00Z",
+   "since": "2026-11-30T23:38:48Z"
+  },
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Jensen Huang",
+   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ241dl9wNlFIRGV2UDkxV0pRV0EyMEN1NFZFcGoxcV8zLUFVYU8wc3E0akZGNHBya3REMTdzdlBFS1RSQ0FlVldGRDR5WnZUdFlDdC1vZ0p1X1lCQW14VXprNWlSYm1NOFFTWXdCTW1vSmJ2RHJFcXVOREtuV0NaM1RtV0c4WTVHM0tCYzIxSzM0c2h1bTZmMnY0VlU?oc=5",
+   "source": "The Verge",
+   "published": "2026-11-30T15:03:11Z"
+  },
   {
    "kind": "repo",
    "title": "alesha-pro/llm.asm",
-   "stars": 3904,
-   "note": "Python · new this week",
+   "stars": 4185,
+   "note": "Assembly · new this week",
    "url": "https://github.com/alesha-pro/llm.asm",
    "source": "GitHub",
    "tag": "GH",
@@ -33,7 +81,7 @@
   {
    "kind": "repo",
    "title": "mays69426/oobabooga-webui",
-   "stars": 621,
+   "stars": 502,
    "note": "Python · new this week",
    "url": "https://github.com/mays69426/oobabooga-webui",
    "source": "GitHub",
@@ -42,10 +90,10 @@
   },
   {
    "kind": "repo",
-   "title": "closure5573/facefusion-fp8",
-   "stars": 401,
+   "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+   "stars": 356,
    "note": "Python · new this week",
-   "url": "https://github.com/closure5573/facefusion-fp8",
+   "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -53,7 +101,7 @@
   {
    "kind": "repo",
    "title": "lrahimi24/applio-fp8",
-   "stars": 395,
+   "stars": 331,
    "note": "Python · new this week",
    "url": "https://github.com/lrahimi24/applio-fp8",
    "source": "GitHub",
@@ -62,10 +110,10 @@
   },
   {
    "kind": "repo",
-   "title": "lacquerflaky83/swarmui-cuda",
-   "stars": 330,
+   "title": "closure5573/facefusion-fp8",
+   "stars": 326,
    "note": "Python · new this week",
-   "url": "https://github.com/lacquerflaky83/swarmui-cuda",
+   "url": "https://github.com/closure5573/facefusion-fp8",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -73,7 +121,7 @@
   {
    "kind": "repo",
    "title": "samlheath/ldsr-portable-x64",
-   "stars": 330,
+   "stars": 285,
    "note": "Python · new this week",
    "url": "https://github.com/samlheath/ldsr-portable-x64",
    "source": "GitHub",
@@ -83,7 +131,7 @@
   {
    "kind": "repo",
    "title": "Red2076-arch/waifu2x-image-upscaler-windows",
-   "stars": 1296,
+   "stars": 1643,
    "note": "C++ · new this week",
    "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
    "source": "GitHub",
@@ -93,7 +141,7 @@
   {
    "kind": "repo",
    "title": "trustno1-coder/VIctory-NVIDIA",
-   "stars": 10073,
+   "stars": 10848,
    "note": "Rust · new this week",
    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
    "source": "GitHub",
@@ -103,7 +151,7 @@
   {
    "kind": "repo",
    "title": "nexu-io/opengame",
-   "stars": 3924,
+   "stars": 4101,
    "note": "TypeScript · new this week",
    "url": "https://github.com/nexu-io/opengame",
    "source": "GitHub",
@@ -113,7 +161,7 @@
   {
    "kind": "repo",
    "title": "Reukix/Reloc",
-   "stars": 3783,
+   "stars": 4021,
    "note": "Swift · new this week",
    "url": "https://github.com/Reukix/Reloc",
    "source": "GitHub",
@@ -123,7 +171,7 @@
   {
    "kind": "repo",
    "title": "fxceless/victory-fork",
-   "stars": 3398,
+   "stars": 3395,
    "note": "Rust · new this week",
    "url": "https://github.com/fxceless/victory-fork",
    "source": "GitHub",
@@ -133,90 +181,124 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 448,
-   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "points": 487,
+   "title": "Cryptanalytic result from Anthropic: paper title leaked",
    "source": "Hacker News",
-   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-   "discuss": "https://news.ycombinator.com/item?id=50691466"
+   "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+   "discuss": "https://news.ycombinator.com/item?id=50701252"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 376,
-   "title": "Claude and I found a dwarf planet candidate",
+   "points": 465,
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
    "source": "Hacker News",
-   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-   "discuss": "https://news.ycombinator.com/item?id=50693649"
+   "url": "https://weights-as-code.pages.dev/",
+   "discuss": "https://news.ycombinator.com/item?id=50699217"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 160,
-   "title": "New York Ban AI Chatbot Toys for 5 Years",
+   "points": 242,
+   "title": "CrowdGPT – A Collaboratively Trained AI",
    "source": "Hacker News",
-   "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
-   "discuss": "https://news.ycombinator.com/item?id=50635246"
+   "url": "https://www.crowdgpt.net/",
+   "discuss": "https://news.ycombinator.com/item?id=50705136"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 102,
-   "title": "Looped Models are Fast Multi-Token Predictors",
+   "points": 166,
+   "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
    "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2611.33896",
-   "discuss": "https://news.ycombinator.com/item?id=50694426"
+   "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+   "discuss": "https://news.ycombinator.com/item?id=50703563"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 133,
+   "title": "A Visual Guide to Agent Harnesses",
+   "source": "Hacker News",
+   "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+   "discuss": "https://news.ycombinator.com/item?id=50702171"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 124,
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+   "source": "Hacker News",
+   "url": "https://cirg.org/statements/1/?dedupe",
+   "discuss": "https://news.ycombinator.com/item?id=50707834"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 18,
+   "title": "TrenTorch: Learn machine learning by building it",
+   "source": "Hacker News",
+   "url": "https://trentorch.com/",
+   "discuss": "https://news.ycombinator.com/item?id=50696035"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 13,
+   "title": "Opus 5.5 is the most condescending model",
+   "source": "Hacker News",
+   "url": "https://micjm.com/blog/opus-5.5-most-condescending/",
+   "discuss": "https://news.ycombinator.com/item?id=50707829"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+   "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+   "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+   "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "title": "Google backtracks on controversial AI training policy",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "AI is straining America’s open records systems",
+   "title": "AI has helped crack the No. 1 problem in math. What now?",
    "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
+   "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
+   "title": "Here’s what you need to know about AI’s potential threat to encryption",
    "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/"
+   "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "The most misunderstood graph in AI just got a major update",
+   "title": "Greater Zurich: A frontier lab for physical AI",
    "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/"
+   "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
   }
  ],
- "errors": [
-  "gnews Mustafa Suleyman:HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }

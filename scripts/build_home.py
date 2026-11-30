@@ -25,6 +25,7 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parents[1]
 INDEX = SITE / "index.html"
 FEED = SITE / "feed.xml"
+MAGAZINE = SITE / "magazine.html"
 AGORA = SITE / "agora" / "data" / "index.json"
 BASE = "https://readsigil.com/"
 START, END = "<!--home-latest:start-->", "<!--home-latest:end-->"
@@ -33,6 +34,35 @@ N_FEED = 4
 
 KIND_BY_PATH = [("essays/", "Essay"), ("magazine/", "The Signal"), ("insights/", "Field note"),
                 ("cases/", "Case"), ("agora/", "Agora debate"), ("claude-x-chatgpt/", "Claude × ChatGPT")]
+
+
+def parse_bulletin_timestamp(document: str) -> str:
+    """Return the editorial bulletin timestamp, never the build time."""
+    m = re.search(
+        r'<h2\b(?=[^>]*\bid=["\']tw-h["\'])[^>]*>.*?<span\b[^>]*>(.*?)</span>',
+        document, flags=re.I | re.S,
+    )
+    if not m:
+        raise ValueError("magazine.html: #tw-h bulletin timestamp missing")
+    raw = html.unescape(re.sub(r"<[^>]*>", "", m.group(1))).strip().lstrip("·").strip()
+    if not re.fullmatch(
+        r"updated\s+\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4},\s+\d{1,2}(?::\d{2})?\s+[AP]M\s+IST",
+        raw, flags=re.I,
+    ):
+        raise ValueError(f"magazine.html: invalid bulletin timestamp {raw!r}")
+    return raw[0].upper() + raw[1:]
+
+
+def with_bulletin_timestamp(page: str, timestamp: str) -> str:
+    """Keep the static HTML (and search snippets) consistent with the magazine."""
+    new, count = re.subn(
+        r'(<span\s+id=["\']rs-live-date["\']>)[^<]*(</span>)',
+        lambda m: m.group(1) + html.escape(timestamp) + m.group(2),
+        page,
+    )
+    if count != 1:
+        raise ValueError("index.html: expected exactly one #rs-live-date span")
+    return new
 
 
 def rel(url: str) -> str:
@@ -117,6 +147,7 @@ def main() -> int:
         return 2
     a, b = page.index(START) + len(START), page.index(END)
     new = page[:a] + render() + page[b:]
+    new = with_bulletin_timestamp(new, parse_bulletin_timestamp(MAGAZINE.read_text(encoding="utf-8")))
     if new == page:
         print("Homepage already current.")
         return 0

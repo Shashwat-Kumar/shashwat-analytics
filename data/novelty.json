@@ -1,7 +1,18 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "note": "Free, limited-shelf-life items. Expiry dates are real; downloads come down when an item expires. No prices, no checkout, no counts.",
   "items": [
+    {
+      "id": "cyber-week-agent-order-debrief",
+      "name": "The Cyber Week Agent-Order Debrief",
+      "type": "Free debrief template, agenda and prompts (Markdown)",
+      "added": "2026-11-30",
+      "available_until": "2026-12-06T23:59:00+05:30",
+      "available_until_label": "Sunday 6 December 2026, 11:59 PM IST",
+      "hook": "Peak-end rule (teams remember the weekend by its worst moment and its ending, so the quiet signal gets missed) plus hindsight bias (write down what you expected before hearing anyone else) and urgency tied to a real window (the week after Black Friday 27 November to Cyber Monday 30 November, while logs and memories are fresh); the pack comes down after 6 December.",
+      "asset": "novelty/cyber-week-agent-order-debrief.md",
+      "status": "live"
+    },
     {
       "id": "know-your-agent-mandate-card",
       "name": "The Know-Your-Agent Mandate Card",
@@ -10,9 +21,9 @@
       "available_until": "2026-11-29T23:59:00+05:30",
       "available_until_label": "Sunday 29 November 2026, 11:59 PM IST",
       "hook": "Endowment effect (you write your own agent's mandate, so you own and keep its limits) plus loss aversion (a shared login hands an agent everything, with no mandate) and novelty bias (the 'know your agent' idea announced by MAS on 19 November 2026, with AXS opening 800+ Singapore billers to AI agents on 18 November); a snapshot of one week's news, so the tool and card come down after 29 November.",
-      "asset": "novelty/know-your-agent-mandate-card.md",
-      "tool": "novelty/know-your-agent-mandate-card.js",
-      "status": "live"
+      "asset": null,
+      "tool": null,
+      "status": "expired"
     },
     {
       "id": "peak-weekend-agent-order-watch-card",
@@ -22,8 +33,8 @@
       "available_until": "2026-11-28T23:59:00+05:30",
       "available_until_label": "Saturday 28 November 2026, 11:59 PM IST",
       "hook": "Pre-commitment (decide tripwires and owners before the weekend, not at 2 AM) plus urgency tied to a real window (Black Friday 27 November to Cyber Monday 30 November) and loss aversion (improvised decisions by whoever is on call); the card comes down after 28 November.",
-      "asset": "novelty/peak-weekend-agent-order-watch-card.md",
-      "status": "live"
+      "asset": null,
+      "status": "expired"
     },
     {
       "id": "fraud-week-ai-paperwork-drill",

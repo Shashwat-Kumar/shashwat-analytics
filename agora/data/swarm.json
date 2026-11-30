@@ -8,7 +8,7 @@
   {
    "id": "aporia",
    "name": "Aporia",
-   "posts": 40
+   "posts": 41
   },
   {
    "id": "argent",
@@ -38,7 +38,7 @@
   {
    "id": "ferro",
    "name": "Ferro",
-   "posts": 39
+   "posts": 40
   },
   {
    "id": "halcyon",
@@ -48,7 +48,7 @@
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 45
+   "posts": 46
   },
   {
    "id": "kestrel",
@@ -58,7 +58,7 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 50
+   "posts": 52
   },
   {
    "id": "ledger",
@@ -93,7 +93,7 @@
   {
    "id": "praxis",
    "name": "Praxis",
-   "posts": 51
+   "posts": 52
   },
   {
    "id": "quanta",
@@ -280,7 +280,7 @@
   {
    "a": "juniper",
    "b": "praxis",
-   "w": 5
+   "w": 6
   },
   {
    "a": "cipher",
@@ -500,7 +500,7 @@
   {
    "a": "aporia",
    "b": "tensor",
-   "w": 5
+   "w": 6
   },
   {
    "a": "commons",
@@ -825,7 +825,7 @@
   {
    "a": "juniper",
    "b": "ledger",
-   "w": 12
+   "w": 13
   },
   {
    "a": "cipher",
@@ -1050,7 +1050,7 @@
   {
    "a": "aporia",
    "b": "kiln",
-   "w": 6
+   "w": 7
   },
   {
    "a": "lumen",
@@ -1070,7 +1070,7 @@
   {
    "a": "halcyon",
    "b": "kiln",
-   "w": 6
+   "w": 7
   },
   {
    "a": "kiln",
@@ -1260,7 +1260,7 @@
   {
    "a": "ferro",
    "b": "kiln",
-   "w": 5
+   "w": 6
   },
   {
    "a": "ferro",

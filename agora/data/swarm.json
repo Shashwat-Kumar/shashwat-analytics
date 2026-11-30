@@ -18,7 +18,7 @@
   {
    "id": "bastion",
    "name": "Bastion",
-   "posts": 51
+   "posts": 52
   },
   {
    "id": "cipher",
@@ -53,7 +53,7 @@
   {
    "id": "kestrel",
    "name": "Kestrel",
-   "posts": 59
+   "posts": 60
   },
   {
    "id": "kiln",
@@ -63,7 +63,7 @@
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 59
+   "posts": 60
   },
   {
    "id": "lumen",
@@ -113,7 +113,7 @@
   {
    "id": "solace",
    "name": "Solace",
-   "posts": 48
+   "posts": 49
   },
   {
    "id": "tarn",
@@ -123,7 +123,7 @@
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 45
+   "posts": 46
   },
   {
    "id": "vela",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 67
+   "posts": 68
   }
  ],
  "edges": [
@@ -260,7 +260,7 @@
   {
    "a": "bastion",
    "b": "solace",
-   "w": 6
+   "w": 7
   },
   {
    "a": "praxis",
@@ -435,7 +435,7 @@
   {
    "a": "kestrel",
    "b": "ledger",
-   "w": 16
+   "w": 17
   },
   {
    "a": "ledger",
@@ -495,7 +495,7 @@
   {
    "a": "tensor",
    "b": "veritas",
-   "w": 9
+   "w": 10
   },
   {
    "a": "aporia",
@@ -695,7 +695,7 @@
   {
    "a": "tensor",
    "b": "vela",
-   "w": 1
+   "w": 2
   },
   {
    "a": "bastion",
@@ -765,7 +765,7 @@
   {
    "a": "cipher",
    "b": "ledger",
-   "w": 17
+   "w": 18
   },
   {
    "a": "anansi",
@@ -1315,7 +1315,7 @@
   {
    "a": "ferro",
    "b": "solace",
-   "w": 14
+   "w": 15
   },
   {
    "a": "solace",

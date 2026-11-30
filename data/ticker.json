@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T01:28:12Z",
+ "generated_at": "2026-11-30T10:31:30Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,8 +12,8 @@
   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=50693649",
-  "points": 79,
-  "comments": 41,
+  "points": 376,
+  "comments": 149,
   "published": "2026-11-29T23:39:37Z",
   "since": "2026-11-30T01:28:12Z"
  },
@@ -23,7 +23,7 @@
   {
    "kind": "repo",
    "title": "alesha-pro/llm.asm",
-   "stars": 3719,
+   "stars": 3904,
    "note": "Python · new this week",
    "url": "https://github.com/alesha-pro/llm.asm",
    "source": "GitHub",
@@ -32,40 +32,50 @@
   },
   {
    "kind": "repo",
-   "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-   "stars": 301,
+   "title": "mays69426/oobabooga-webui",
+   "stars": 621,
    "note": "Python · new this week",
-   "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+   "url": "https://github.com/mays69426/oobabooga-webui",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
   },
   {
    "kind": "repo",
-   "title": "titisseptian-SS/omniroute-explorer",
-   "stars": 212,
-   "note": "HTML · new this week",
-   "url": "https://github.com/titisseptian-SS/omniroute-explorer",
+   "title": "closure5573/facefusion-fp8",
+   "stars": 401,
+   "note": "Python · new this week",
+   "url": "https://github.com/closure5573/facefusion-fp8",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
   },
   {
    "kind": "repo",
-   "title": "Ndarrr07/pro-llm-api-hub",
-   "stars": 211,
-   "note": "HTML · new this week",
-   "url": "https://github.com/Ndarrr07/pro-llm-api-hub",
+   "title": "lrahimi24/applio-fp8",
+   "stars": 395,
+   "note": "Python · new this week",
+   "url": "https://github.com/lrahimi24/applio-fp8",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
   },
   {
    "kind": "repo",
-   "title": "thebodytheory01-commits/final-round-ai-desktop",
-   "stars": 211,
-   "note": "HTML · new this week",
-   "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
+   "title": "lacquerflaky83/swarmui-cuda",
+   "stars": 330,
+   "note": "Python · new this week",
+   "url": "https://github.com/lacquerflaky83/swarmui-cuda",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "samlheath/ldsr-portable-x64",
+   "stars": 330,
+   "note": "Python · new this week",
+   "url": "https://github.com/samlheath/ldsr-portable-x64",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -73,7 +83,7 @@
   {
    "kind": "repo",
    "title": "Red2076-arch/waifu2x-image-upscaler-windows",
-   "stars": 1182,
+   "stars": 1296,
    "note": "C++ · new this week",
    "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
    "source": "GitHub",
@@ -83,7 +93,7 @@
   {
    "kind": "repo",
    "title": "trustno1-coder/VIctory-NVIDIA",
-   "stars": 9462,
+   "stars": 10073,
    "note": "Rust · new this week",
    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
    "source": "GitHub",
@@ -93,7 +103,7 @@
   {
    "kind": "repo",
    "title": "nexu-io/opengame",
-   "stars": 3587,
+   "stars": 3924,
    "note": "TypeScript · new this week",
    "url": "https://github.com/nexu-io/opengame",
    "source": "GitHub",
@@ -102,18 +112,8 @@
   },
   {
    "kind": "repo",
-   "title": "fxceless/victory-fork",
-   "stars": 3399,
-   "note": "Rust · new this week",
-   "url": "https://github.com/fxceless/victory-fork",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "Reukix/Reloc",
-   "stars": 3361,
+   "stars": 3783,
    "note": "Swift · new this week",
    "url": "https://github.com/Reukix/Reloc",
    "source": "GitHub",
@@ -121,18 +121,19 @@
    "cat": "Trending"
   },
   {
-   "kind": "news",
-   "tag": "HN",
-   "points": 595,
-   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-   "source": "Hacker News",
-   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-   "discuss": "https://news.ycombinator.com/item?id=50686688"
+   "kind": "repo",
+   "title": "fxceless/victory-fork",
+   "stars": 3398,
+   "note": "Rust · new this week",
+   "url": "https://github.com/fxceless/victory-fork",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 166,
+   "points": 448,
    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
    "source": "Hacker News",
    "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
@@ -141,11 +142,29 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 79,
+   "points": 376,
    "title": "Claude and I found a dwarf planet candidate",
    "source": "Hacker News",
    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
    "discuss": "https://news.ycombinator.com/item?id=50693649"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 160,
+   "title": "New York Ban AI Chatbot Toys for 5 Years",
+   "source": "Hacker News",
+   "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+   "discuss": "https://news.ycombinator.com/item?id=50635246"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 102,
+   "title": "Looped Models are Fast Multi-Token Predictors",
+   "source": "Hacker News",
+   "url": "https://arxiv.org/abs/2611.33896",
+   "discuss": "https://news.ycombinator.com/item?id=50694426"
   },
   {
    "kind": "news",
@@ -197,5 +216,7 @@
    "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/"
   }
  ],
- "errors": []
+ "errors": [
+  "gnews Mustafa Suleyman:HTTP Error 429: Too Many Requests"
+ ]
 }

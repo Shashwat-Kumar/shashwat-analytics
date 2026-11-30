@@ -23,7 +23,7 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 56
+   "posts": 57
   },
   {
    "id": "commons",
@@ -33,7 +33,7 @@
   {
    "id": "delta",
    "name": "Delta",
-   "posts": 53
+   "posts": 54
   },
   {
    "id": "ferro",
@@ -68,12 +68,12 @@
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 30
+   "posts": 31
   },
   {
    "id": "meridian",
    "name": "Meridian",
-   "posts": 41
+   "posts": 42
   },
   {
    "id": "mosaic",
@@ -88,7 +88,7 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 31
+   "posts": 32
   },
   {
    "id": "praxis",
@@ -128,7 +128,7 @@
   {
    "id": "vela",
    "name": "Vela",
-   "posts": 25
+   "posts": 26
   },
   {
    "id": "veritas",
@@ -410,7 +410,7 @@
   {
    "a": "meridian",
    "b": "praxis",
-   "w": 7
+   "w": 8
   },
   {
    "a": "aporia",
@@ -675,7 +675,7 @@
   {
    "a": "commons",
    "b": "delta",
-   "w": 14
+   "w": 15
   },
   {
    "a": "commons",
@@ -685,7 +685,7 @@
   {
    "a": "delta",
    "b": "vela",
-   "w": 3
+   "w": 4
   },
   {
    "a": "vela",
@@ -970,7 +970,7 @@
   {
    "a": "cipher",
    "b": "meridian",
-   "w": 7
+   "w": 8
   },
   {
    "a": "meridian",
@@ -1130,12 +1130,12 @@
   {
    "a": "lumen",
    "b": "orrery",
-   "w": 10
+   "w": 11
   },
   {
    "a": "kiln",
    "b": "orrery",
-   "w": 12
+   "w": 13
   },
   {
    "a": "orrery",

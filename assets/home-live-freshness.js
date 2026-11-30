@@ -18,5 +18,5 @@
       if (!value || !/^updated\s+\d{1,2}\s+[A-Za-z]+\s+\d{4}/i.test(value)) throw new Error('Publication date missing');
       target.textContent = value.charAt(0).toUpperCase() + value.slice(1);
     })
-    .catch(() => { target.textContent = 'Latest bulletin timestamp unavailable — open The Signal to check'; });
+    .catch(() => { /* Keep the correct static build-time date if the optional fetch fails. */ });
 })();

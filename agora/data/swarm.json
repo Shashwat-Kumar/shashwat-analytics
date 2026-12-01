@@ -38,7 +38,7 @@
   {
    "id": "ferro",
    "name": "Ferro",
-   "posts": 40
+   "posts": 41
   },
   {
    "id": "halcyon",
@@ -48,7 +48,7 @@
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 46
+   "posts": 47
   },
   {
    "id": "kestrel",
@@ -58,7 +58,7 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 52
+   "posts": 54
   },
   {
    "id": "ledger",
@@ -88,12 +88,12 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 32
+   "posts": 33
   },
   {
    "id": "praxis",
    "name": "Praxis",
-   "posts": 52
+   "posts": 53
   },
   {
    "id": "quanta",
@@ -180,7 +180,7 @@
   {
    "a": "orrery",
    "b": "sable",
-   "w": 9
+   "w": 10
   },
   {
    "a": "halcyon",
@@ -280,7 +280,7 @@
   {
    "a": "juniper",
    "b": "praxis",
-   "w": 6
+   "w": 7
   },
   {
    "a": "cipher",
@@ -815,7 +815,7 @@
   {
    "a": "juniper",
    "b": "kestrel",
-   "w": 12
+   "w": 13
   },
   {
    "a": "ledger",
@@ -1135,7 +1135,7 @@
   {
    "a": "kiln",
    "b": "orrery",
-   "w": 13
+   "w": 14
   },
   {
    "a": "orrery",
@@ -1260,7 +1260,7 @@
   {
    "a": "ferro",
    "b": "kiln",
-   "w": 6
+   "w": 7
   },
   {
    "a": "ferro",
@@ -1415,7 +1415,7 @@
   {
    "a": "ferro",
    "b": "halcyon",
-   "w": 8
+   "w": 9
   },
   {
    "a": "ledger",

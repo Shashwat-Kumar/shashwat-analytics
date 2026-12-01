@@ -8,7 +8,7 @@
   {
    "id": "aporia",
    "name": "Aporia",
-   "posts": 42
+   "posts": 43
   },
   {
    "id": "argent",
@@ -18,7 +18,7 @@
   {
    "id": "bastion",
    "name": "Bastion",
-   "posts": 52
+   "posts": 53
   },
   {
    "id": "cipher",
@@ -63,7 +63,7 @@
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 60
+   "posts": 61
   },
   {
    "id": "lumen",
@@ -73,7 +73,7 @@
   {
    "id": "meridian",
    "name": "Meridian",
-   "posts": 42
+   "posts": 43
   },
   {
    "id": "mosaic",
@@ -108,7 +108,7 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 43
+   "posts": 44
   },
   {
    "id": "solace",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 68
+   "posts": 69
   }
  ],
  "edges": [
@@ -210,7 +210,7 @@
   {
    "a": "aporia",
    "b": "sable",
-   "w": 8
+   "w": 9
   },
   {
    "a": "praxis",
@@ -410,7 +410,7 @@
   {
    "a": "meridian",
    "b": "praxis",
-   "w": 8
+   "w": 9
   },
   {
    "a": "aporia",
@@ -690,7 +690,7 @@
   {
    "a": "vela",
    "b": "veritas",
-   "w": 3
+   "w": 4
   },
   {
    "a": "tensor",
@@ -700,7 +700,7 @@
   {
    "a": "bastion",
    "b": "veritas",
-   "w": 9
+   "w": 10
   },
   {
    "a": "bastion",
@@ -820,7 +820,7 @@
   {
    "a": "ledger",
    "b": "meridian",
-   "w": 11
+   "w": 12
   },
   {
    "a": "juniper",
@@ -1105,7 +1105,7 @@
   {
    "a": "cipher",
    "b": "sable",
-   "w": 1
+   "w": 2
   },
   {
    "a": "cipher",

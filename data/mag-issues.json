@@ -152,5 +152,19 @@
    "ai-scam-reports-fivefold",
    "workshop-33-green-runs"
   ]
+ },
+ {
+  "no": 12,
+  "date": "2026-12-01",
+  "title": "The sign-off issue",
+  "articles": [
+   "labs-set-their-own-speed-limit",
+   "sign-off-becomes-a-setting",
+   "shield-before-the-patch",
+   "quantum-costs-cut-with-proofs",
+   "banks-bring-the-model-home",
+   "india-manufactures-tokens",
+   "bank-ships-open-weights"
+  ]
  }
 ]

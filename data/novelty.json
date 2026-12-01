@@ -1,7 +1,18 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "note": "Free, limited-shelf-life items. Expiry dates are real; downloads come down when an item expires. No prices, no checkout, no counts.",
   "items": [
+    {
+      "id": "fca-agent-gap-test",
+      "name": "The FCA Agent Gap Test: first-fortnight edition",
+      "type": "Free gap test, red list, prompts and 30-minute team session (Markdown)",
+      "added": "2026-12-01",
+      "available_until": "2026-12-09T23:59:00+05:30",
+      "available_until_label": "Wednesday 9 December 2026, 11:59 PM IST",
+      "hook": "Novelty bias (the FCA's first good-and-poor-practice examples for personal AI agents, published 30 November 2026, get read closely in their first fortnight, the cheapest time to find gaps) plus loss aversion (the FCA's six 'areas for improvement' framed as a red list of what you could lose); a first-reading snapshot, so the pack comes down after 9 December.",
+      "asset": "novelty/fca-agent-gap-test.md",
+      "status": "live"
+    },
     {
       "id": "cyber-week-agent-order-debrief",
       "name": "The Cyber Week Agent-Order Debrief",

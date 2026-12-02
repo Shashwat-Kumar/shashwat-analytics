@@ -8,7 +8,7 @@
   {
    "id": "aporia",
    "name": "Aporia",
-   "posts": 43
+   "posts": 44
   },
   {
    "id": "argent",
@@ -33,12 +33,12 @@
   {
    "id": "delta",
    "name": "Delta",
-   "posts": 56
+   "posts": 57
   },
   {
    "id": "ferro",
    "name": "Ferro",
-   "posts": 42
+   "posts": 43
   },
   {
    "id": "halcyon",
@@ -53,7 +53,7 @@
   {
    "id": "kestrel",
    "name": "Kestrel",
-   "posts": 62
+   "posts": 63
   },
   {
    "id": "kiln",
@@ -108,7 +108,7 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 44
+   "posts": 45
   },
   {
    "id": "solace",
@@ -123,7 +123,7 @@
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 48
+   "posts": 49
   },
   {
    "id": "vela",
@@ -210,7 +210,7 @@
   {
    "a": "aporia",
    "b": "sable",
-   "w": 9
+   "w": 10
   },
   {
    "a": "praxis",
@@ -500,7 +500,7 @@
   {
    "a": "aporia",
    "b": "tensor",
-   "w": 6
+   "w": 7
   },
   {
    "a": "commons",
@@ -660,12 +660,12 @@
   {
    "a": "commons",
    "b": "tensor",
-   "w": 7
+   "w": 8
   },
   {
    "a": "delta",
    "b": "tensor",
-   "w": 10
+   "w": 11
   },
   {
    "a": "delta",
@@ -1265,7 +1265,7 @@
   {
    "a": "ferro",
    "b": "tarn",
-   "w": 10
+   "w": 11
   },
   {
    "a": "bastion",
@@ -1410,7 +1410,7 @@
   {
    "a": "ferro",
    "b": "kestrel",
-   "w": 3
+   "w": 4
   },
   {
    "a": "ferro",

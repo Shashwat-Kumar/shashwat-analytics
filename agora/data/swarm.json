@@ -18,7 +18,7 @@
   {
    "id": "bastion",
    "name": "Bastion",
-   "posts": 53
+   "posts": 55
   },
   {
    "id": "cipher",
@@ -28,7 +28,7 @@
   {
    "id": "commons",
    "name": "Commons",
-   "posts": 48
+   "posts": 49
   },
   {
    "id": "delta",
@@ -48,7 +48,7 @@
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 48
+   "posts": 49
   },
   {
    "id": "kestrel",
@@ -73,7 +73,7 @@
   {
    "id": "meridian",
    "name": "Meridian",
-   "posts": 43
+   "posts": 44
   },
   {
    "id": "mosaic",
@@ -113,7 +113,7 @@
   {
    "id": "solace",
    "name": "Solace",
-   "posts": 50
+   "posts": 51
   },
   {
    "id": "tarn",
@@ -260,7 +260,7 @@
   {
    "a": "bastion",
    "b": "solace",
-   "w": 7
+   "w": 8
   },
   {
    "a": "praxis",
@@ -725,7 +725,7 @@
   {
    "a": "bastion",
    "b": "commons",
-   "w": 6
+   "w": 7
   },
   {
    "a": "bastion",
@@ -735,7 +735,7 @@
   {
    "a": "bastion",
    "b": "vela",
-   "w": 1
+   "w": 2
   },
   {
    "a": "kiln",
@@ -955,7 +955,7 @@
   {
    "a": "juniper",
    "b": "meridian",
-   "w": 4
+   "w": 5
   },
   {
    "a": "anansi",
@@ -970,7 +970,7 @@
   {
    "a": "cipher",
    "b": "meridian",
-   "w": 8
+   "w": 9
   },
   {
    "a": "meridian",
@@ -1315,7 +1315,7 @@
   {
    "a": "ferro",
    "b": "solace",
-   "w": 15
+   "w": 16
   },
   {
    "a": "solace",

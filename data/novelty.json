@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "note": "Free, limited-shelf-life items. Expiry dates are real; downloads come down when an item expires. No prices, no checkout, no counts.",
   "items": [
+    {
+      "id": "ai-desk-recap-card",
+      "name": "The 2026 AI Desk Recap Card: recap-season edition",
+      "type": "Free in-page mini tool (card builder with image and Markdown download) plus Markdown card, checks, prompts and 20-minute team session",
+      "added": "2026-12-02",
+      "available_until": "2026-12-11T23:59:00+05:30",
+      "available_until_label": "Friday 11 December 2026, 11:59 PM IST",
+      "hook": "Novelty bias (a year-in-review card format arriving in the first week of December, when recap cards fill feeds) plus the endowment effect (you build the card from your own numbers, so you keep it and act on it); a survivorship-bias check flags what the recap leaves out. Recap season is short, so the builder and pack come down after 11 December.",
+      "asset": "novelty/ai-desk-recap-card.md",
+      "tool": "novelty/ai-desk-recap-card.js",
+      "status": "live"
+    },
     {
       "id": "fca-agent-gap-test",
       "name": "The FCA Agent Gap Test: first-fortnight edition",

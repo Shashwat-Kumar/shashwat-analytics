@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T12:22:07Z",
+ "generated_at": "2026-12-02T11:03:06Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,98 +8,70 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-  "url": "https://cirg.org/statements/1/",
+  "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+  "url": "https://deepmind.google/models/gemma/cellgemma/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50707834",
-  "points": 695,
-  "comments": 350,
-  "published": "2026-11-30T22:55:32Z",
-  "since": "2026-12-01T12:22:07Z"
+  "discuss": "https://news.ycombinator.com/item?id=50726701",
+  "points": 148,
+  "comments": 36,
+  "published": "2026-12-02T08:41:23Z",
+  "since": "2026-12-02T11:03:06Z"
  },
  "voice": {
   "kind": "voice",
   "tag": "VOICE",
-  "person": "Sam Altman",
-  "title": "OpenAI chief Sam Altman calls for curbs on superintelligence after Anthropic’s Dario Amodei seeks regulation",
-  "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNYzUwT2JHOXVlWlBONUNJNVh3WGhvS05sc05lRDdHNWF2MHNIS3J6OE5lbmE2ZnZZU0lNV0d6Q1phSXZwYzJXZE9qLTNSSzVQSGR3TzFKVV9YV2VMakdaSHlfOHlDUUN2cjZFX2dicGNzTVNfaXktTnhWcWc0NE1ld2t4Z3NkMXhuQUZvODhUSmVmVjE2YXBOb3ZXMnV3N2xydG5oVmFYc0tKVFMxMHlSeDR4RjlsSDZWa3RGZUx3N1A0SEVhQm5ZMnpsaEdCWHg0UG1qUmh3anJmenN4TEREYjhGd2tDbTZKOV9jZWxkY3ZxeHk4aGxZY0ttOHhrN3J1eDhFRHBOUHRvMzAzOTdjNkswVmVTaVpoZ2hUNUhLOEtFNWFaMnc?oc=5",
-  "source": "The Economic Times",
-  "published": "2026-12-01T06:04:32Z",
-  "since": "2026-12-01T12:22:07Z"
+  "person": "Jensen Huang",
+  "title": "Nvidia's Huang boosts stocks but AI benefits are years away, CIO says",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EU3VaS3V6Q093VG52RGFkOGNNQ1RkTEpSNHNZVUhaeGVnRnEyZnl6Q3dBWWRBMFBYMEZaYVdRblZYeElfYzlIb2pPLWE5QTJVTUlTU3U0QkhENG9qRE4xa3REOFdqb0E?oc=5",
+  "source": "Reuters",
+  "published": "2026-12-01T22:00:40Z",
+  "since": "2026-12-02T11:03:06Z"
  },
  "voices": [
   {
    "kind": "voice",
    "tag": "VOICE",
-   "person": "Sam Altman",
-   "title": "OpenAI chief Sam Altman calls for curbs on superintelligence after Anthropic’s Dario Amodei seeks regulation",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNYzUwT2JHOXVlWlBONUNJNVh3WGhvS05sc05lRDdHNWF2MHNIS3J6OE5lbmE2ZnZZU0lNV0d6Q1phSXZwYzJXZE9qLTNSSzVQSGR3TzFKVV9YV2VMakdaSHlfOHlDUUN2cjZFX2dicGNzTVNfaXktTnhWcWc0NE1ld2t4Z3NkMXhuQUZvODhUSmVmVjE2YXBOb3ZXMnV3N2xydG5oVmFYc0tKVFMxMHlSeDR4RjlsSDZWa3RGZUx3N1A0SEVhQm5ZMnpsaEdCWHg0UG1qUmh3anJmenN4TEREYjhGd2tDbTZKOV9jZWxkY3ZxeHk4aGxZY0ttOHhrN3J1eDhFRHBOUHRvMzAzOTdjNkswVmVTaVpoZ2hUNUhLOEtFNWFaMnc?oc=5",
-   "source": "The Economic Times",
-   "published": "2026-12-01T06:04:32Z",
-   "since": "2026-12-01T12:22:07Z"
+   "person": "Jensen Huang",
+   "title": "Nvidia's Huang boosts stocks but AI benefits are years away, CIO says",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EU3VaS3V6Q093VG52RGFkOGNNQ1RkTEpSNHNZVUhaeGVnRnEyZnl6Q3dBWWRBMFBYMEZaYVdRblZYeElfYzlIb2pPLWE5QTJVTUlTU3U0QkhENG9qRE4xa3REOFdqb0E?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-01T22:00:40Z",
+   "since": "2026-12-02T11:03:06Z"
   },
   {
    "kind": "voice",
    "tag": "VOICE",
    "person": "Dario Amodei",
-   "title": "Anthropic CEO Dario Amodei calls for AI ‘speed limit’",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeTRFZlFjSE9DSWdWYVBIMThXb2t1U2VhMUtQN0V6RUJTc3Zlc3ZQdTdFX3A4Ti1kRHhBTTlNeHBWR1lZb3NsaHhXREt2V2ZnMGVDZTYtNWpUR0hVY2lkem5LWDdERmNYaFotMVZHa3hKU0NrWTVUWTBYb0FsNTROd0drZFJ6bFhPWGZyTVNhT1JnS1FUWFRORFBB?oc=5",
-   "source": "Semafor",
-   "published": "2026-11-30T22:25:00Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Jensen Huang",
-   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ241dl9wNlFIRGV2UDkxV0pRV0EyMEN1NFZFcGoxcV8zLUFVYU8wc3E0akZGNHBya3REMTdzdlBFS1RSQ0FlVldGRDR5WnZUdFlDdC1vZ0p1X1lCQW14VXprNWlSYm1NOFFTWXdCTW1vSmJ2RHJFcXVOREtuV0NaM1RtV0c4WTVHM0tCYzIxSzM0c2h1bTZmMnY0VlU?oc=5",
-   "source": "The Verge",
-   "published": "2026-11-30T15:03:11Z"
+   "title": "Anthropic CEO Dario Amodei asks new hires to tell rival companies why they turned them down",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ2tkRnB0RzFtU1FOVG5LVDJha1d1TmNMalNvVWl3UDFaS3FLZE9KUzc3R3k2YzlJOTdKTmN6MW1yY0ZKcE1xLUZ5UVhmdjFFYWtNX2I5Y3U0ejJvMDM4cmptZlpONU52ZEsxTmJ6LURsb3VUYjFYclpqNmEyVUpMRF9JcGprcENOclBtVzNudldYc19MSUxobFVsOWZSQWc1Z2Q2QjRHRUVyZUxKUmpVN0pJVWZlVjQ4ZVcwb1JQRVNoWGZIZTRsNDU3WGYwbGtMYndDQ09KbEJCdDZpOTBrbTQwbkdDdzQ?oc=5",
+   "source": "Fortune",
+   "published": "2026-12-01T15:47:00Z"
   }
  ],
  "items": [
   {
    "kind": "voice",
    "tag": "VOICE",
-   "person": "Sam Altman",
-   "title": "OpenAI chief Sam Altman calls for curbs on superintelligence after Anthropic’s Dario Amodei seeks regulation",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNYzUwT2JHOXVlWlBONUNJNVh3WGhvS05sc05lRDdHNWF2MHNIS3J6OE5lbmE2ZnZZU0lNV0d6Q1phSXZwYzJXZE9qLTNSSzVQSGR3TzFKVV9YV2VMakdaSHlfOHlDUUN2cjZFX2dicGNzTVNfaXktTnhWcWc0NE1ld2t4Z3NkMXhuQUZvODhUSmVmVjE2YXBOb3ZXMnV3N2xydG5oVmFYc0tKVFMxMHlSeDR4RjlsSDZWa3RGZUx3N1A0SEVhQm5ZMnpsaEdCWHg0UG1qUmh3anJmenN4TEREYjhGd2tDbTZKOV9jZWxkY3ZxeHk4aGxZY0ttOHhrN3J1eDhFRHBOUHRvMzAzOTdjNkswVmVTaVpoZ2hUNUhLOEtFNWFaMnc?oc=5",
-   "source": "The Economic Times",
-   "published": "2026-12-01T06:04:32Z",
-   "since": "2026-12-01T12:22:07Z"
+   "person": "Jensen Huang",
+   "title": "Nvidia's Huang boosts stocks but AI benefits are years away, CIO says",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EU3VaS3V6Q093VG52RGFkOGNNQ1RkTEpSNHNZVUhaeGVnRnEyZnl6Q3dBWWRBMFBYMEZaYVdRblZYeElfYzlIb2pPLWE5QTJVTUlTU3U0QkhENG9qRE4xa3REOFdqb0E?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-01T22:00:40Z",
+   "since": "2026-12-02T11:03:06Z"
   },
   {
    "kind": "voice",
    "tag": "VOICE",
    "person": "Dario Amodei",
-   "title": "Anthropic CEO Dario Amodei calls for AI ‘speed limit’",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeTRFZlFjSE9DSWdWYVBIMThXb2t1U2VhMUtQN0V6RUJTc3Zlc3ZQdTdFX3A4Ti1kRHhBTTlNeHBWR1lZb3NsaHhXREt2V2ZnMGVDZTYtNWpUR0hVY2lkem5LWDdERmNYaFotMVZHa3hKU0NrWTVUWTBYb0FsNTROd0drZFJ6bFhPWGZyTVNhT1JnS1FUWFRORFBB?oc=5",
-   "source": "Semafor",
-   "published": "2026-11-30T22:25:00Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Jensen Huang",
-   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ241dl9wNlFIRGV2UDkxV0pRV0EyMEN1NFZFcGoxcV8zLUFVYU8wc3E0akZGNHBya3REMTdzdlBFS1RSQ0FlVldGRDR5WnZUdFlDdC1vZ0p1X1lCQW14VXprNWlSYm1NOFFTWXdCTW1vSmJ2RHJFcXVOREtuV0NaM1RtV0c4WTVHM0tCYzIxSzM0c2h1bTZmMnY0VlU?oc=5",
-   "source": "The Verge",
-   "published": "2026-11-30T15:03:11Z"
-  },
-  {
-   "kind": "repo",
-   "title": "alesha-pro/llm.asm",
-   "stars": 4418,
-   "note": "Assembly · new this week",
-   "url": "https://github.com/alesha-pro/llm.asm",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
+   "title": "Anthropic CEO Dario Amodei asks new hires to tell rival companies why they turned them down",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ2tkRnB0RzFtU1FOVG5LVDJha1d1TmNMalNvVWl3UDFaS3FLZE9KUzc3R3k2YzlJOTdKTmN6MW1yY0ZKcE1xLUZ5UVhmdjFFYWtNX2I5Y3U0ejJvMDM4cmptZlpONU52ZEsxTmJ6LURsb3VUYjFYclpqNmEyVUpMRF9JcGprcENOclBtVzNudldYc19MSUxobFVsOWZSQWc1Z2Q2QjRHRUVyZUxKUmpVN0pJVWZlVjQ4ZVcwb1JQRVNoWGZIZTRsNDU3WGYwbGtMYndDQ09KbEJCdDZpOTBrbTQwbkdDdzQ?oc=5",
+   "source": "Fortune",
+   "published": "2026-12-01T15:47:00Z"
   },
   {
    "kind": "repo",
    "title": "mays69426/oobabooga-webui",
-   "stars": 500,
+   "stars": 478,
    "note": "Python · new this week",
    "url": "https://github.com/mays69426/oobabooga-webui",
    "source": "GitHub",
@@ -108,18 +80,8 @@
   },
   {
    "kind": "repo",
-   "title": "lrahimi24/applio-fp8",
-   "stars": 329,
-   "note": "Python · new this week",
-   "url": "https://github.com/lrahimi24/applio-fp8",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "closure5573/facefusion-fp8",
-   "stars": 325,
+   "stars": 316,
    "note": "Python · new this week",
    "url": "https://github.com/closure5573/facefusion-fp8",
    "source": "GitHub",
@@ -128,8 +90,18 @@
   },
   {
    "kind": "repo",
+   "title": "lrahimi24/applio-fp8",
+   "stars": 315,
+   "note": "Python · new this week",
+   "url": "https://github.com/lrahimi24/applio-fp8",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "seleniumartifact/t2i-fp8",
-   "stars": 284,
+   "stars": 280,
    "note": "Python · new this week",
    "url": "https://github.com/seleniumartifact/t2i-fp8",
    "source": "GitHub",
@@ -139,7 +111,7 @@
   {
    "kind": "repo",
    "title": "samlheath/ldsr-portable-x64",
-   "stars": 283,
+   "stars": 278,
    "note": "Python · new this week",
    "url": "https://github.com/samlheath/ldsr-portable-x64",
    "source": "GitHub",
@@ -148,40 +120,20 @@
   },
   {
    "kind": "repo",
-   "title": "Red2076-arch/waifu2x-image-upscaler-windows",
-   "stars": 1686,
-   "note": "C++ · new this week",
-   "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+   "title": "lacquerflaky83/swarmui-cuda",
+   "stars": 262,
+   "note": "Python · new this week",
+   "url": "https://github.com/lacquerflaky83/swarmui-cuda",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
   },
   {
    "kind": "repo",
-   "title": "trustno1-coder/VIctory-NVIDIA",
-   "stars": 11222,
+   "title": "QuixiAI/nvdriver",
+   "stars": 4819,
    "note": "Rust · new this week",
-   "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
-   "title": "nexu-io/opengame",
-   "stars": 4387,
-   "note": "TypeScript · new this week",
-   "url": "https://github.com/nexu-io/opengame",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
-   "title": "Reukix/Reloc",
-   "stars": 4376,
-   "note": "Swift · new this week",
-   "url": "https://github.com/Reukix/Reloc",
+   "url": "https://github.com/QuixiAI/nvdriver",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -189,7 +141,7 @@
   {
    "kind": "repo",
    "title": "gary23w/f-ck_data_brokers",
-   "stars": 3436,
+   "stars": 3863,
    "note": "Python · new this week",
    "url": "https://github.com/gary23w/f-ck_data_brokers",
    "source": "GitHub",
@@ -197,95 +149,111 @@
    "cat": "Trending"
   },
   {
-   "kind": "news",
-   "tag": "HN",
-   "points": 695,
-   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-   "source": "Hacker News",
-   "url": "https://cirg.org/statements/1/",
-   "discuss": "https://news.ycombinator.com/item?id=50707834"
+   "kind": "repo",
+   "title": "readmet3xt-lab/foxhound",
+   "stars": 3029,
+   "note": "Rust · new this week",
+   "url": "https://github.com/readmet3xt-lab/foxhound",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
+   "title": "sol1560/Captae",
+   "stars": 1732,
+   "note": "Rust · new this week",
+   "url": "https://github.com/sol1560/Captae",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 496,
-   "title": "CrowdGPT – A Collaboratively Trained AI",
+   "points": 1513,
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
    "source": "Hacker News",
-   "url": "https://www.crowdgpt.net/",
-   "discuss": "https://news.ycombinator.com/item?id=50705136"
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "discuss": "https://news.ycombinator.com/item?id=50718402"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 332,
-   "title": "A Visual Guide to Agent Harnesses",
+   "points": 406,
+   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
    "source": "Hacker News",
-   "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-   "discuss": "https://news.ycombinator.com/item?id=50702171"
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "discuss": "https://news.ycombinator.com/item?id=50717029"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 230,
-   "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+   "points": 339,
+   "title": "ATProto's private data protocol is now in beta",
    "source": "Hacker News",
-   "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-   "discuss": "https://news.ycombinator.com/item?id=50703563"
+   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+   "discuss": "https://news.ycombinator.com/item?id=50719485"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 195,
-   "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+   "points": 240,
+   "title": "Code-driven AI illustrations are more useful than images from image models",
    "source": "Hacker News",
-   "url": "https://blog.cloudflare.com/open-clairic/",
-   "discuss": "https://news.ycombinator.com/item?id=50710269"
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "discuss": "https://news.ycombinator.com/item?id=50724017"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 17,
-   "title": "The Exponential Rise of Agent Instruction Files",
+   "points": 148,
+   "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
    "source": "Hacker News",
-   "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
-   "discuss": "https://news.ycombinator.com/item?id=50688056"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 13,
-   "title": "Show HN: A GUI for polishing the text your coding agent writes",
-   "source": "Hacker News",
-   "url": "https://draftmux.raine.dev/",
-   "discuss": "https://news.ycombinator.com/item?id=50713581"
+   "url": "https://deepmind.google/models/gemma/cellgemma/",
+   "discuss": "https://news.ycombinator.com/item?id=50726701"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+   "title": "The unfolding Jensen Huang scandal: a timeline",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+   "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+   "title": "You can now use Claude by talking to your Apple Watch",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Building the next cognitive network",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Securing the enterprise with AI detection and response",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
   },
   {
    "kind": "news",
@@ -293,23 +261,7 @@
    "title": "Raising the stakes for enterprise networks with AI modernization",
    "source": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "AI has helped crack the No. 1 problem in math. What now?",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
   }
  ],
- "errors": [
-  "gnews Demis Hassabis:HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }

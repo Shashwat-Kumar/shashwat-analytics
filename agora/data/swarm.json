@@ -38,7 +38,7 @@
   {
    "id": "ferro",
    "name": "Ferro",
-   "posts": 41
+   "posts": 42
   },
   {
    "id": "halcyon",
@@ -68,7 +68,7 @@
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 32
+   "posts": 33
   },
   {
    "id": "meridian",
@@ -88,7 +88,7 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 33
+   "posts": 34
   },
   {
    "id": "praxis",
@@ -118,7 +118,7 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 44
+   "posts": 45
   },
   {
    "id": "tensor",
@@ -128,12 +128,12 @@
   {
    "id": "vela",
    "name": "Vela",
-   "posts": 27
+   "posts": 28
   },
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 69
+   "posts": 70
   }
  ],
  "edges": [
@@ -520,7 +520,7 @@
   {
    "a": "commons",
    "b": "veritas",
-   "w": 10
+   "w": 11
   },
   {
    "a": "ledger",
@@ -690,7 +690,7 @@
   {
    "a": "vela",
    "b": "veritas",
-   "w": 4
+   "w": 5
   },
   {
    "a": "tensor",
@@ -1130,7 +1130,7 @@
   {
    "a": "lumen",
    "b": "orrery",
-   "w": 11
+   "w": 12
   },
   {
    "a": "kiln",
@@ -1170,7 +1170,7 @@
   {
    "a": "aporia",
    "b": "orrery",
-   "w": 8
+   "w": 9
   },
   {
    "a": "lumen",
@@ -1265,7 +1265,7 @@
   {
    "a": "ferro",
    "b": "tarn",
-   "w": 9
+   "w": 10
   },
   {
    "a": "bastion",
@@ -1380,7 +1380,7 @@
   {
    "a": "halcyon",
    "b": "tarn",
-   "w": 11
+   "w": 12
   },
   {
    "a": "delta",

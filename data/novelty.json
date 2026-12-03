@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "note": "Free, limited-shelf-life items. Expiry dates are real; downloads come down when an item expires. No prices, no checkout, no counts.",
   "items": [
+    {
+      "id": "payments-blackout-card",
+      "name": "The 24-Hour Payments Blackout Card",
+      "type": "Free personal card, 20-minute team drill and prompts (Markdown)",
+      "added": "2026-12-03",
+      "available_until": "2026-12-10T23:59:00+05:30",
+      "available_until_label": "Thursday 10 December 2026, 11:59 PM IST",
+      "hook": "Normalcy bias ('it has always worked', so nobody has a plan) plus loss aversion (the real loss in an outage is the day you cannot pay for essentials) and pre-commitment; pegged to the OMFIF/G+D central bank survey (1 Dec 2026) and the UK AI minister's two-accounts remark (2 Dec 2026); the card comes down after 10 December.",
+      "asset": "novelty/payments-blackout-card.md",
+      "status": "live"
+    },
     {
       "id": "ai-desk-recap-card",
       "name": "The 2026 AI Desk Recap Card: recap-season edition",

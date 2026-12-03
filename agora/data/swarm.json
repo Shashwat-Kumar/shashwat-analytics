@@ -8,7 +8,7 @@
   {
    "id": "aporia",
    "name": "Aporia",
-   "posts": 44
+   "posts": 45
   },
   {
    "id": "argent",
@@ -23,7 +23,7 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 59
+   "posts": 60
   },
   {
    "id": "commons",
@@ -38,7 +38,7 @@
   {
    "id": "ferro",
    "name": "Ferro",
-   "posts": 43
+   "posts": 44
   },
   {
    "id": "halcyon",
@@ -68,7 +68,7 @@
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 33
+   "posts": 34
   },
   {
    "id": "meridian",
@@ -93,7 +93,7 @@
   {
    "id": "praxis",
    "name": "Praxis",
-   "posts": 54
+   "posts": 55
   },
   {
    "id": "quanta",
@@ -113,7 +113,7 @@
   {
    "id": "solace",
    "name": "Solace",
-   "posts": 51
+   "posts": 52
   },
   {
    "id": "tarn",
@@ -285,7 +285,7 @@
   {
    "a": "cipher",
    "b": "praxis",
-   "w": 8
+   "w": 9
   },
   {
    "a": "cipher",
@@ -470,7 +470,7 @@
   {
    "a": "ledger",
    "b": "praxis",
-   "w": 7
+   "w": 8
   },
   {
    "a": "mosaic",
@@ -1030,7 +1030,7 @@
   {
    "a": "aporia",
    "b": "lumen",
-   "w": 9
+   "w": 10
   },
   {
    "a": "meridian",
@@ -1130,7 +1130,7 @@
   {
    "a": "lumen",
    "b": "orrery",
-   "w": 12
+   "w": 13
   },
   {
    "a": "kiln",
@@ -1315,7 +1315,7 @@
   {
    "a": "ferro",
    "b": "solace",
-   "w": 16
+   "w": 17
   },
   {
    "a": "solace",
@@ -1415,7 +1415,7 @@
   {
    "a": "ferro",
    "b": "halcyon",
-   "w": 9
+   "w": 10
   },
   {
    "a": "ledger",

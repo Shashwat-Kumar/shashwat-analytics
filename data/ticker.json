@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T11:03:06Z",
+ "generated_at": "2026-12-03T13:17:36Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,44 +8,35 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-  "url": "https://deepmind.google/models/gemma/cellgemma/",
+  "title": "Anatomy of an AI Kill Chain",
+  "url": "https://ai-killchain.airwars.org",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50726701",
-  "points": 148,
-  "comments": 36,
-  "published": "2026-12-02T08:41:23Z",
-  "since": "2026-12-02T11:03:06Z"
+  "discuss": "https://news.ycombinator.com/item?id=50742477",
+  "points": 296,
+  "comments": 208,
+  "published": "2026-12-03T08:18:38Z",
+  "since": "2026-12-03T13:17:36Z"
  },
  "voice": {
   "kind": "voice",
   "tag": "VOICE",
   "person": "Jensen Huang",
-  "title": "Nvidia's Huang boosts stocks but AI benefits are years away, CIO says",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EU3VaS3V6Q093VG52RGFkOGNNQ1RkTEpSNHNZVUhaeGVnRnEyZnl6Q3dBWWRBMFBYMEZaYVdRblZYeElfYzlIb2pPLWE5QTJVTUlTU3U0QkhENG9qRE4xa3REOFdqb0E?oc=5",
-  "source": "Reuters",
-  "published": "2026-12-01T22:00:40Z",
-  "since": "2026-12-02T11:03:06Z"
+  "title": "Nvidia CEO Jensen Huang admits AI chip smuggling to China",
+  "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOOGpmRS1wZ0tZVEJobERqd1R1dEpLQ3kyYnViazRzSFAwVUhHT28wbEMwR2N5RlZfbC1jaGU1emtwVFpUWTNYMVhMWjNmOGxoZWtKOHdESlNLcnRMTXIwa2FRLVFKMGlkWlpXaklXVEZuTTZ4TnZqT1pNbzFpMjhGaVJ0STNEU19JSU4zbmdwaFprdGFmNTBYMFNDYTctZnVsVDZrZ0dZdk1hYlZRaG5KYTRocFh4Z3FQdjltM3dZN19meTh3QWxpVFY5Z3I5bHJFdm84OExjRDEtOHJEQ1BvcXFFNi1LdmhDNy0yc0dfMzhSdjA0RWxHY2pUeW9fS3N5NV82VGFCZE43SlcwLTBaX240cW9tMHpVdEhHci1TdnVlYUNKREFuQ2tBaGtfWnBxcE90clVXcm_SAdsBQVVfeXFMTzJ5b1BzcWppRHB5bEZEemhxNzdxQTVLUzg2OF9kUXZqenU2M1RJaEhickxzYVlIcTA0LUZrZXA5UDVmZTdUUnJITEIydDFJbTR6NC04NkcyempVeXhOdV8xcDl4NE8ydkF1LUd6WWJ4REZFNlhWRC1fWkpVV211N2dONU5PeWYxTlpLd0tmRlZaYVpMZjdDaktHYXgzb0gwNmlRZVZhU3pkOTZRWWFTY3I1ZkJ1OFhJY0RzREdGS1pqRnFxcTdScnV4S2pqaDN1akFZZzJQR2NnbmhF?oc=5",
+  "source": "The Economic Times",
+  "published": "2026-12-03T00:30:00Z",
+  "since": "2026-12-03T13:17:36Z"
  },
  "voices": [
   {
    "kind": "voice",
    "tag": "VOICE",
    "person": "Jensen Huang",
-   "title": "Nvidia's Huang boosts stocks but AI benefits are years away, CIO says",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EU3VaS3V6Q093VG52RGFkOGNNQ1RkTEpSNHNZVUhaeGVnRnEyZnl6Q3dBWWRBMFBYMEZaYVdRblZYeElfYzlIb2pPLWE5QTJVTUlTU3U0QkhENG9qRE4xa3REOFdqb0E?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-01T22:00:40Z",
-   "since": "2026-12-02T11:03:06Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Dario Amodei",
-   "title": "Anthropic CEO Dario Amodei asks new hires to tell rival companies why they turned them down",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ2tkRnB0RzFtU1FOVG5LVDJha1d1TmNMalNvVWl3UDFaS3FLZE9KUzc3R3k2YzlJOTdKTmN6MW1yY0ZKcE1xLUZ5UVhmdjFFYWtNX2I5Y3U0ejJvMDM4cmptZlpONU52ZEsxTmJ6LURsb3VUYjFYclpqNmEyVUpMRF9JcGprcENOclBtVzNudldYc19MSUxobFVsOWZSQWc1Z2Q2QjRHRUVyZUxKUmpVN0pJVWZlVjQ4ZVcwb1JQRVNoWGZIZTRsNDU3WGYwbGtMYndDQ09KbEJCdDZpOTBrbTQwbkdDdzQ?oc=5",
-   "source": "Fortune",
-   "published": "2026-12-01T15:47:00Z"
+   "title": "Nvidia CEO Jensen Huang admits AI chip smuggling to China",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOOGpmRS1wZ0tZVEJobERqd1R1dEpLQ3kyYnViazRzSFAwVUhHT28wbEMwR2N5RlZfbC1jaGU1emtwVFpUWTNYMVhMWjNmOGxoZWtKOHdESlNLcnRMTXIwa2FRLVFKMGlkWlpXaklXVEZuTTZ4TnZqT1pNbzFpMjhGaVJ0STNEU19JSU4zbmdwaFprdGFmNTBYMFNDYTctZnVsVDZrZ0dZdk1hYlZRaG5KYTRocFh4Z3FQdjltM3dZN19meTh3QWxpVFY5Z3I5bHJFdm84OExjRDEtOHJEQ1BvcXFFNi1LdmhDNy0yc0dfMzhSdjA0RWxHY2pUeW9fS3N5NV82VGFCZE43SlcwLTBaX240cW9tMHpVdEhHci1TdnVlYUNKREFuQ2tBaGtfWnBxcE90clVXcm_SAdsBQVVfeXFMTzJ5b1BzcWppRHB5bEZEemhxNzdxQTVLUzg2OF9kUXZqenU2M1RJaEhickxzYVlIcTA0LUZrZXA5UDVmZTdUUnJITEIydDFJbTR6NC04NkcyempVeXhOdV8xcDl4NE8ydkF1LUd6WWJ4REZFNlhWRC1fWkpVV211N2dONU5PeWYxTlpLd0tmRlZaYVpMZjdDaktHYXgzb0gwNmlRZVZhU3pkOTZRWWFTY3I1ZkJ1OFhJY0RzREdGS1pqRnFxcTdScnV4S2pqaDN1akFZZzJQR2NnbmhF?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-03T00:30:00Z",
+   "since": "2026-12-03T13:17:36Z"
   }
  ],
  "items": [
@@ -53,85 +44,16 @@
    "kind": "voice",
    "tag": "VOICE",
    "person": "Jensen Huang",
-   "title": "Nvidia's Huang boosts stocks but AI benefits are years away, CIO says",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EU3VaS3V6Q093VG52RGFkOGNNQ1RkTEpSNHNZVUhaeGVnRnEyZnl6Q3dBWWRBMFBYMEZaYVdRblZYeElfYzlIb2pPLWE5QTJVTUlTU3U0QkhENG9qRE4xa3REOFdqb0E?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-01T22:00:40Z",
-   "since": "2026-12-02T11:03:06Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Dario Amodei",
-   "title": "Anthropic CEO Dario Amodei asks new hires to tell rival companies why they turned them down",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ2tkRnB0RzFtU1FOVG5LVDJha1d1TmNMalNvVWl3UDFaS3FLZE9KUzc3R3k2YzlJOTdKTmN6MW1yY0ZKcE1xLUZ5UVhmdjFFYWtNX2I5Y3U0ejJvMDM4cmptZlpONU52ZEsxTmJ6LURsb3VUYjFYclpqNmEyVUpMRF9JcGprcENOclBtVzNudldYc19MSUxobFVsOWZSQWc1Z2Q2QjRHRUVyZUxKUmpVN0pJVWZlVjQ4ZVcwb1JQRVNoWGZIZTRsNDU3WGYwbGtMYndDQ09KbEJCdDZpOTBrbTQwbkdDdzQ?oc=5",
-   "source": "Fortune",
-   "published": "2026-12-01T15:47:00Z"
-  },
-  {
-   "kind": "repo",
-   "title": "mays69426/oobabooga-webui",
-   "stars": 478,
-   "note": "Python · new this week",
-   "url": "https://github.com/mays69426/oobabooga-webui",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "closure5573/facefusion-fp8",
-   "stars": 316,
-   "note": "Python · new this week",
-   "url": "https://github.com/closure5573/facefusion-fp8",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "lrahimi24/applio-fp8",
-   "stars": 315,
-   "note": "Python · new this week",
-   "url": "https://github.com/lrahimi24/applio-fp8",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "seleniumartifact/t2i-fp8",
-   "stars": 280,
-   "note": "Python · new this week",
-   "url": "https://github.com/seleniumartifact/t2i-fp8",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "samlheath/ldsr-portable-x64",
-   "stars": 278,
-   "note": "Python · new this week",
-   "url": "https://github.com/samlheath/ldsr-portable-x64",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "lacquerflaky83/swarmui-cuda",
-   "stars": 262,
-   "note": "Python · new this week",
-   "url": "https://github.com/lacquerflaky83/swarmui-cuda",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
+   "title": "Nvidia CEO Jensen Huang admits AI chip smuggling to China",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOOGpmRS1wZ0tZVEJobERqd1R1dEpLQ3kyYnViazRzSFAwVUhHT28wbEMwR2N5RlZfbC1jaGU1emtwVFpUWTNYMVhMWjNmOGxoZWtKOHdESlNLcnRMTXIwa2FRLVFKMGlkWlpXaklXVEZuTTZ4TnZqT1pNbzFpMjhGaVJ0STNEU19JSU4zbmdwaFprdGFmNTBYMFNDYTctZnVsVDZrZ0dZdk1hYlZRaG5KYTRocFh4Z3FQdjltM3dZN19meTh3QWxpVFY5Z3I5bHJFdm84OExjRDEtOHJEQ1BvcXFFNi1LdmhDNy0yc0dfMzhSdjA0RWxHY2pUeW9fS3N5NV82VGFCZE43SlcwLTBaX240cW9tMHpVdEhHci1TdnVlYUNKREFuQ2tBaGtfWnBxcE90clVXcm_SAdsBQVVfeXFMTzJ5b1BzcWppRHB5bEZEemhxNzdxQTVLUzg2OF9kUXZqenU2M1RJaEhickxzYVlIcTA0LUZrZXA5UDVmZTdUUnJITEIydDFJbTR6NC04NkcyempVeXhOdV8xcDl4NE8ydkF1LUd6WWJ4REZFNlhWRC1fWkpVV211N2dONU5PeWYxTlpLd0tmRlZaYVpMZjdDaktHYXgzb0gwNmlRZVZhU3pkOTZRWWFTY3I1ZkJ1OFhJY0RzREdGS1pqRnFxcTdScnV4S2pqaDN1akFZZzJQR2NnbmhF?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-03T00:30:00Z",
+   "since": "2026-12-03T13:17:36Z"
   },
   {
    "kind": "repo",
    "title": "QuixiAI/nvdriver",
-   "stars": 4819,
+   "stars": 6039,
    "note": "Rust · new this week",
    "url": "https://github.com/QuixiAI/nvdriver",
    "source": "GitHub",
@@ -140,30 +62,30 @@
   },
   {
    "kind": "repo",
-   "title": "gary23w/f-ck_data_brokers",
-   "stars": 3863,
-   "note": "Python · new this week",
-   "url": "https://github.com/gary23w/f-ck_data_brokers",
+   "title": "wrong-nebula/forma",
+   "stars": 3054,
+   "note": "Rust · new this week",
+   "url": "https://github.com/wrong-nebula/forma",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
   },
   {
    "kind": "repo",
-   "title": "readmet3xt-lab/foxhound",
-   "stars": 3029,
-   "note": "Rust · new this week",
-   "url": "https://github.com/readmet3xt-lab/foxhound",
+   "title": "Nwflower/Reims-Go",
+   "stars": 1956,
+   "note": "Go · new this week",
+   "url": "https://github.com/Nwflower/Reims-Go",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
   },
   {
    "kind": "repo",
-   "title": "sol1560/Captae",
-   "stars": 1732,
-   "note": "Rust · new this week",
-   "url": "https://github.com/sol1560/Captae",
+   "title": "mxhm11cr/WSM",
+   "stars": 1738,
+   "note": "C++ · new this week",
+   "url": "https://github.com/mxhm11cr/WSM",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -171,75 +93,75 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1513,
-   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "points": 881,
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
    "source": "Hacker News",
-   "url": "https://www.aboutamazon.com/amazon-ergo",
-   "discuss": "https://news.ycombinator.com/item?id=50718402"
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "discuss": "https://news.ycombinator.com/item?id=50736464"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 406,
-   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+   "points": 786,
+   "title": "Anthropic and OpenAI should release their secret internal models",
    "source": "Hacker News",
-   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-   "discuss": "https://news.ycombinator.com/item?id=50717029"
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "discuss": "https://news.ycombinator.com/item?id=50735572"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 339,
-   "title": "ATProto's private data protocol is now in beta",
+   "points": 296,
+   "title": "Anatomy of an AI Kill Chain",
    "source": "Hacker News",
-   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-   "discuss": "https://news.ycombinator.com/item?id=50719485"
+   "url": "https://ai-killchain.airwars.org",
+   "discuss": "https://news.ycombinator.com/item?id=50742477"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 240,
-   "title": "Code-driven AI illustrations are more useful than images from image models",
+   "points": 206,
+   "title": "Agent harnesses need their eBPF",
    "source": "Hacker News",
-   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "discuss": "https://news.ycombinator.com/item?id=50724017"
+   "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+   "discuss": "https://news.ycombinator.com/item?id=50740535"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 148,
-   "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+   "points": 24,
+   "title": "Optimizing Decision Models by Asking Side Questions",
    "source": "Hacker News",
-   "url": "https://deepmind.google/models/gemma/cellgemma/",
-   "discuss": "https://news.ycombinator.com/item?id=50726701"
+   "url": "https://www.cmpnd.ai/blog/optimizing-decision-models-side-questions.html",
+   "discuss": "https://news.ycombinator.com/item?id=50716882"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "You can now use Claude by talking to your Apple Watch",
+   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+   "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
   },
   {
    "kind": "news",

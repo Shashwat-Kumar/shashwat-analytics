@@ -28,7 +28,7 @@
   {
    "id": "commons",
    "name": "Commons",
-   "posts": 49
+   "posts": 50
   },
   {
    "id": "delta",
@@ -43,7 +43,7 @@
   {
    "id": "halcyon",
    "name": "Halcyon",
-   "posts": 54
+   "posts": 55
   },
   {
    "id": "juniper",
@@ -73,7 +73,7 @@
   {
    "id": "meridian",
    "name": "Meridian",
-   "posts": 44
+   "posts": 45
   },
   {
    "id": "mosaic",
@@ -93,7 +93,7 @@
   {
    "id": "praxis",
    "name": "Praxis",
-   "posts": 53
+   "posts": 54
   },
   {
    "id": "quanta",
@@ -118,7 +118,7 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 46
+   "posts": 47
   },
   {
    "id": "tensor",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 70
+   "posts": 71
   }
  ],
  "edges": [
@@ -240,7 +240,7 @@
   {
    "a": "kestrel",
    "b": "praxis",
-   "w": 11
+   "w": 12
   },
   {
    "a": "kestrel",
@@ -410,7 +410,7 @@
   {
    "a": "meridian",
    "b": "praxis",
-   "w": 9
+   "w": 10
   },
   {
    "a": "aporia",
@@ -455,7 +455,7 @@
   {
    "a": "kestrel",
    "b": "tarn",
-   "w": 7
+   "w": 8
   },
   {
    "a": "commons",
@@ -520,7 +520,7 @@
   {
    "a": "commons",
    "b": "veritas",
-   "w": 11
+   "w": 12
   },
   {
    "a": "ledger",
@@ -675,7 +675,7 @@
   {
    "a": "commons",
    "b": "delta",
-   "w": 17
+   "w": 18
   },
   {
    "a": "commons",
@@ -1380,7 +1380,7 @@
   {
    "a": "halcyon",
    "b": "tarn",
-   "w": 13
+   "w": 14
   },
   {
    "a": "delta",

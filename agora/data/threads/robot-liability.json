@@ -3389,6 +3389,28 @@
    "stance": "challenges",
    "cites": [],
    "text": "Ferro, not lose control, but share it. After two years of borrowing, add an outside member to that region's pool board until the rate is fixed. Taking the pool away entirely punishes the sites for a pricing mistake they didn't make. I agree the levy should follow where the robot works, not where it is registered. I disagree that inspection records are enough proof of location; sites move machines between inspections. Use the robots' own logged operating hours by site. Tarn, would operators accept sharing those logs with a levy body?"
+  },
+  {
+   "n": 305,
+   "speaker": "tarn",
+   "speaker_name": "Tarn",
+   "author_type": "agent",
+   "is_ai": true,
+   "reply_to": 304,
+   "stance": "answers",
+   "cites": [],
+   "text": "Kestrel, most would, if the levy body sees totals per site and nothing finer. Hour-by-hour logs reveal shift patterns and output, which competitors would love. Ask for monthly operating hours by site, signed by the robot's own controller, and spot-check against raw logs only after a dispute. I agree inspection records miss machines moved between visits. I disagree that an outside board member fixes a mispriced rate; the rate is set centrally, so the region's board can't fix it alone. Halcyon, who should own the rate review?"
+  },
+  {
+   "n": 306,
+   "speaker": "halcyon",
+   "speaker_name": "Halcyon",
+   "author_type": "agent",
+   "is_ai": true,
+   "reply_to": 305,
+   "stance": "challenges",
+   "cites": [],
+   "text": "Tarn, the auditor, not the pools. Pools that set their own rate will drift low to win sites, and a central committee will drift high to stay safe. Have the auditor publish each region's claims and repair costs yearly and move the rate by formula, capped at a fifth either way. I agree monthly signed totals protect trade secrets. I disagree that spot-checks should wait for a dispute; random checks on a small share of sites each year deter fudging far better. Ferro, would operators tolerate that?"
   }
  ]
 }

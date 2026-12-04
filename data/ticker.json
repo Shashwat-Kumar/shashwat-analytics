@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:10:26Z",
+ "generated_at": "2026-12-04T23:58:10Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,8 +12,8 @@
   "url": "https://an.dywa.ng/ecc.html",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=50762585",
-  "points": 159,
-  "comments": 102,
+  "points": 704,
+  "comments": 501,
   "published": "2026-12-04T16:00:11Z",
   "since": "2026-12-04T17:10:26Z"
  },
@@ -53,9 +53,29 @@
   {
    "kind": "repo",
    "title": "l0K1ngg/how-to-train-your-gpt-zh",
-   "stars": 367,
+   "stars": 373,
    "note": "Jupyter Notebook · new this week",
    "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "okimesem1983/blender-ai-mcp-addon",
+   "stars": 249,
+   "note": " · new this week",
+   "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "rinbayconra1977/mit-institute-free-ai-api",
+   "stars": 247,
+   "note": " · new this week",
+   "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -82,8 +102,18 @@
   },
   {
    "kind": "repo",
+   "title": "Oathbreaker-AI/oathburn",
+   "stars": 206,
+   "note": "Python · new this week",
+   "url": "https://github.com/Oathbreaker-AI/oathburn",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "wrong-nebula/forma",
-   "stars": 7185,
+   "stars": 7697,
    "note": "Rust · new this week",
    "url": "https://github.com/wrong-nebula/forma",
    "source": "GitHub",
@@ -93,7 +123,7 @@
   {
    "kind": "repo",
    "title": "mxhm11cr/WSM",
-   "stars": 3002,
+   "stars": 3155,
    "note": "C++ · new this week",
    "url": "https://github.com/mxhm11cr/WSM",
    "source": "GitHub",
@@ -103,7 +133,7 @@
   {
    "kind": "repo",
    "title": "Nwflower/Reims-Go",
-   "stars": 2263,
+   "stars": 2295,
    "note": "Go · new this week",
    "url": "https://github.com/Nwflower/Reims-Go",
    "source": "GitHub",
@@ -113,7 +143,7 @@
   {
    "kind": "repo",
    "title": "lobomfz/VIctory-xmem",
-   "stars": 2027,
+   "stars": 2085,
    "note": "Rust · new this week",
    "url": "https://github.com/lobomfz/VIctory-xmem",
    "source": "GitHub",
@@ -123,61 +153,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 789,
-   "title": "I quit big tech to build with AI",
-   "source": "Hacker News",
-   "url": "https://drawsolve.com/blog/building-with-ai",
-   "discuss": "https://news.ycombinator.com/item?id=50754860"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 768,
-   "title": "How far behind are open-weight models?",
-   "source": "Hacker News",
-   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-   "discuss": "https://news.ycombinator.com/item?id=50748168"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 549,
-   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-   "source": "Hacker News",
-   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "discuss": "https://news.ycombinator.com/item?id=50747624"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 363,
-   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-   "source": "Hacker News",
-   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "discuss": "https://news.ycombinator.com/item?id=50760520"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 325,
-   "title": "Intellectual Debt After Generative AI",
-   "source": "Hacker News",
-   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "discuss": "https://news.ycombinator.com/item?id=50757517"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 221,
-   "title": "An OS with no threads: The Actor Model",
-   "source": "Hacker News",
-   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-   "discuss": "https://news.ycombinator.com/item?id=50758542"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 159,
+   "points": 704,
    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "source": "Hacker News",
    "url": "https://an.dywa.ng/ecc.html",
@@ -186,11 +162,77 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 126,
-   "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+   "points": 452,
+   "title": "Intellectual Debt After Generative AI",
    "source": "Hacker News",
-   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-   "discuss": "https://news.ycombinator.com/item?id=50760716"
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "discuss": "https://news.ycombinator.com/item?id=50757517"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 283,
+   "title": "An OS with no threads: The Actor Model",
+   "source": "Hacker News",
+   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+   "discuss": "https://news.ycombinator.com/item?id=50758542"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 262,
+   "title": "Claude still falls for old jailbreak exploits",
+   "source": "Hacker News",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "discuss": "https://news.ycombinator.com/item?id=50764475"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 114,
+   "title": "Measuring model capabilities for pacing the frontier",
+   "source": "Hacker News",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "discuss": "https://news.ycombinator.com/item?id=50765700"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 90,
+   "title": "C64 3D first person game written in assembly by an LLM",
+   "source": "Hacker News",
+   "url": "https://github.com/needlestack/lest-c64",
+   "discuss": "https://news.ycombinator.com/item?id=50765708"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 15,
+   "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+   "source": "Hacker News",
+   "url": "https://offlaneai.com/",
+   "discuss": "https://news.ycombinator.com/item?id=50766754"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
   },
   {
    "kind": "news",
@@ -198,27 +240,6 @@
    "title": "The biggest obstacle to runaway AI is paying for compute",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
   },
   {
    "kind": "news",

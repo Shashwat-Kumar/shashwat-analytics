@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T08:19:30Z",
+ "generated_at": "2026-12-04T17:10:26Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "I quit big tech to build with AI",
-  "url": "https://drawsolve.com/blog/building-with-ai",
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "url": "https://an.dywa.ng/ecc.html",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50754860",
-  "points": 502,
-  "comments": 260,
-  "published": "2026-12-04T00:55:48Z",
-  "since": "2026-12-04T08:19:30Z"
+  "discuss": "https://news.ycombinator.com/item?id=50762585",
+  "points": 159,
+  "comments": 102,
+  "published": "2026-12-04T16:00:11Z",
+  "since": "2026-12-04T17:10:26Z"
  },
  "voice": {
   "kind": "voice",
@@ -24,7 +24,7 @@
   "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NzBTaUZYVzhiT2tCWFlRck9QUDNDRWh5OEt6X1hrWktBSU4yQmpEQ2V3MWF2SUhKalNKb0stRHNyQUNtbTNBbXZyaE1rbGZEaUpPb0oyVFEtZjg?oc=5",
   "source": "BBC",
-  "published": "2026-12-03T23:02:31Z",
+  "published": "2026-12-04T12:41:08Z",
   "since": "2026-12-04T08:19:30Z"
  },
  "voices": [
@@ -35,7 +35,7 @@
    "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NzBTaUZYVzhiT2tCWFlRck9QUDNDRWh5OEt6X1hrWktBSU4yQmpEQ2V3MWF2SUhKalNKb0stRHNyQUNtbTNBbXZyaE1rbGZEaUpPb0oyVFEtZjg?oc=5",
    "source": "BBC",
-   "published": "2026-12-03T23:02:31Z",
+   "published": "2026-12-04T12:41:08Z",
    "since": "2026-12-04T08:19:30Z"
   }
  ],
@@ -47,15 +47,25 @@
    "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NzBTaUZYVzhiT2tCWFlRck9QUDNDRWh5OEt6X1hrWktBSU4yQmpEQ2V3MWF2SUhKalNKb0stRHNyQUNtbTNBbXZyaE1rbGZEaUpPb0oyVFEtZjg?oc=5",
    "source": "BBC",
-   "published": "2026-12-03T23:02:31Z",
+   "published": "2026-12-04T12:41:08Z",
    "since": "2026-12-04T08:19:30Z"
   },
   {
    "kind": "repo",
    "title": "l0K1ngg/how-to-train-your-gpt-zh",
-   "stars": 300,
+   "stars": 367,
    "note": "Jupyter Notebook · new this week",
    "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "ForceCarpenterHearth/freellmapi-hub",
+   "stars": 213,
+   "note": " · new this week",
+   "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -72,18 +82,8 @@
   },
   {
    "kind": "repo",
-   "title": "ForceCarpenterHearth/freellmapi-hub",
-   "stars": 210,
-   "note": " · new this week",
-   "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "wrong-nebula/forma",
-   "stars": 6140,
+   "stars": 7185,
    "note": "Rust · new this week",
    "url": "https://github.com/wrong-nebula/forma",
    "source": "GitHub",
@@ -93,7 +93,7 @@
   {
    "kind": "repo",
    "title": "mxhm11cr/WSM",
-   "stars": 2529,
+   "stars": 3002,
    "note": "C++ · new this week",
    "url": "https://github.com/mxhm11cr/WSM",
    "source": "GitHub",
@@ -103,7 +103,7 @@
   {
    "kind": "repo",
    "title": "Nwflower/Reims-Go",
-   "stars": 2149,
+   "stars": 2263,
    "note": "Go · new this week",
    "url": "https://github.com/Nwflower/Reims-Go",
    "source": "GitHub",
@@ -113,7 +113,7 @@
   {
    "kind": "repo",
    "title": "lobomfz/VIctory-xmem",
-   "stars": 1933,
+   "stars": 2027,
    "note": "Rust · new this week",
    "url": "https://github.com/lobomfz/VIctory-xmem",
    "source": "GitHub",
@@ -123,25 +123,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 876,
-   "title": "Prelude 9B open European model",
-   "source": "Hacker News",
-   "url": "https://openeurollm.eu/blog/prelude-announcement",
-   "discuss": "https://news.ycombinator.com/item?id=50749376"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 647,
-   "title": "How far behind are open-weight models?",
-   "source": "Hacker News",
-   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-   "discuss": "https://news.ycombinator.com/item?id=50748168"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 502,
+   "points": 789,
    "title": "I quit big tech to build with AI",
    "source": "Hacker News",
    "url": "https://drawsolve.com/blog/building-with-ai",
@@ -150,7 +132,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 483,
+   "points": 768,
+   "title": "How far behind are open-weight models?",
+   "source": "Hacker News",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "discuss": "https://news.ycombinator.com/item?id=50748168"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 549,
    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
    "source": "Hacker News",
    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
@@ -159,38 +150,54 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 163,
-   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "points": 363,
+   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
    "source": "Hacker News",
-   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-   "discuss": "https://news.ycombinator.com/item?id=50756365"
+   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "discuss": "https://news.ycombinator.com/item?id=50760520"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 152,
-   "title": "Personal Finance in Claude",
-   "source": "Hacker News",
-   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-   "discuss": "https://news.ycombinator.com/item?id=50754549"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 81,
-   "title": "Honeypots that hack the hacking agent back",
-   "source": "Hacker News",
-   "url": "https://github.com/NebuSec/ArtexPot",
-   "discuss": "https://news.ycombinator.com/item?id=50752625"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 21,
+   "points": 325,
    "title": "Intellectual Debt After Generative AI",
    "source": "Hacker News",
    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
    "discuss": "https://news.ycombinator.com/item?id=50757517"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 221,
+   "title": "An OS with no threads: The Actor Model",
+   "source": "Hacker News",
+   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+   "discuss": "https://news.ycombinator.com/item?id=50758542"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 159,
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "source": "Hacker News",
+   "url": "https://an.dywa.ng/ecc.html",
+   "discuss": "https://news.ycombinator.com/item?id=50762585"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 126,
+   "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+   "source": "Hacker News",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+   "discuss": "https://news.ycombinator.com/item?id=50760716"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "The biggest obstacle to runaway AI is paying for compute",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
   },
   {
    "kind": "news",
@@ -212,13 +219,6 @@
    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "The most important indicator in AI hasn’t turned red yet",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
   },
   {
    "kind": "news",

@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "note": "Free, limited-shelf-life items. Expiry dates are real; downloads come down when an item expires. No prices, no checkout, no counts.",
   "items": [
+    {
+      "id": "pqc-crypto-inventory-card",
+      "name": "The First-Week Crypto Inventory Card: post-quantum edition",
+      "type": "Free inventory card, 20-minute team session and prompts (Markdown)",
+      "added": "2026-12-04",
+      "available_until": "2026-12-11T23:59:00+05:30",
+      "available_until_label": "Friday 11 December 2026, 11:59 PM IST",
+      "hook": "Loss aversion with a time lag ('harvest now, decrypt later': data collected today can be decrypted later) plus real urgency (the regulators' clock) and novelty bias used on purpose; pegged to the NSA PQC advisory and ONCD/NSA/CISA joint statement (2 Dec 2026), NIST statement and NY DFS industry letter (3 Dec 2026); the card comes down after 11 December.",
+      "asset": "novelty/pqc-crypto-inventory-card.md",
+      "status": "live"
+    },
     {
       "id": "payments-blackout-card",
       "name": "The 24-Hour Payments Blackout Card",

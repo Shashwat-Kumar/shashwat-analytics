@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T07:31:39Z",
+ "generated_at": "2026-12-05T16:33:12Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,52 +8,22 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "My OpenAI Dot made a discovery without me asking",
-  "url": "https://echo.ls/dots-cwc/",
+  "title": "Claude refuses to share information on Dario Amodei's wife",
+  "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50768834",
-  "points": 478,
-  "comments": 200,
-  "published": "2026-12-05T00:32:42Z",
-  "since": "2026-12-05T07:31:39Z"
+  "discuss": "https://news.ycombinator.com/item?id=50773686",
+  "points": 100,
+  "comments": 49,
+  "published": "2026-12-05T14:04:26Z",
+  "since": "2026-12-05T16:33:12Z"
  },
- "voice": {
-  "kind": "voice",
-  "tag": "VOICE",
-  "person": "Jensen Huang",
-  "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NzBTaUZYVzhiT2tCWFlRck9QUDNDRWh5OEt6X1hrWktBSU4yQmpEQ2V3MWF2SUhKalNKb0stRHNyQUNtbTNBbXZyaE1rbGZEaUpPb0oyVFEtZjg?oc=5",
-  "source": "BBC",
-  "published": "2026-12-04T12:41:08Z",
-  "since": "2026-12-04T08:19:30Z"
- },
- "voices": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Jensen Huang",
-   "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NzBTaUZYVzhiT2tCWFlRck9QUDNDRWh5OEt6X1hrWktBSU4yQmpEQ2V3MWF2SUhKalNKb0stRHNyQUNtbTNBbXZyaE1rbGZEaUpPb0oyVFEtZjg?oc=5",
-   "source": "BBC",
-   "published": "2026-12-04T12:41:08Z",
-   "since": "2026-12-04T08:19:30Z"
-  }
- ],
+ "voice": null,
+ "voices": [],
  "items": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Jensen Huang",
-   "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NzBTaUZYVzhiT2tCWFlRck9QUDNDRWh5OEt6X1hrWktBSU4yQmpEQ2V3MWF2SUhKalNKb0stRHNyQUNtbTNBbXZyaE1rbGZEaUpPb0oyVFEtZjg?oc=5",
-   "source": "BBC",
-   "published": "2026-12-04T12:41:08Z",
-   "since": "2026-12-04T08:19:30Z"
-  },
   {
    "kind": "repo",
    "title": "rinbayconra1977/mit-institute-free-ai-api",
-   "stars": 477,
+   "stars": 724,
    "note": " · new this week",
    "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
    "source": "GitHub",
@@ -63,7 +33,7 @@
   {
    "kind": "repo",
    "title": "okimesem1983/blender-ai-mcp-addon",
-   "stars": 471,
+   "stars": 712,
    "note": " · new this week",
    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
    "source": "GitHub",
@@ -73,7 +43,7 @@
   {
    "kind": "repo",
    "title": "l0K1ngg/how-to-train-your-gpt-zh",
-   "stars": 397,
+   "stars": 431,
    "note": "Jupyter Notebook · new this week",
    "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
    "source": "GitHub",
@@ -83,7 +53,7 @@
   {
    "kind": "repo",
    "title": "ForceCarpenterHearth/freellmapi-hub",
-   "stars": 212,
+   "stars": 213,
    "note": " · new this week",
    "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
    "source": "GitHub",
@@ -102,8 +72,18 @@
   },
   {
    "kind": "repo",
+   "title": "zellige-ai/basinkv",
+   "stars": 200,
+   "note": "Python · new this week",
+   "url": "https://github.com/zellige-ai/basinkv",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "wrong-nebula/forma",
-   "stars": 8180,
+   "stars": 9123,
    "note": "Rust · new this week",
    "url": "https://github.com/wrong-nebula/forma",
    "source": "GitHub",
@@ -113,7 +93,7 @@
   {
    "kind": "repo",
    "title": "mxhm11cr/WSM",
-   "stars": 3375,
+   "stars": 3594,
    "note": "C++ · new this week",
    "url": "https://github.com/mxhm11cr/WSM",
    "source": "GitHub",
@@ -123,7 +103,7 @@
   {
    "kind": "repo",
    "title": "luka0x12/Lyra",
-   "stars": 1494,
+   "stars": 1611,
    "note": "Python · new this week",
    "url": "https://github.com/luka0x12/Lyra",
    "source": "GitHub",
@@ -133,7 +113,7 @@
   {
    "kind": "repo",
    "title": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1228,
+   "stars": 1250,
    "note": "HTML · new this week",
    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
    "source": "GitHub",
@@ -143,25 +123,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 858,
-   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "source": "Hacker News",
-   "url": "https://an.dywa.ng/ecc.html",
-   "discuss": "https://news.ycombinator.com/item?id=50762585"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 551,
-   "title": "Intellectual Debt After Generative AI",
-   "source": "Hacker News",
-   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "discuss": "https://news.ycombinator.com/item?id=50757517"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 478,
+   "points": 751,
    "title": "My OpenAI Dot made a discovery without me asking",
    "source": "Hacker News",
    "url": "https://echo.ls/dots-cwc/",
@@ -170,47 +132,47 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 346,
-   "title": "Claude still falls for old jailbreak exploits",
+   "points": 643,
+   "title": "Intellectual Debt After Generative AI",
    "source": "Hacker News",
-   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "discuss": "https://news.ycombinator.com/item?id=50764475"
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "discuss": "https://news.ycombinator.com/item?id=50757517"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 324,
-   "title": "An OS with no threads: The Actor Model",
+   "points": 100,
+   "title": "Claude refuses to share information on Dario Amodei's wife",
    "source": "Hacker News",
-   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-   "discuss": "https://news.ycombinator.com/item?id=50758542"
+   "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+   "discuss": "https://news.ycombinator.com/item?id=50773686"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 168,
-   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "points": 40,
+   "title": "OpenAI mcpfs: MCP Filesystem Tools",
    "source": "Hacker News",
-   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-   "discuss": "https://news.ycombinator.com/item?id=50769342"
+   "url": "https://github.com/openai/mcpfs",
+   "discuss": "https://news.ycombinator.com/item?id=50773105"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 165,
-   "title": "Measuring model capabilities for pacing the frontier",
+   "points": 17,
+   "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
    "source": "Hacker News",
-   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-   "discuss": "https://news.ycombinator.com/item?id=50765700"
+   "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+   "discuss": "https://news.ycombinator.com/item?id=50774533"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 164,
-   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+   "points": 7,
+   "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
    "source": "Hacker News",
-   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-   "discuss": "https://news.ycombinator.com/item?id=50767519"
+   "url": "https://kidger.site/thoughts/just-know-stuff/",
+   "discuss": "https://news.ycombinator.com/item?id=50773386"
   },
   {
    "kind": "news",

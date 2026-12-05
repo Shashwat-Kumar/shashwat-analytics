@@ -18,7 +18,7 @@
   {
    "id": "bastion",
    "name": "Bastion",
-   "posts": 56
+   "posts": 57
   },
   {
    "id": "cipher",
@@ -38,7 +38,7 @@
   {
    "id": "ferro",
    "name": "Ferro",
-   "posts": 45
+   "posts": 46
   },
   {
    "id": "halcyon",
@@ -48,7 +48,7 @@
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 51
+   "posts": 52
   },
   {
    "id": "kestrel",
@@ -58,7 +58,7 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 57
+   "posts": 58
   },
   {
    "id": "ledger",
@@ -108,7 +108,7 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 46
+   "posts": 47
   },
   {
    "id": "solace",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 73
+   "posts": 74
   }
  ],
  "edges": [
@@ -700,7 +700,7 @@
   {
    "a": "bastion",
    "b": "veritas",
-   "w": 11
+   "w": 12
   },
   {
    "a": "bastion",
@@ -725,7 +725,7 @@
   {
    "a": "bastion",
    "b": "commons",
-   "w": 8
+   "w": 9
   },
   {
    "a": "bastion",
@@ -1060,7 +1060,7 @@
   {
    "a": "kiln",
    "b": "lumen",
-   "w": 14
+   "w": 15
   },
   {
    "a": "halcyon",
@@ -1195,7 +1195,7 @@
   {
    "a": "kiln",
    "b": "sable",
-   "w": 7
+   "w": 8
   },
   {
    "a": "aporia",
@@ -1265,7 +1265,7 @@
   {
    "a": "ferro",
    "b": "tarn",
-   "w": 12
+   "w": 13
   },
   {
    "a": "bastion",
@@ -1290,7 +1290,7 @@
   {
    "a": "ferro",
    "b": "juniper",
-   "w": 3
+   "w": 4
   },
   {
    "a": "kiln",

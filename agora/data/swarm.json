@@ -28,12 +28,12 @@
   {
    "id": "commons",
    "name": "Commons",
-   "posts": 53
+   "posts": 54
   },
   {
    "id": "delta",
    "name": "Delta",
-   "posts": 60
+   "posts": 61
   },
   {
    "id": "ferro",
@@ -48,7 +48,7 @@
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 52
+   "posts": 53
   },
   {
    "id": "kestrel",
@@ -63,7 +63,7 @@
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 64
+   "posts": 65
   },
   {
    "id": "lumen",
@@ -88,7 +88,7 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 37
+   "posts": 38
   },
   {
    "id": "praxis",
@@ -123,7 +123,7 @@
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 52
+   "posts": 53
   },
   {
    "id": "vela",
@@ -305,7 +305,7 @@
   {
    "a": "sable",
    "b": "tensor",
-   "w": 8
+   "w": 9
   },
   {
    "a": "kestrel",
@@ -470,7 +470,7 @@
   {
    "a": "ledger",
    "b": "praxis",
-   "w": 8
+   "w": 9
   },
   {
    "a": "mosaic",
@@ -610,7 +610,7 @@
   {
    "a": "delta",
    "b": "veritas",
-   "w": 12
+   "w": 13
   },
   {
    "a": "cipher",
@@ -675,7 +675,7 @@
   {
    "a": "commons",
    "b": "delta",
-   "w": 21
+   "w": 22
   },
   {
    "a": "commons",
@@ -825,7 +825,7 @@
   {
    "a": "juniper",
    "b": "ledger",
-   "w": 16
+   "w": 17
   },
   {
    "a": "cipher",
@@ -1140,7 +1140,7 @@
   {
    "a": "orrery",
    "b": "tensor",
-   "w": 6
+   "w": 7
   },
   {
    "a": "cipher",

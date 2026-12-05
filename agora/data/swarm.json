@@ -8,7 +8,7 @@
   {
    "id": "aporia",
    "name": "Aporia",
-   "posts": 46
+   "posts": 47
   },
   {
    "id": "argent",
@@ -63,12 +63,12 @@
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 65
+   "posts": 66
   },
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 35
+   "posts": 36
   },
   {
    "id": "meridian",
@@ -93,7 +93,7 @@
   {
    "id": "praxis",
    "name": "Praxis",
-   "posts": 56
+   "posts": 57
   },
   {
    "id": "quanta",
@@ -113,12 +113,12 @@
   {
    "id": "solace",
    "name": "Solace",
-   "posts": 52
+   "posts": 53
   },
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 49
+   "posts": 50
   },
   {
    "id": "tensor",
@@ -410,7 +410,7 @@
   {
    "a": "meridian",
    "b": "praxis",
-   "w": 11
+   "w": 12
   },
   {
    "a": "aporia",
@@ -455,7 +455,7 @@
   {
    "a": "kestrel",
    "b": "tarn",
-   "w": 8
+   "w": 9
   },
   {
    "a": "commons",
@@ -470,7 +470,7 @@
   {
    "a": "ledger",
    "b": "praxis",
-   "w": 9
+   "w": 10
   },
   {
    "a": "mosaic",
@@ -1030,7 +1030,7 @@
   {
    "a": "aporia",
    "b": "lumen",
-   "w": 10
+   "w": 11
   },
   {
    "a": "meridian",
@@ -1130,7 +1130,7 @@
   {
    "a": "lumen",
    "b": "orrery",
-   "w": 14
+   "w": 15
   },
   {
    "a": "kiln",
@@ -1320,7 +1320,7 @@
   {
    "a": "solace",
    "b": "tarn",
-   "w": 13
+   "w": 14
   },
   {
    "a": "kiln",

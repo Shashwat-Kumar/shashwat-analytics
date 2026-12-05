@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T23:58:10Z",
+ "generated_at": "2026-12-05T07:31:39Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-  "url": "https://an.dywa.ng/ecc.html",
+  "title": "My OpenAI Dot made a discovery without me asking",
+  "url": "https://echo.ls/dots-cwc/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50762585",
-  "points": 704,
-  "comments": 501,
-  "published": "2026-12-04T16:00:11Z",
-  "since": "2026-12-04T17:10:26Z"
+  "discuss": "https://news.ycombinator.com/item?id=50768834",
+  "points": 478,
+  "comments": 200,
+  "published": "2026-12-05T00:32:42Z",
+  "since": "2026-12-05T07:31:39Z"
  },
  "voice": {
   "kind": "voice",
@@ -52,28 +52,8 @@
   },
   {
    "kind": "repo",
-   "title": "l0K1ngg/how-to-train-your-gpt-zh",
-   "stars": 373,
-   "note": "Jupyter Notebook · new this week",
-   "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "okimesem1983/blender-ai-mcp-addon",
-   "stars": 249,
-   "note": " · new this week",
-   "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "rinbayconra1977/mit-institute-free-ai-api",
-   "stars": 247,
+   "stars": 477,
    "note": " · new this week",
    "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
    "source": "GitHub",
@@ -82,8 +62,28 @@
   },
   {
    "kind": "repo",
+   "title": "okimesem1983/blender-ai-mcp-addon",
+   "stars": 471,
+   "note": " · new this week",
+   "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "l0K1ngg/how-to-train-your-gpt-zh",
+   "stars": 397,
+   "note": "Jupyter Notebook · new this week",
+   "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "ForceCarpenterHearth/freellmapi-hub",
-   "stars": 213,
+   "stars": 212,
    "note": " · new this week",
    "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
    "source": "GitHub",
@@ -93,7 +93,7 @@
   {
    "kind": "repo",
    "title": "scarletdonorhovel/kiri-agent-extended",
-   "stars": 210,
+   "stars": 209,
    "note": " · new this week",
    "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
    "source": "GitHub",
@@ -102,18 +102,8 @@
   },
   {
    "kind": "repo",
-   "title": "Oathbreaker-AI/oathburn",
-   "stars": 206,
-   "note": "Python · new this week",
-   "url": "https://github.com/Oathbreaker-AI/oathburn",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "wrong-nebula/forma",
-   "stars": 7697,
+   "stars": 8180,
    "note": "Rust · new this week",
    "url": "https://github.com/wrong-nebula/forma",
    "source": "GitHub",
@@ -123,7 +113,7 @@
   {
    "kind": "repo",
    "title": "mxhm11cr/WSM",
-   "stars": 3155,
+   "stars": 3375,
    "note": "C++ · new this week",
    "url": "https://github.com/mxhm11cr/WSM",
    "source": "GitHub",
@@ -132,20 +122,20 @@
   },
   {
    "kind": "repo",
-   "title": "Nwflower/Reims-Go",
-   "stars": 2295,
-   "note": "Go · new this week",
-   "url": "https://github.com/Nwflower/Reims-Go",
+   "title": "luka0x12/Lyra",
+   "stars": 1494,
+   "note": "Python · new this week",
+   "url": "https://github.com/luka0x12/Lyra",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
   },
   {
    "kind": "repo",
-   "title": "lobomfz/VIctory-xmem",
-   "stars": 2085,
-   "note": "Rust · new this week",
-   "url": "https://github.com/lobomfz/VIctory-xmem",
+   "title": "paipiange/uncensored-nsfw-ai-zh",
+   "stars": 1228,
+   "note": "HTML · new this week",
+   "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -153,7 +143,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 704,
+   "points": 858,
    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "source": "Hacker News",
    "url": "https://an.dywa.ng/ecc.html",
@@ -162,7 +152,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 452,
+   "points": 551,
    "title": "Intellectual Debt After Generative AI",
    "source": "Hacker News",
    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
@@ -171,16 +161,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 283,
-   "title": "An OS with no threads: The Actor Model",
+   "points": 478,
+   "title": "My OpenAI Dot made a discovery without me asking",
    "source": "Hacker News",
-   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-   "discuss": "https://news.ycombinator.com/item?id=50758542"
+   "url": "https://echo.ls/dots-cwc/",
+   "discuss": "https://news.ycombinator.com/item?id=50768834"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 262,
+   "points": 346,
    "title": "Claude still falls for old jailbreak exploits",
    "source": "Hacker News",
    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
@@ -189,7 +179,25 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 114,
+   "points": 324,
+   "title": "An OS with no threads: The Actor Model",
+   "source": "Hacker News",
+   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+   "discuss": "https://news.ycombinator.com/item?id=50758542"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 168,
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "source": "Hacker News",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "discuss": "https://news.ycombinator.com/item?id=50769342"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 165,
    "title": "Measuring model capabilities for pacing the frontier",
    "source": "Hacker News",
    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
@@ -198,20 +206,25 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 90,
-   "title": "C64 3D first person game written in assembly by an LLM",
+   "points": 164,
+   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
    "source": "Hacker News",
-   "url": "https://github.com/needlestack/lest-c64",
-   "discuss": "https://news.ycombinator.com/item?id=50765708"
+   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "discuss": "https://news.ycombinator.com/item?id=50767519"
   },
   {
    "kind": "news",
-   "tag": "HN",
-   "points": 15,
-   "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-   "source": "Hacker News",
-   "url": "https://offlaneai.com/",
-   "discuss": "https://news.ycombinator.com/item?id=50766754"
+   "tag": "AI",
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
   },
   {
    "kind": "news",
@@ -226,20 +239,6 @@
    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "The biggest obstacle to runaway AI is paying for compute",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
   },
   {
    "kind": "news",

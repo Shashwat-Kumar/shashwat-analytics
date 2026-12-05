@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T16:33:12Z",
+ "generated_at": "2026-12-05T22:48:31Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Claude refuses to share information on Dario Amodei's wife",
-  "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50773686",
-  "points": 100,
-  "comments": 49,
-  "published": "2026-12-05T14:04:26Z",
-  "since": "2026-12-05T16:33:12Z"
+  "discuss": "https://news.ycombinator.com/item?id=50775641",
+  "points": 727,
+  "comments": 557,
+  "published": "2026-12-05T17:22:31Z",
+  "since": "2026-12-05T22:48:31Z"
  },
  "voice": null,
  "voices": [],
@@ -23,7 +23,7 @@
   {
    "kind": "repo",
    "title": "rinbayconra1977/mit-institute-free-ai-api",
-   "stars": 724,
+   "stars": 915,
    "note": " · new this week",
    "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
    "source": "GitHub",
@@ -33,7 +33,7 @@
   {
    "kind": "repo",
    "title": "okimesem1983/blender-ai-mcp-addon",
-   "stars": 712,
+   "stars": 898,
    "note": " · new this week",
    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
    "source": "GitHub",
@@ -43,7 +43,7 @@
   {
    "kind": "repo",
    "title": "l0K1ngg/how-to-train-your-gpt-zh",
-   "stars": 431,
+   "stars": 434,
    "note": "Jupyter Notebook · new this week",
    "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "scarletdonorhovel/kiri-agent-extended",
-   "stars": 209,
+   "stars": 210,
    "note": " · new this week",
    "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
    "source": "GitHub",
@@ -73,7 +73,7 @@
   {
    "kind": "repo",
    "title": "zellige-ai/basinkv",
-   "stars": 200,
+   "stars": 205,
    "note": "Python · new this week",
    "url": "https://github.com/zellige-ai/basinkv",
    "source": "GitHub",
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "wrong-nebula/forma",
-   "stars": 9123,
+   "stars": 9646,
    "note": "Rust · new this week",
    "url": "https://github.com/wrong-nebula/forma",
    "source": "GitHub",
@@ -93,7 +93,7 @@
   {
    "kind": "repo",
    "title": "mxhm11cr/WSM",
-   "stars": 3594,
+   "stars": 3690,
    "note": "C++ · new this week",
    "url": "https://github.com/mxhm11cr/WSM",
    "source": "GitHub",
@@ -103,7 +103,7 @@
   {
    "kind": "repo",
    "title": "luka0x12/Lyra",
-   "stars": 1611,
+   "stars": 1634,
    "note": "Python · new this week",
    "url": "https://github.com/luka0x12/Lyra",
    "source": "GitHub",
@@ -112,10 +112,10 @@
   },
   {
    "kind": "repo",
-   "title": "paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1250,
-   "note": "HTML · new this week",
-   "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+   "title": "gamingwithhomie/larp",
+   "stars": 1518,
+   "note": "HLSL · new this week",
+   "url": "https://github.com/gamingwithhomie/larp",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -123,34 +123,34 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 751,
-   "title": "My OpenAI Dot made a discovery without me asking",
+   "points": 727,
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "source": "Hacker News",
-   "url": "https://echo.ls/dots-cwc/",
-   "discuss": "https://news.ycombinator.com/item?id=50768834"
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "discuss": "https://news.ycombinator.com/item?id=50775641"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 643,
-   "title": "Intellectual Debt After Generative AI",
+   "points": 267,
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
    "source": "Hacker News",
-   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "discuss": "https://news.ycombinator.com/item?id=50757517"
+   "url": "https://mistral.ai/products/vibe/",
+   "discuss": "https://news.ycombinator.com/item?id=50774578"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 100,
-   "title": "Claude refuses to share information on Dario Amodei's wife",
+   "points": 174,
+   "title": "Anthropic is not living up to its ideals",
    "source": "Hacker News",
-   "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-   "discuss": "https://news.ycombinator.com/item?id=50773686"
+   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "discuss": "https://news.ycombinator.com/item?id=50777628"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 40,
+   "points": 104,
    "title": "OpenAI mcpfs: MCP Filesystem Tools",
    "source": "Hacker News",
    "url": "https://github.com/openai/mcpfs",
@@ -159,20 +159,59 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 17,
-   "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+   "points": 93,
+   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
    "source": "Hacker News",
-   "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-   "discuss": "https://news.ycombinator.com/item?id=50774533"
+   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "discuss": "https://news.ycombinator.com/item?id=50773867"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 7,
-   "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+   "points": 78,
+   "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
    "source": "Hacker News",
    "url": "https://kidger.site/thoughts/just-know-stuff/",
    "discuss": "https://news.ycombinator.com/item?id=50773386"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 70,
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "source": "Hacker News",
+   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "discuss": "https://news.ycombinator.com/item?id=50777949"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 58,
+   "title": "A growing number of heists target cargoes of kit for data centres",
+   "source": "Hacker News",
+   "url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+   "discuss": "https://news.ycombinator.com/item?id=50773480"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Jensen Huang does not recall",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
   },
   {
    "kind": "news",
@@ -180,27 +219,6 @@
    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
   },
   {
    "kind": "news",

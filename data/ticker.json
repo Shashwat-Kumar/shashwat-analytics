@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T12:34:50Z",
+ "generated_at": "2026-12-06T20:54:26Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,32 +8,22 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+  "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50775641",
-  "points": 1137,
-  "comments": 754,
-  "published": "2026-12-05T17:22:31Z",
-  "since": "2026-12-05T22:48:31Z"
+  "discuss": "https://news.ycombinator.com/item?id=50784883",
+  "points": 615,
+  "comments": 233,
+  "published": "2026-12-06T16:04:41Z",
+  "since": "2026-12-06T20:54:26Z"
  },
  "voice": null,
  "voices": [],
  "items": [
   {
    "kind": "repo",
-   "title": "rinbayconra1977/mit-institute-free-ai-api",
-   "stars": 1369,
-   "note": " · new this week",
-   "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "okimesem1983/blender-ai-mcp-addon",
-   "stars": 1344,
+   "stars": 1577,
    "note": " · new this week",
    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
    "source": "GitHub",
@@ -42,8 +32,18 @@
   },
   {
    "kind": "repo",
+   "title": "HKUDS/Game-Anything",
+   "stars": 505,
+   "note": "JavaScript · new this week",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "l0K1ngg/how-to-train-your-gpt-zh",
-   "stars": 448,
+   "stars": 454,
    "note": "Jupyter Notebook · new this week",
    "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "zellige-ai/basinkv",
-   "stars": 209,
+   "stars": 210,
    "note": "Python · new this week",
    "url": "https://github.com/zellige-ai/basinkv",
    "source": "GitHub",
@@ -73,7 +73,7 @@
   {
    "kind": "repo",
    "title": "scarletdonorhovel/kiri-agent-extended",
-   "stars": 209,
+   "stars": 208,
    "note": " · new this week",
    "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
    "source": "GitHub",
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "wrong-nebula/forma",
-   "stars": 10656,
+   "stars": 11074,
    "note": "Rust · new this week",
    "url": "https://github.com/wrong-nebula/forma",
    "source": "GitHub",
@@ -92,18 +92,8 @@
   },
   {
    "kind": "repo",
-   "title": "mxhm11cr/WSM",
-   "stars": 4048,
-   "note": "C++ · new this week",
-   "url": "https://github.com/mxhm11cr/WSM",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "gamingwithhomie/larp",
-   "stars": 3870,
+   "stars": 5292,
    "note": "HLSL · new this week",
    "url": "https://github.com/gamingwithhomie/larp",
    "source": "GitHub",
@@ -112,8 +102,18 @@
   },
   {
    "kind": "repo",
+   "title": "mxhm11cr/WSM",
+   "stars": 4346,
+   "note": "C++ · new this week",
+   "url": "https://github.com/mxhm11cr/WSM",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
    "title": "openai/mcpfs",
-   "stars": 2199,
+   "stars": 2478,
    "note": "Rust · new this week",
    "url": "https://github.com/openai/mcpfs",
    "source": "GitHub",
@@ -123,25 +123,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1137,
-   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "points": 615,
+   "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
    "source": "Hacker News",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "discuss": "https://news.ycombinator.com/item?id=50775641"
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "discuss": "https://news.ycombinator.com/item?id=50784883"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 434,
-   "title": "Mistral Vibe: The coding agent for chonky codebases",
-   "source": "Hacker News",
-   "url": "https://mistral.ai/products/vibe/",
-   "discuss": "https://news.ycombinator.com/item?id=50774578"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 383,
+   "points": 507,
    "title": "The bitter lesson for agent memory",
    "source": "Hacker News",
    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
@@ -150,7 +141,25 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 227,
+   "points": 483,
+   "title": "LLM UI Smells and How to Avoid Them",
+   "source": "Hacker News",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "discuss": "https://news.ycombinator.com/item?id=50783703"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 435,
+   "title": "Local models are good enough now",
+   "source": "Hacker News",
+   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "discuss": "https://news.ycombinator.com/item?id=50783316"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 386,
    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
    "source": "Hacker News",
    "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
@@ -159,29 +168,43 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 226,
-   "title": "I gave Claude a $100 drone and some instructions",
+   "points": 308,
+   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
    "source": "Hacker News",
-   "url": "https://oleksgorpynich.com/blog/claude-drone",
-   "discuss": "https://news.ycombinator.com/item?id=50778976"
+   "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+   "discuss": "https://news.ycombinator.com/item?id=50784182"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 99,
-   "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+   "points": 64,
+   "title": "Mid-conversation system instructions in the Gemini API",
    "source": "Hacker News",
-   "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-   "discuss": "https://news.ycombinator.com/item?id=50755200"
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "discuss": "https://news.ycombinator.com/item?id=50785466"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 83,
-   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+   "points": 21,
+   "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
    "source": "Hacker News",
-   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-   "discuss": "https://news.ycombinator.com/item?id=50780294"
+   "url": "https://opsh.dev/",
+   "discuss": "https://news.ycombinator.com/item?id=50785564"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
   },
   {
    "kind": "news",
@@ -196,20 +219,6 @@
    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Jensen Huang does not recall",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
   },
   {
    "kind": "news",

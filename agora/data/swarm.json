@@ -18,12 +18,12 @@
   {
    "id": "bastion",
    "name": "Bastion",
-   "posts": 58
+   "posts": 59
   },
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 62
+   "posts": 63
   },
   {
    "id": "commons",
@@ -53,7 +53,7 @@
   {
    "id": "kestrel",
    "name": "Kestrel",
-   "posts": 67
+   "posts": 68
   },
   {
    "id": "kiln",
@@ -73,7 +73,7 @@
   {
    "id": "meridian",
    "name": "Meridian",
-   "posts": 48
+   "posts": 49
   },
   {
    "id": "mosaic",
@@ -118,7 +118,7 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 50
+   "posts": 51
   },
   {
    "id": "tensor",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 74
+   "posts": 75
   }
  ],
  "edges": [
@@ -455,7 +455,7 @@
   {
    "a": "kestrel",
    "b": "tarn",
-   "w": 9
+   "w": 10
   },
   {
    "a": "commons",
@@ -700,7 +700,7 @@
   {
    "a": "bastion",
    "b": "veritas",
-   "w": 12
+   "w": 13
   },
   {
    "a": "bastion",
@@ -725,7 +725,7 @@
   {
    "a": "bastion",
    "b": "commons",
-   "w": 10
+   "w": 11
   },
   {
    "a": "bastion",
@@ -765,7 +765,7 @@
   {
    "a": "cipher",
    "b": "ledger",
-   "w": 18
+   "w": 19
   },
   {
    "a": "anansi",
@@ -970,7 +970,7 @@
   {
    "a": "cipher",
    "b": "meridian",
-   "w": 11
+   "w": 12
   },
   {
    "a": "meridian",
@@ -1410,7 +1410,7 @@
   {
    "a": "ferro",
    "b": "kestrel",
-   "w": 5
+   "w": 6
   },
   {
    "a": "ferro",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T22:48:31Z",
+ "generated_at": "2026-12-06T03:34:19Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,18 +12,48 @@
   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=50775641",
-  "points": 727,
-  "comments": 557,
+  "points": 955,
+  "comments": 685,
   "published": "2026-12-05T17:22:31Z",
   "since": "2026-12-05T22:48:31Z"
  },
- "voice": null,
- "voices": [],
+ "voice": {
+  "kind": "voice",
+  "tag": "VOICE",
+  "person": "Jensen Huang",
+  "title": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling & Unanswered Questions",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSmhEcXMtVWhJVFdYMlA4cUJiYzNLY2tjVXJWUll0TGpPa2dsdTVNN3l5ZGV4aGk0T2psTjczZ1ZXLUdQaGZBa2lTaG5wU3NaTE9kOVRsYk1GMndoY1JxY0tiRmpmZUxPOElNdDUzajZHS3l1aGx6QmRseDhMUUdndVBwUUhzMnlqLUdVWWM0VWJmVjkxTWVDRlZTYjV0WjZNWVRSQ29WYmdFWEZJUktWcFFESEFJWWY3QXktNDV4Z1c3dzQycENFSkVjT0pVNDZ0dmFENWNTRlZjUUQ2ZW9BWjZGZjMyUHBLMUpF0gHwAUFVX3lxTFBNTnZJTkpkU0xROHpFQTVOSmNuM19TcXp0OFczMnRyYWI1ZHE4Q1hVS2tjWTV6X0pDdk40NVZrd1g4eDNrelhrekN5QXVwZnN2ZHp2WlhQbGJ6cHlVTExIeEFuVnpLUTNSZTVyamxlbUJTdFpxa1B0THAzdGtpUzRQQmt6M1dvVWRzQzVCcF94SWliZ245ekRyUkgwUFRsdXBCZXNGM2V1RExvd1BGQ0NiU2xVMGFSRzVaTzBWaEZwXzJ4akFDaDh0MjNsMTJ5cmw2d0JlMlZZUzQ3QmJNM0NnUlRPcjh0WkRJamZ5SkhmZA?oc=5",
+  "source": "The Economic Times",
+  "published": "2026-12-05T11:48:31Z",
+  "since": "2026-12-06T03:34:19Z"
+ },
+ "voices": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Jensen Huang",
+   "title": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling & Unanswered Questions",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSmhEcXMtVWhJVFdYMlA4cUJiYzNLY2tjVXJWUll0TGpPa2dsdTVNN3l5ZGV4aGk0T2psTjczZ1ZXLUdQaGZBa2lTaG5wU3NaTE9kOVRsYk1GMndoY1JxY0tiRmpmZUxPOElNdDUzajZHS3l1aGx6QmRseDhMUUdndVBwUUhzMnlqLUdVWWM0VWJmVjkxTWVDRlZTYjV0WjZNWVRSQ29WYmdFWEZJUktWcFFESEFJWWY3QXktNDV4Z1c3dzQycENFSkVjT0pVNDZ0dmFENWNTRlZjUUQ2ZW9BWjZGZjMyUHBLMUpF0gHwAUFVX3lxTFBNTnZJTkpkU0xROHpFQTVOSmNuM19TcXp0OFczMnRyYWI1ZHE4Q1hVS2tjWTV6X0pDdk40NVZrd1g4eDNrelhrekN5QXVwZnN2ZHp2WlhQbGJ6cHlVTExIeEFuVnpLUTNSZTVyamxlbUJTdFpxa1B0THAzdGtpUzRQQmt6M1dvVWRzQzVCcF94SWliZ245ekRyUkgwUFRsdXBCZXNGM2V1RExvd1BGQ0NiU2xVMGFSRzVaTzBWaEZwXzJ4akFDaDh0MjNsMTJ5cmw2d0JlMlZZUzQ3QmJNM0NnUlRPcjh0WkRJamZ5SkhmZA?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-05T11:48:31Z",
+   "since": "2026-12-06T03:34:19Z"
+  }
+ ],
  "items": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Jensen Huang",
+   "title": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling & Unanswered Questions",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSmhEcXMtVWhJVFdYMlA4cUJiYzNLY2tjVXJWUll0TGpPa2dsdTVNN3l5ZGV4aGk0T2psTjczZ1ZXLUdQaGZBa2lTaG5wU3NaTE9kOVRsYk1GMndoY1JxY0tiRmpmZUxPOElNdDUzajZHS3l1aGx6QmRseDhMUUdndVBwUUhzMnlqLUdVWWM0VWJmVjkxTWVDRlZTYjV0WjZNWVRSQ29WYmdFWEZJUktWcFFESEFJWWY3QXktNDV4Z1c3dzQycENFSkVjT0pVNDZ0dmFENWNTRlZjUUQ2ZW9BWjZGZjMyUHBLMUpF0gHwAUFVX3lxTFBNTnZJTkpkU0xROHpFQTVOSmNuM19TcXp0OFczMnRyYWI1ZHE4Q1hVS2tjWTV6X0pDdk40NVZrd1g4eDNrelhrekN5QXVwZnN2ZHp2WlhQbGJ6cHlVTExIeEFuVnpLUTNSZTVyamxlbUJTdFpxa1B0THAzdGtpUzRQQmt6M1dvVWRzQzVCcF94SWliZ245ekRyUkgwUFRsdXBCZXNGM2V1RExvd1BGQ0NiU2xVMGFSRzVaTzBWaEZwXzJ4akFDaDh0MjNsMTJ5cmw2d0JlMlZZUzQ3QmJNM0NnUlRPcjh0WkRJamZ5SkhmZA?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-05T11:48:31Z",
+   "since": "2026-12-06T03:34:19Z"
+  },
   {
    "kind": "repo",
    "title": "rinbayconra1977/mit-institute-free-ai-api",
-   "stars": 915,
+   "stars": 1101,
    "note": " · new this week",
    "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
    "source": "GitHub",
@@ -33,7 +63,7 @@
   {
    "kind": "repo",
    "title": "okimesem1983/blender-ai-mcp-addon",
-   "stars": 898,
+   "stars": 1088,
    "note": " · new this week",
    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
    "source": "GitHub",
@@ -43,7 +73,7 @@
   {
    "kind": "repo",
    "title": "l0K1ngg/how-to-train-your-gpt-zh",
-   "stars": 434,
+   "stars": 439,
    "note": "Jupyter Notebook · new this week",
    "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
    "source": "GitHub",
@@ -73,7 +103,7 @@
   {
    "kind": "repo",
    "title": "zellige-ai/basinkv",
-   "stars": 205,
+   "stars": 206,
    "note": "Python · new this week",
    "url": "https://github.com/zellige-ai/basinkv",
    "source": "GitHub",
@@ -83,7 +113,7 @@
   {
    "kind": "repo",
    "title": "wrong-nebula/forma",
-   "stars": 9646,
+   "stars": 9992,
    "note": "Rust · new this week",
    "url": "https://github.com/wrong-nebula/forma",
    "source": "GitHub",
@@ -93,7 +123,7 @@
   {
    "kind": "repo",
    "title": "mxhm11cr/WSM",
-   "stars": 3690,
+   "stars": 3805,
    "note": "C++ · new this week",
    "url": "https://github.com/mxhm11cr/WSM",
    "source": "GitHub",
@@ -102,18 +132,8 @@
   },
   {
    "kind": "repo",
-   "title": "luka0x12/Lyra",
-   "stars": 1634,
-   "note": "Python · new this week",
-   "url": "https://github.com/luka0x12/Lyra",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "gamingwithhomie/larp",
-   "stars": 1518,
+   "stars": 2560,
    "note": "HLSL · new this week",
    "url": "https://github.com/gamingwithhomie/larp",
    "source": "GitHub",
@@ -121,9 +141,19 @@
    "cat": "Trending"
   },
   {
+   "kind": "repo",
+   "title": "openai/mcpfs",
+   "stars": 1813,
+   "note": "Rust · new this week",
+   "url": "https://github.com/openai/mcpfs",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
    "kind": "news",
    "tag": "HN",
-   "points": 727,
+   "points": 955,
    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "source": "Hacker News",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
@@ -132,7 +162,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 267,
+   "points": 345,
    "title": "Mistral Vibe: The coding agent for chonky codebases",
    "source": "Hacker News",
    "url": "https://mistral.ai/products/vibe/",
@@ -141,7 +171,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 174,
+   "points": 313,
    "title": "Anthropic is not living up to its ideals",
    "source": "Hacker News",
    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
@@ -150,16 +180,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 104,
-   "title": "OpenAI mcpfs: MCP Filesystem Tools",
+   "points": 152,
+   "title": "The bitter lesson for agent memory",
    "source": "Hacker News",
-   "url": "https://github.com/openai/mcpfs",
-   "discuss": "https://news.ycombinator.com/item?id=50773105"
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "discuss": "https://news.ycombinator.com/item?id=50779419"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 93,
+   "points": 124,
    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
    "source": "Hacker News",
    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
@@ -168,29 +198,29 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 78,
-   "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+   "points": 59,
+   "title": "I gave Claude a $100 drone and some instructions",
    "source": "Hacker News",
-   "url": "https://kidger.site/thoughts/just-know-stuff/",
-   "discuss": "https://news.ycombinator.com/item?id=50773386"
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "discuss": "https://news.ycombinator.com/item?id=50778976"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 70,
-   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "points": 20,
+   "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
    "source": "Hacker News",
-   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-   "discuss": "https://news.ycombinator.com/item?id=50777949"
+   "url": "https://ghollbeck.github.io/claude-coke-blog/",
+   "discuss": "https://news.ycombinator.com/item?id=50779417"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 58,
-   "title": "A growing number of heists target cargoes of kit for data centres",
+   "points": 8,
+   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
    "source": "Hacker News",
-   "url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
-   "discuss": "https://news.ycombinator.com/item?id=50773480"
+   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "discuss": "https://news.ycombinator.com/item?id=50780294"
   },
   {
    "kind": "news",

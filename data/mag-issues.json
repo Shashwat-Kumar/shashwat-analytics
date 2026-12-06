@@ -152,5 +152,17 @@
    "ai-scam-reports-fivefold",
    "workshop-33-green-runs"
   ]
+ },
+ {
+  "no": 12,
+  "date": "2026-12-07",
+  "title": "The front-door issue",
+  "articles": [
+   "banks-shut-the-side-door",
+   "india-collection-bots-model-rules",
+   "two-vendors-one-model",
+   "ai-found-the-cracks-first",
+   "workshop-red-was-the-fix"
+  ]
  }
 ]

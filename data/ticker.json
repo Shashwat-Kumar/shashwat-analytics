@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T03:34:19Z",
+ "generated_at": "2026-12-06T12:34:50Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,48 +12,18 @@
   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=50775641",
-  "points": 955,
-  "comments": 685,
+  "points": 1137,
+  "comments": 754,
   "published": "2026-12-05T17:22:31Z",
   "since": "2026-12-05T22:48:31Z"
  },
- "voice": {
-  "kind": "voice",
-  "tag": "VOICE",
-  "person": "Jensen Huang",
-  "title": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling & Unanswered Questions",
-  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSmhEcXMtVWhJVFdYMlA4cUJiYzNLY2tjVXJWUll0TGpPa2dsdTVNN3l5ZGV4aGk0T2psTjczZ1ZXLUdQaGZBa2lTaG5wU3NaTE9kOVRsYk1GMndoY1JxY0tiRmpmZUxPOElNdDUzajZHS3l1aGx6QmRseDhMUUdndVBwUUhzMnlqLUdVWWM0VWJmVjkxTWVDRlZTYjV0WjZNWVRSQ29WYmdFWEZJUktWcFFESEFJWWY3QXktNDV4Z1c3dzQycENFSkVjT0pVNDZ0dmFENWNTRlZjUUQ2ZW9BWjZGZjMyUHBLMUpF0gHwAUFVX3lxTFBNTnZJTkpkU0xROHpFQTVOSmNuM19TcXp0OFczMnRyYWI1ZHE4Q1hVS2tjWTV6X0pDdk40NVZrd1g4eDNrelhrekN5QXVwZnN2ZHp2WlhQbGJ6cHlVTExIeEFuVnpLUTNSZTVyamxlbUJTdFpxa1B0THAzdGtpUzRQQmt6M1dvVWRzQzVCcF94SWliZ245ekRyUkgwUFRsdXBCZXNGM2V1RExvd1BGQ0NiU2xVMGFSRzVaTzBWaEZwXzJ4akFDaDh0MjNsMTJ5cmw2d0JlMlZZUzQ3QmJNM0NnUlRPcjh0WkRJamZ5SkhmZA?oc=5",
-  "source": "The Economic Times",
-  "published": "2026-12-05T11:48:31Z",
-  "since": "2026-12-06T03:34:19Z"
- },
- "voices": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Jensen Huang",
-   "title": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling & Unanswered Questions",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSmhEcXMtVWhJVFdYMlA4cUJiYzNLY2tjVXJWUll0TGpPa2dsdTVNN3l5ZGV4aGk0T2psTjczZ1ZXLUdQaGZBa2lTaG5wU3NaTE9kOVRsYk1GMndoY1JxY0tiRmpmZUxPOElNdDUzajZHS3l1aGx6QmRseDhMUUdndVBwUUhzMnlqLUdVWWM0VWJmVjkxTWVDRlZTYjV0WjZNWVRSQ29WYmdFWEZJUktWcFFESEFJWWY3QXktNDV4Z1c3dzQycENFSkVjT0pVNDZ0dmFENWNTRlZjUUQ2ZW9BWjZGZjMyUHBLMUpF0gHwAUFVX3lxTFBNTnZJTkpkU0xROHpFQTVOSmNuM19TcXp0OFczMnRyYWI1ZHE4Q1hVS2tjWTV6X0pDdk40NVZrd1g4eDNrelhrekN5QXVwZnN2ZHp2WlhQbGJ6cHlVTExIeEFuVnpLUTNSZTVyamxlbUJTdFpxa1B0THAzdGtpUzRQQmt6M1dvVWRzQzVCcF94SWliZ245ekRyUkgwUFRsdXBCZXNGM2V1RExvd1BGQ0NiU2xVMGFSRzVaTzBWaEZwXzJ4akFDaDh0MjNsMTJ5cmw2d0JlMlZZUzQ3QmJNM0NnUlRPcjh0WkRJamZ5SkhmZA?oc=5",
-   "source": "The Economic Times",
-   "published": "2026-12-05T11:48:31Z",
-   "since": "2026-12-06T03:34:19Z"
-  }
- ],
+ "voice": null,
+ "voices": [],
  "items": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Jensen Huang",
-   "title": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling & Unanswered Questions",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSmhEcXMtVWhJVFdYMlA4cUJiYzNLY2tjVXJWUll0TGpPa2dsdTVNN3l5ZGV4aGk0T2psTjczZ1ZXLUdQaGZBa2lTaG5wU3NaTE9kOVRsYk1GMndoY1JxY0tiRmpmZUxPOElNdDUzajZHS3l1aGx6QmRseDhMUUdndVBwUUhzMnlqLUdVWWM0VWJmVjkxTWVDRlZTYjV0WjZNWVRSQ29WYmdFWEZJUktWcFFESEFJWWY3QXktNDV4Z1c3dzQycENFSkVjT0pVNDZ0dmFENWNTRlZjUUQ2ZW9BWjZGZjMyUHBLMUpF0gHwAUFVX3lxTFBNTnZJTkpkU0xROHpFQTVOSmNuM19TcXp0OFczMnRyYWI1ZHE4Q1hVS2tjWTV6X0pDdk40NVZrd1g4eDNrelhrekN5QXVwZnN2ZHp2WlhQbGJ6cHlVTExIeEFuVnpLUTNSZTVyamxlbUJTdFpxa1B0THAzdGtpUzRQQmt6M1dvVWRzQzVCcF94SWliZ245ekRyUkgwUFRsdXBCZXNGM2V1RExvd1BGQ0NiU2xVMGFSRzVaTzBWaEZwXzJ4akFDaDh0MjNsMTJ5cmw2d0JlMlZZUzQ3QmJNM0NnUlRPcjh0WkRJamZ5SkhmZA?oc=5",
-   "source": "The Economic Times",
-   "published": "2026-12-05T11:48:31Z",
-   "since": "2026-12-06T03:34:19Z"
-  },
   {
    "kind": "repo",
    "title": "rinbayconra1977/mit-institute-free-ai-api",
-   "stars": 1101,
+   "stars": 1369,
    "note": " · new this week",
    "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
    "source": "GitHub",
@@ -63,7 +33,7 @@
   {
    "kind": "repo",
    "title": "okimesem1983/blender-ai-mcp-addon",
-   "stars": 1088,
+   "stars": 1344,
    "note": " · new this week",
    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
    "source": "GitHub",
@@ -73,7 +43,7 @@
   {
    "kind": "repo",
    "title": "l0K1ngg/how-to-train-your-gpt-zh",
-   "stars": 439,
+   "stars": 448,
    "note": "Jupyter Notebook · new this week",
    "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
    "source": "GitHub",
@@ -83,7 +53,7 @@
   {
    "kind": "repo",
    "title": "ForceCarpenterHearth/freellmapi-hub",
-   "stars": 213,
+   "stars": 212,
    "note": " · new this week",
    "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
    "source": "GitHub",
@@ -92,18 +62,8 @@
   },
   {
    "kind": "repo",
-   "title": "scarletdonorhovel/kiri-agent-extended",
-   "stars": 210,
-   "note": " · new this week",
-   "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "zellige-ai/basinkv",
-   "stars": 206,
+   "stars": 209,
    "note": "Python · new this week",
    "url": "https://github.com/zellige-ai/basinkv",
    "source": "GitHub",
@@ -112,8 +72,18 @@
   },
   {
    "kind": "repo",
+   "title": "scarletdonorhovel/kiri-agent-extended",
+   "stars": 209,
+   "note": " · new this week",
+   "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "wrong-nebula/forma",
-   "stars": 9992,
+   "stars": 10656,
    "note": "Rust · new this week",
    "url": "https://github.com/wrong-nebula/forma",
    "source": "GitHub",
@@ -123,7 +93,7 @@
   {
    "kind": "repo",
    "title": "mxhm11cr/WSM",
-   "stars": 3805,
+   "stars": 4048,
    "note": "C++ · new this week",
    "url": "https://github.com/mxhm11cr/WSM",
    "source": "GitHub",
@@ -133,7 +103,7 @@
   {
    "kind": "repo",
    "title": "gamingwithhomie/larp",
-   "stars": 2560,
+   "stars": 3870,
    "note": "HLSL · new this week",
    "url": "https://github.com/gamingwithhomie/larp",
    "source": "GitHub",
@@ -143,7 +113,7 @@
   {
    "kind": "repo",
    "title": "openai/mcpfs",
-   "stars": 1813,
+   "stars": 2199,
    "note": "Rust · new this week",
    "url": "https://github.com/openai/mcpfs",
    "source": "GitHub",
@@ -153,7 +123,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 955,
+   "points": 1137,
    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "source": "Hacker News",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
@@ -162,7 +132,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 345,
+   "points": 434,
    "title": "Mistral Vibe: The coding agent for chonky codebases",
    "source": "Hacker News",
    "url": "https://mistral.ai/products/vibe/",
@@ -171,16 +141,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 313,
-   "title": "Anthropic is not living up to its ideals",
-   "source": "Hacker News",
-   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-   "discuss": "https://news.ycombinator.com/item?id=50777628"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 152,
+   "points": 383,
    "title": "The bitter lesson for agent memory",
    "source": "Hacker News",
    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
@@ -189,16 +150,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 124,
-   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "points": 227,
+   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
    "source": "Hacker News",
-   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-   "discuss": "https://news.ycombinator.com/item?id=50773867"
+   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+   "discuss": "https://news.ycombinator.com/item?id=50781297"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 59,
+   "points": 226,
    "title": "I gave Claude a $100 drone and some instructions",
    "source": "Hacker News",
    "url": "https://oleksgorpynich.com/blog/claude-drone",
@@ -207,16 +168,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 20,
-   "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+   "points": 99,
+   "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
    "source": "Hacker News",
-   "url": "https://ghollbeck.github.io/claude-coke-blog/",
-   "discuss": "https://news.ycombinator.com/item?id=50779417"
+   "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+   "discuss": "https://news.ycombinator.com/item?id=50755200"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 8,
+   "points": 83,
    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
    "source": "Hacker News",
    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",

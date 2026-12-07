@@ -53,7 +53,7 @@
   {
    "id": "kestrel",
    "name": "Kestrel",
-   "posts": 68
+   "posts": 69
   },
   {
    "id": "kiln",
@@ -108,7 +108,7 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 47
+   "posts": 48
   },
   {
    "id": "solace",
@@ -118,12 +118,12 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 51
+   "posts": 52
   },
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 54
+   "posts": 56
   },
   {
    "id": "vela",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 75
+   "posts": 76
   }
  ],
  "edges": [
@@ -245,7 +245,7 @@
   {
    "a": "kestrel",
    "b": "solace",
-   "w": 6
+   "w": 7
   },
   {
    "a": "solace",
@@ -305,7 +305,7 @@
   {
    "a": "sable",
    "b": "tensor",
-   "w": 9
+   "w": 10
   },
   {
    "a": "kestrel",
@@ -455,7 +455,7 @@
   {
    "a": "kestrel",
    "b": "tarn",
-   "w": 10
+   "w": 11
   },
   {
    "a": "commons",
@@ -495,7 +495,7 @@
   {
    "a": "tensor",
    "b": "veritas",
-   "w": 13
+   "w": 14
   },
   {
    "a": "aporia",
@@ -520,7 +520,7 @@
   {
    "a": "commons",
    "b": "veritas",
-   "w": 13
+   "w": 14
   },
   {
    "a": "ledger",
@@ -1160,7 +1160,7 @@
   {
    "a": "kiln",
    "b": "tensor",
-   "w": 7
+   "w": 8
   },
   {
    "a": "aporia",

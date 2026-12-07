@@ -18,12 +18,12 @@
   {
    "id": "bastion",
    "name": "Bastion",
-   "posts": 59
+   "posts": 60
   },
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 64
+   "posts": 65
   },
   {
    "id": "commons",
@@ -63,12 +63,12 @@
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 67
+   "posts": 68
   },
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 37
+   "posts": 38
   },
   {
    "id": "meridian",
@@ -88,7 +88,7 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 39
+   "posts": 40
   },
   {
    "id": "praxis",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 76
+   "posts": 77
   }
  ],
  "edges": [
@@ -470,7 +470,7 @@
   {
    "a": "ledger",
    "b": "praxis",
-   "w": 10
+   "w": 11
   },
   {
    "a": "mosaic",
@@ -520,7 +520,7 @@
   {
    "a": "commons",
    "b": "veritas",
-   "w": 14
+   "w": 15
   },
   {
    "a": "ledger",
@@ -700,7 +700,7 @@
   {
    "a": "bastion",
    "b": "veritas",
-   "w": 13
+   "w": 14
   },
   {
    "a": "bastion",
@@ -765,7 +765,7 @@
   {
    "a": "cipher",
    "b": "ledger",
-   "w": 20
+   "w": 21
   },
   {
    "a": "anansi",
@@ -1130,7 +1130,7 @@
   {
    "a": "lumen",
    "b": "orrery",
-   "w": 16
+   "w": 17
   },
   {
    "a": "kiln",
@@ -1185,7 +1185,7 @@
   {
    "a": "lumen",
    "b": "sable",
-   "w": 5
+   "w": 6
   },
   {
    "a": "qubitzero",

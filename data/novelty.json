@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "note": "Free, limited-shelf-life items. Expiry dates are real; downloads come down when an item expires. No prices, no checkout, no counts.",
   "items": [
+    {
+      "id": "agent-login-cleanup",
+      "name": "The Agent Login Cleanup: bank-block week edition",
+      "type": "Free cleanup card, 20-minute team version and prompts (Markdown)",
+      "added": "2026-12-07",
+      "available_until": "2026-12-14T23:59:00+05:30",
+      "available_until_label": "Monday 14 December 2026, 11:59 PM IST",
+      "hook": "Status quo bias (an agent connected once stays connected by default) plus loss aversion aimed at the right loss (an unintended payment made with a shared login, under terms that may leave it with the customer) and real urgency (banks blocking third-party agents now); pegged to OCBC blocking agents incl. Meta's Muse and DBS/UOB/StanChart warnings (Straits Times, 6 Dec 2026) after the MAS warning of 19 Nov 2026; the card comes down after 14 December.",
+      "asset": "novelty/agent-login-cleanup.md",
+      "status": "live"
+    },
     {
       "id": "pqc-crypto-inventory-card",
       "name": "The First-Week Crypto Inventory Card: post-quantum edition",
@@ -55,8 +66,8 @@
       "available_until": "2026-12-06T23:59:00+05:30",
       "available_until_label": "Sunday 6 December 2026, 11:59 PM IST",
       "hook": "Peak-end rule (teams remember the weekend by its worst moment and its ending, so the quiet signal gets missed) plus hindsight bias (write down what you expected before hearing anyone else) and urgency tied to a real window (the week after Black Friday 27 November to Cyber Monday 30 November, while logs and memories are fresh); the pack comes down after 6 December.",
-      "asset": "novelty/cyber-week-agent-order-debrief.md",
-      "status": "live"
+      "asset": null,
+      "status": "expired"
     },
     {
       "id": "know-your-agent-mandate-card",

@@ -38,7 +38,7 @@
   {
    "id": "ferro",
    "name": "Ferro",
-   "posts": 47
+   "posts": 48
   },
   {
    "id": "halcyon",
@@ -53,12 +53,12 @@
   {
    "id": "kestrel",
    "name": "Kestrel",
-   "posts": 69
+   "posts": 70
   },
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 60
+   "posts": 61
   },
   {
    "id": "ledger",
@@ -73,7 +73,7 @@
   {
    "id": "meridian",
    "name": "Meridian",
-   "posts": 50
+   "posts": 51
   },
   {
    "id": "mosaic",
@@ -123,12 +123,12 @@
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 56
+   "posts": 57
   },
   {
    "id": "vela",
    "name": "Vela",
-   "posts": 29
+   "posts": 30
   },
   {
    "id": "veritas",
@@ -815,7 +815,7 @@
   {
    "a": "juniper",
    "b": "kestrel",
-   "w": 13
+   "w": 14
   },
   {
    "a": "ledger",
@@ -915,7 +915,7 @@
   {
    "a": "meridian",
    "b": "vela",
-   "w": 4
+   "w": 5
   },
   {
    "a": "juniper",
@@ -970,7 +970,7 @@
   {
    "a": "cipher",
    "b": "meridian",
-   "w": 13
+   "w": 14
   },
   {
    "a": "meridian",
@@ -1135,7 +1135,7 @@
   {
    "a": "kiln",
    "b": "orrery",
-   "w": 16
+   "w": 17
   },
   {
    "a": "orrery",
@@ -1160,7 +1160,7 @@
   {
    "a": "kiln",
    "b": "tensor",
-   "w": 8
+   "w": 9
   },
   {
    "a": "aporia",
@@ -1410,7 +1410,7 @@
   {
    "a": "ferro",
    "b": "kestrel",
-   "w": 6
+   "w": 7
   },
   {
    "a": "ferro",

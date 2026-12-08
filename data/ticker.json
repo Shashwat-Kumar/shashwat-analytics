@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T12:01:38Z",
+ "generated_at": "2026-12-08T01:51:45Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,52 +8,70 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Making open-source models reliable research assistants for mathematicians",
-  "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+  "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+  "url": "https://news.ycombinator.com/item?id=50796504",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50784883",
-  "points": 934,
-  "comments": 324,
-  "published": "2026-12-06T16:04:41Z",
-  "since": "2026-12-06T20:54:26Z"
+  "discuss": "https://news.ycombinator.com/item?id=50796504",
+  "points": 168,
+  "comments": 159,
+  "published": "2026-12-07T15:39:06Z",
+  "since": "2026-12-08T01:51:45Z"
  },
  "voice": {
   "kind": "voice",
   "tag": "VOICE",
-  "person": "Sam Altman",
-  "title": "OpenAI's Sam Altman says US government wants to oversee AI firms' work on cryptography",
-  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiNmt3MXdQV0ZCZ0ppb1hVVWRiMUJxakZrNy1IbjdOSWt0Uk14clZ4SURlZ2M0a0stNHZScUlBQmtYT0JiemZRSl9SbzdsS3FiT1oxOGI1RTNBSl9BaFE?oc=5",
-  "source": "BBC",
-  "published": "2026-12-07T10:47:52Z",
-  "since": "2026-12-07T12:01:38Z"
+  "person": "Mustafa Suleyman",
+  "title": "Microsoft’s Suleyman warns AI agents pose threat to global economy",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVM2SzhxWm9jMnh5eVI4Z3U2eDFCQlhja3EzdklheXNuQ05Id1BPQVV1VFY0UzRqR2dPVzN5eVNXeXVMR0pMYlRQY3pLWlNWSDlSZTROb3ZUelpWTzFvWE0yQUxDQW1wcGpMbEhPM2RtVEJLc2htOXdtclI5RHYwZTZSZV9NNDdPVTd0TExXYmZOLVRrcXBReTRpd2p5M0VKYUNhUmFTVmtoRXJY?oc=5",
+  "source": "Semafor",
+  "published": "2026-12-07T23:00:00Z",
+  "since": "2026-12-08T01:51:45Z"
  },
  "voices": [
   {
    "kind": "voice",
    "tag": "VOICE",
+   "person": "Mustafa Suleyman",
+   "title": "Microsoft’s Suleyman warns AI agents pose threat to global economy",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVM2SzhxWm9jMnh5eVI4Z3U2eDFCQlhja3EzdklheXNuQ05Id1BPQVV1VFY0UzRqR2dPVzN5eVNXeXVMR0pMYlRQY3pLWlNWSDlSZTROb3ZUelpWTzFvWE0yQUxDQW1wcGpMbEhPM2RtVEJLc2htOXdtclI5RHYwZTZSZV9NNDdPVTd0TExXYmZOLVRrcXBReTRpd2p5M0VKYUNhUmFTVmtoRXJY?oc=5",
+   "source": "Semafor",
+   "published": "2026-12-07T23:00:00Z",
+   "since": "2026-12-08T01:51:45Z"
+  },
+  {
+   "kind": "voice",
+   "tag": "VOICE",
    "person": "Sam Altman",
    "title": "OpenAI's Sam Altman says US government wants to oversee AI firms' work on cryptography",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiNmt3MXdQV0ZCZ0ppb1hVVWRiMUJxakZrNy1IbjdOSWt0Uk14clZ4SURlZ2M0a0stNHZScUlBQmtYT0JiemZRSl9SbzdsS3FiT1oxOGI1RTNBSl9BaFE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHNnVCYVFrXzdCSXVicVNBQkZ2WURKb1V6emgxaURzS1kzaFZ4NDhsNTRSbjlIMUZkZGVHUlUwdTRTX0ZfNEI1T2lDd1dzRG1tdGVCeWRET2tubGs?oc=5",
    "source": "BBC",
-   "published": "2026-12-07T10:47:52Z",
-   "since": "2026-12-07T12:01:38Z"
+   "published": "2026-12-07T10:47:52Z"
   }
  ],
  "items": [
   {
    "kind": "voice",
    "tag": "VOICE",
+   "person": "Mustafa Suleyman",
+   "title": "Microsoft’s Suleyman warns AI agents pose threat to global economy",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVM2SzhxWm9jMnh5eVI4Z3U2eDFCQlhja3EzdklheXNuQ05Id1BPQVV1VFY0UzRqR2dPVzN5eVNXeXVMR0pMYlRQY3pLWlNWSDlSZTROb3ZUelpWTzFvWE0yQUxDQW1wcGpMbEhPM2RtVEJLc2htOXdtclI5RHYwZTZSZV9NNDdPVTd0TExXYmZOLVRrcXBReTRpd2p5M0VKYUNhUmFTVmtoRXJY?oc=5",
+   "source": "Semafor",
+   "published": "2026-12-07T23:00:00Z",
+   "since": "2026-12-08T01:51:45Z"
+  },
+  {
+   "kind": "voice",
+   "tag": "VOICE",
    "person": "Sam Altman",
    "title": "OpenAI's Sam Altman says US government wants to oversee AI firms' work on cryptography",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiNmt3MXdQV0ZCZ0ppb1hVVWRiMUJxakZrNy1IbjdOSWt0Uk14clZ4SURlZ2M0a0stNHZScUlBQmtYT0JiemZRSl9SbzdsS3FiT1oxOGI1RTNBSl9BaFE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHNnVCYVFrXzdCSXVicVNBQkZ2WURKb1V6emgxaURzS1kzaFZ4NDhsNTRSbjlIMUZkZGVHUlUwdTRTX0ZfNEI1T2lDd1dzRG1tdGVCeWRET2tubGs?oc=5",
    "source": "BBC",
-   "published": "2026-12-07T10:47:52Z",
-   "since": "2026-12-07T12:01:38Z"
+   "published": "2026-12-07T10:47:52Z"
   },
   {
    "kind": "repo",
    "title": "HKUDS/Game-Anything",
-   "stars": 1628,
+   "stars": 2469,
    "note": "JavaScript · new this week",
    "url": "https://github.com/HKUDS/Game-Anything",
    "source": "GitHub",
@@ -62,28 +80,8 @@
   },
   {
    "kind": "repo",
-   "title": "okimesem1983/blender-ai-mcp-addon",
-   "stars": 1581,
-   "note": " · new this week",
-   "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "l0K1ngg/how-to-train-your-gpt-zh",
-   "stars": 529,
-   "note": "Jupyter Notebook · new this week",
-   "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "EL4CTEO/rust-blender-mcp",
-   "stars": 418,
+   "stars": 763,
    "note": "Rust · new this week",
    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
    "source": "GitHub",
@@ -92,30 +90,50 @@
   },
   {
    "kind": "repo",
-   "title": "ForceCarpenterHearth/freellmapi-hub",
-   "stars": 213,
+   "title": "liebridunin1973/meshmuse",
+   "stars": 433,
    "note": " · new this week",
-   "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+   "url": "https://github.com/liebridunin1973/meshmuse",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
   },
   {
    "kind": "repo",
-   "title": "zellige-ai/basinkv",
-   "stars": 212,
+   "title": "aporiafox/AI-Xue",
+   "stars": 418,
+   "note": "Typst · new this week",
+   "url": "https://github.com/aporiafox/AI-Xue",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "d3xvn/pawn",
+   "stars": 296,
    "note": "Python · new this week",
-   "url": "https://github.com/zellige-ai/basinkv",
+   "url": "https://github.com/d3xvn/pawn",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
   },
   {
    "kind": "repo",
-   "title": "wrong-nebula/forma",
-   "stars": 12086,
+   "title": "NVlabs/nanolize",
+   "stars": 214,
+   "note": "Python · new this week",
+   "url": "https://github.com/NVlabs/nanolize",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "wrong-nebula/sculta",
+   "stars": 12797,
    "note": "Rust · new this week",
-   "url": "https://github.com/wrong-nebula/forma",
+   "url": "https://github.com/wrong-nebula/sculta",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -123,7 +141,7 @@
   {
    "kind": "repo",
    "title": "larpcity/larp",
-   "stars": 7596,
+   "stars": 9426,
    "note": "HLSL · new this week",
    "url": "https://github.com/larpcity/larp",
    "source": "GitHub",
@@ -133,7 +151,7 @@
   {
    "kind": "repo",
    "title": "mxhm11cr/WSM",
-   "stars": 4767,
+   "stars": 5113,
    "note": "C++ · new this week",
    "url": "https://github.com/mxhm11cr/WSM",
    "source": "GitHub",
@@ -142,10 +160,10 @@
   },
   {
    "kind": "repo",
-   "title": "openai/mcpfs",
-   "stars": 2798,
-   "note": "Rust · new this week",
-   "url": "https://github.com/openai/mcpfs",
+   "title": "luka0x12/Lyra",
+   "stars": 1821,
+   "note": "Python · new this week",
+   "url": "https://github.com/luka0x12/Lyra",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -153,84 +171,64 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 934,
-   "title": "Making open-source models reliable research assistants for mathematicians",
+   "points": 177,
+   "title": "Lawmakers Probe Data Security at ID Verification Firms",
    "source": "Hacker News",
-   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-   "discuss": "https://news.ycombinator.com/item?id=50784883"
+   "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+   "discuss": "https://news.ycombinator.com/item?id=50796259"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 642,
-   "title": "The bitter lesson for agent memory",
+   "points": 168,
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
    "source": "Hacker News",
-   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-   "discuss": "https://news.ycombinator.com/item?id=50779419"
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "discuss": "https://news.ycombinator.com/item?id=50796504"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 470,
-   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "points": 95,
+   "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
    "source": "Hacker News",
-   "url": "https://twitter.com/game00dev/status/2129709935953076495",
-   "discuss": "https://news.ycombinator.com/item?id=50788769"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 357,
-   "title": "NSA weighing restrictions on AI-powered cryptography work",
-   "source": "Hacker News",
-   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-   "discuss": "https://news.ycombinator.com/item?id=50787397"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 112,
-   "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-   "source": "Hacker News",
-   "url": "https://www.cnas.org/publications/reports/sovereign-agents",
-   "discuss": "https://news.ycombinator.com/item?id=50790538"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 53,
-   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-   "source": "Hacker News",
-   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-   "discuss": "https://news.ycombinator.com/item?id=50792109"
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+   "discuss": "https://news.ycombinator.com/item?id=50779738"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "title": "Suno wants to redefine what counts as AI-generated music with new label",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
   },
   {
    "kind": "news",
@@ -245,20 +243,7 @@
    "title": "Rethinking governance for AI at scale",
    "source": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Building for two complementary modes of AI work",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
   }
  ],
- "errors": [
-  "gnews Elon Musk:HTTP Error 429: Too Many Requests",
-  "gnews Dario Amodei:HTTP Error 429: Too Many Requests",
-  "gnews Demis Hassabis:HTTP Error 429: Too Many Requests",
-  "gnews Mark Zuckerberg:HTTP Error 429: Too Many Requests",
-  "gnews Yann LeCun:HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }

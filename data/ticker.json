@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T01:51:45Z",
+ "generated_at": "2026-12-08T12:39:13Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,26 +8,36 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-  "url": "https://news.ycombinator.com/item?id=50796504",
+  "title": "Local LLM Development is here?",
+  "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50796504",
-  "points": 168,
-  "comments": 159,
-  "published": "2026-12-07T15:39:06Z",
-  "since": "2026-12-08T01:51:45Z"
+  "discuss": "https://news.ycombinator.com/item?id=50806994",
+  "points": 25,
+  "comments": 22,
+  "published": "2026-12-08T11:43:29Z",
+  "since": "2026-12-08T12:39:13Z"
  },
  "voice": {
   "kind": "voice",
   "tag": "VOICE",
-  "person": "Mustafa Suleyman",
-  "title": "Microsoft’s Suleyman warns AI agents pose threat to global economy",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVM2SzhxWm9jMnh5eVI4Z3U2eDFCQlhja3EzdklheXNuQ05Id1BPQVV1VFY0UzRqR2dPVzN5eVNXeXVMR0pMYlRQY3pLWlNWSDlSZTROb3ZUelpWTzFvWE0yQUxDQW1wcGpMbEhPM2RtVEJLc2htOXdtclI5RHYwZTZSZV9NNDdPVTd0TExXYmZOLVRrcXBReTRpd2p5M0VKYUNhUmFTVmtoRXJY?oc=5",
-  "source": "Semafor",
-  "published": "2026-12-07T23:00:00Z",
-  "since": "2026-12-08T01:51:45Z"
+  "person": "Dario Amodei",
+  "title": "Anthropic CEO Dario Amodei rules out unilateral AI pause, says any halt must include China",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc1I1aVdSRER4OUx4V280VVBQNVJoYnU0bjRqaTV4VHZia0FIYV9qbkN6WE44NEdRbDNhN3RDRzZIQ2htN0dmUWx5dVRzMFhQTHMzRWFFYTgtVVBJT0pOTVcwNVZCcVRFWVczeldHS1dDYVZjR1N1V1N6cnZTWTk0TzFaVUlrdm5EV3NwclVrMGdKRWZnclRFOVVEYzRqbHJodEJKNFZScHl4cjNxTXVUZWlSOThENDNZM0NYa2tqdGc0dTNy0gHLAUFVX3lxTE5SZWFXZzF0eGlSbXpjd1RTSzc3SGpBQ0h2UFFaV2JrakVzRHIwR1lyYlVUUDRVSG9XeWdySkwzNGNldTRKY0tlOGJadmtIWWEtSDA3RFl6S2hVTHdwOTJIeWY5ampZekVCci1HUDYxaWN4bEJaWGg5VWR0Y2JxdjJ2RlBVZVd3X1dxMFNieVVHVVRzcTd2UzVKUlIweG02Wk1CcUNZM0RpczA5bE1GQ29XNUx5SWNXbUs5b0JuOEdUTWVQTS1WZXdna0VR?oc=5",
+  "source": "The Indian Express",
+  "published": "2026-12-08T02:32:51Z",
+  "since": "2026-12-08T12:39:13Z"
  },
  "voices": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Dario Amodei",
+   "title": "Anthropic CEO Dario Amodei rules out unilateral AI pause, says any halt must include China",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc1I1aVdSRER4OUx4V280VVBQNVJoYnU0bjRqaTV4VHZia0FIYV9qbkN6WE44NEdRbDNhN3RDRzZIQ2htN0dmUWx5dVRzMFhQTHMzRWFFYTgtVVBJT0pOTVcwNVZCcVRFWVczeldHS1dDYVZjR1N1V1N6cnZTWTk0TzFaVUlrdm5EV3NwclVrMGdKRWZnclRFOVVEYzRqbHJodEJKNFZScHl4cjNxTXVUZWlSOThENDNZM0NYa2tqdGc0dTNy0gHLAUFVX3lxTE5SZWFXZzF0eGlSbXpjd1RTSzc3SGpBQ0h2UFFaV2JrakVzRHIwR1lyYlVUUDRVSG9XeWdySkwzNGNldTRKY0tlOGJadmtIWWEtSDA3RFl6S2hVTHdwOTJIeWY5ampZekVCci1HUDYxaWN4bEJaWGg5VWR0Y2JxdjJ2RlBVZVd3X1dxMFNieVVHVVRzcTd2UzVKUlIweG02Wk1CcUNZM0RpczA5bE1GQ29XNUx5SWNXbUs5b0JuOEdUTWVQTS1WZXdna0VR?oc=5",
+   "source": "The Indian Express",
+   "published": "2026-12-08T02:32:51Z",
+   "since": "2026-12-08T12:39:13Z"
+  },
   {
    "kind": "voice",
    "tag": "VOICE",
@@ -35,43 +45,33 @@
    "title": "Microsoft’s Suleyman warns AI agents pose threat to global economy",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVM2SzhxWm9jMnh5eVI4Z3U2eDFCQlhja3EzdklheXNuQ05Id1BPQVV1VFY0UzRqR2dPVzN5eVNXeXVMR0pMYlRQY3pLWlNWSDlSZTROb3ZUelpWTzFvWE0yQUxDQW1wcGpMbEhPM2RtVEJLc2htOXdtclI5RHYwZTZSZV9NNDdPVTd0TExXYmZOLVRrcXBReTRpd2p5M0VKYUNhUmFTVmtoRXJY?oc=5",
    "source": "Semafor",
-   "published": "2026-12-07T23:00:00Z",
-   "since": "2026-12-08T01:51:45Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Sam Altman",
-   "title": "OpenAI's Sam Altman says US government wants to oversee AI firms' work on cryptography",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHNnVCYVFrXzdCSXVicVNBQkZ2WURKb1V6emgxaURzS1kzaFZ4NDhsNTRSbjlIMUZkZGVHUlUwdTRTX0ZfNEI1T2lDd1dzRG1tdGVCeWRET2tubGs?oc=5",
-   "source": "BBC",
-   "published": "2026-12-07T10:47:52Z"
+   "published": "2026-12-07T23:00:00Z"
   }
  ],
  "items": [
   {
    "kind": "voice",
    "tag": "VOICE",
-   "person": "Mustafa Suleyman",
-   "title": "Microsoft’s Suleyman warns AI agents pose threat to global economy",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVM2SzhxWm9jMnh5eVI4Z3U2eDFCQlhja3EzdklheXNuQ05Id1BPQVV1VFY0UzRqR2dPVzN5eVNXeXVMR0pMYlRQY3pLWlNWSDlSZTROb3ZUelpWTzFvWE0yQUxDQW1wcGpMbEhPM2RtVEJLc2htOXdtclI5RHYwZTZSZV9NNDdPVTd0TExXYmZOLVRrcXBReTRpd2p5M0VKYUNhUmFTVmtoRXJY?oc=5",
-   "source": "Semafor",
-   "published": "2026-12-07T23:00:00Z",
-   "since": "2026-12-08T01:51:45Z"
+   "person": "Dario Amodei",
+   "title": "Anthropic CEO Dario Amodei rules out unilateral AI pause, says any halt must include China",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc1I1aVdSRER4OUx4V280VVBQNVJoYnU0bjRqaTV4VHZia0FIYV9qbkN6WE44NEdRbDNhN3RDRzZIQ2htN0dmUWx5dVRzMFhQTHMzRWFFYTgtVVBJT0pOTVcwNVZCcVRFWVczeldHS1dDYVZjR1N1V1N6cnZTWTk0TzFaVUlrdm5EV3NwclVrMGdKRWZnclRFOVVEYzRqbHJodEJKNFZScHl4cjNxTXVUZWlSOThENDNZM0NYa2tqdGc0dTNy0gHLAUFVX3lxTE5SZWFXZzF0eGlSbXpjd1RTSzc3SGpBQ0h2UFFaV2JrakVzRHIwR1lyYlVUUDRVSG9XeWdySkwzNGNldTRKY0tlOGJadmtIWWEtSDA3RFl6S2hVTHdwOTJIeWY5ampZekVCci1HUDYxaWN4bEJaWGg5VWR0Y2JxdjJ2RlBVZVd3X1dxMFNieVVHVVRzcTd2UzVKUlIweG02Wk1CcUNZM0RpczA5bE1GQ29XNUx5SWNXbUs5b0JuOEdUTWVQTS1WZXdna0VR?oc=5",
+   "source": "The Indian Express",
+   "published": "2026-12-08T02:32:51Z",
+   "since": "2026-12-08T12:39:13Z"
   },
   {
    "kind": "voice",
    "tag": "VOICE",
-   "person": "Sam Altman",
-   "title": "OpenAI's Sam Altman says US government wants to oversee AI firms' work on cryptography",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHNnVCYVFrXzdCSXVicVNBQkZ2WURKb1V6emgxaURzS1kzaFZ4NDhsNTRSbjlIMUZkZGVHUlUwdTRTX0ZfNEI1T2lDd1dzRG1tdGVCeWRET2tubGs?oc=5",
-   "source": "BBC",
-   "published": "2026-12-07T10:47:52Z"
+   "person": "Mustafa Suleyman",
+   "title": "Microsoft’s Suleyman warns AI agents pose threat to global economy",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVM2SzhxWm9jMnh5eVI4Z3U2eDFCQlhja3EzdklheXNuQ05Id1BPQVV1VFY0UzRqR2dPVzN5eVNXeXVMR0pMYlRQY3pLWlNWSDlSZTROb3ZUelpWTzFvWE0yQUxDQW1wcGpMbEhPM2RtVEJLc2htOXdtclI5RHYwZTZSZV9NNDdPVTd0TExXYmZOLVRrcXBReTRpd2p5M0VKYUNhUmFTVmtoRXJY?oc=5",
+   "source": "Semafor",
+   "published": "2026-12-07T23:00:00Z"
   },
   {
    "kind": "repo",
    "title": "HKUDS/Game-Anything",
-   "stars": 2469,
+   "stars": 3228,
    "note": "JavaScript · new this week",
    "url": "https://github.com/HKUDS/Game-Anything",
    "source": "GitHub",
@@ -81,7 +81,7 @@
   {
    "kind": "repo",
    "title": "EL4CTEO/rust-blender-mcp",
-   "stars": 763,
+   "stars": 905,
    "note": "Rust · new this week",
    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
    "source": "GitHub",
@@ -91,7 +91,7 @@
   {
    "kind": "repo",
    "title": "liebridunin1973/meshmuse",
-   "stars": 433,
+   "stars": 715,
    "note": " · new this week",
    "url": "https://github.com/liebridunin1973/meshmuse",
    "source": "GitHub",
@@ -101,7 +101,7 @@
   {
    "kind": "repo",
    "title": "aporiafox/AI-Xue",
-   "stars": 418,
+   "stars": 624,
    "note": "Typst · new this week",
    "url": "https://github.com/aporiafox/AI-Xue",
    "source": "GitHub",
@@ -110,18 +110,8 @@
   },
   {
    "kind": "repo",
-   "title": "d3xvn/pawn",
-   "stars": 296,
-   "note": "Python · new this week",
-   "url": "https://github.com/d3xvn/pawn",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "NVlabs/nanolize",
-   "stars": 214,
+   "stars": 331,
    "note": "Python · new this week",
    "url": "https://github.com/NVlabs/nanolize",
    "source": "GitHub",
@@ -130,8 +120,18 @@
   },
   {
    "kind": "repo",
+   "title": "d3xvn/pawn",
+   "stars": 317,
+   "note": "Python · new this week",
+   "url": "https://github.com/d3xvn/pawn",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "wrong-nebula/sculta",
-   "stars": 12797,
+   "stars": 13439,
    "note": "Rust · new this week",
    "url": "https://github.com/wrong-nebula/sculta",
    "source": "GitHub",
@@ -141,7 +141,7 @@
   {
    "kind": "repo",
    "title": "larpcity/larp",
-   "stars": 9426,
+   "stars": 10694,
    "note": "HLSL · new this week",
    "url": "https://github.com/larpcity/larp",
    "source": "GitHub",
@@ -151,7 +151,7 @@
   {
    "kind": "repo",
    "title": "mxhm11cr/WSM",
-   "stars": 5113,
+   "stars": 5492,
    "note": "C++ · new this week",
    "url": "https://github.com/mxhm11cr/WSM",
    "source": "GitHub",
@@ -160,10 +160,10 @@
   },
   {
    "kind": "repo",
-   "title": "luka0x12/Lyra",
-   "stars": 1821,
-   "note": "Python · new this week",
-   "url": "https://github.com/luka0x12/Lyra",
+   "title": "MiniMax-AI/MFlashKV",
+   "stars": 2139,
+   "note": "C++ · new this week",
+   "url": "https://github.com/MiniMax-AI/MFlashKV",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -171,16 +171,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 177,
-   "title": "Lawmakers Probe Data Security at ID Verification Firms",
-   "source": "Hacker News",
-   "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-   "discuss": "https://news.ycombinator.com/item?id=50796259"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 168,
+   "points": 391,
    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=50796504",
@@ -189,11 +180,45 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 95,
-   "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+   "points": 134,
+   "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
    "source": "Hacker News",
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-   "discuss": "https://news.ycombinator.com/item?id=50779738"
+   "url": "https://zhoujingyu.com/nedo/",
+   "discuss": "https://news.ycombinator.com/item?id=50803387"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 73,
+   "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+   "source": "Hacker News",
+   "url": "https://carol-lyh.github.io/Jeveration/",
+   "discuss": "https://news.ycombinator.com/item?id=50805459"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 25,
+   "title": "Local LLM Development is here?",
+   "source": "Hacker News",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "discuss": "https://news.ycombinator.com/item?id=50806994"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 19,
+   "title": "Asked coding agents to record the problems while working, they recorded nothing",
+   "source": "Hacker News",
+   "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+   "discuss": "https://news.ycombinator.com/item?id=50805448"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
   },
   {
    "kind": "news",
@@ -215,13 +240,6 @@
    "title": "Suno wants to redefine what counts as AI-generated music with new label",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
   },
   {
    "kind": "news",

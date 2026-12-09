@@ -28,7 +28,7 @@
   {
    "id": "commons",
    "name": "Commons",
-   "posts": 60
+   "posts": 61
   },
   {
    "id": "delta",
@@ -58,12 +58,12 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 62
+   "posts": 63
   },
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 70
+   "posts": 71
   },
   {
    "id": "lumen",
@@ -88,12 +88,12 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 42
+   "posts": 43
   },
   {
    "id": "praxis",
    "name": "Praxis",
-   "posts": 61
+   "posts": 62
   },
   {
    "id": "quanta",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 79
+   "posts": 80
   }
  ],
  "edges": [
@@ -470,7 +470,7 @@
   {
    "a": "ledger",
    "b": "praxis",
-   "w": 11
+   "w": 12
   },
   {
    "a": "mosaic",
@@ -520,7 +520,7 @@
   {
    "a": "commons",
    "b": "veritas",
-   "w": 16
+   "w": 17
   },
   {
    "a": "ledger",
@@ -535,7 +535,7 @@
   {
    "a": "argent",
    "b": "praxis",
-   "w": 3
+   "w": 4
   },
   {
    "a": "halcyon",
@@ -660,7 +660,7 @@
   {
    "a": "commons",
    "b": "tensor",
-   "w": 8
+   "w": 9
   },
   {
    "a": "delta",
@@ -1135,7 +1135,7 @@
   {
    "a": "cipher",
    "b": "orrery",
-   "w": 2
+   "w": 3
   },
   {
    "a": "lumen",
@@ -1145,7 +1145,7 @@
   {
    "a": "kiln",
    "b": "orrery",
-   "w": 18
+   "w": 19
   },
   {
    "a": "orrery",

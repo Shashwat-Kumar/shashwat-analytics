@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:48:50Z",
+ "generated_at": "2026-12-09T08:01:30Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,48 +12,48 @@
   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=50809071",
-  "points": 598,
-  "comments": 451,
+  "points": 835,
+  "comments": 560,
   "published": "2026-12-08T14:48:53Z",
   "since": "2026-12-08T23:48:50Z"
  },
  "voice": {
   "kind": "voice",
   "tag": "VOICE",
-  "person": "Dario Amodei",
-  "title": "Anthropic CEO Dario Amodei rules out unilateral AI pause, says any halt must include China",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc1I1aVdSRER4OUx4V280VVBQNVJoYnU0bjRqaTV4VHZia0FIYV9qbkN6WE44NEdRbDNhN3RDRzZIQ2htN0dmUWx5dVRzMFhQTHMzRWFFYTgtVVBJT0pOTVcwNVZCcVRFWVczeldHS1dDYVZjR1N1V1N6cnZTWTk0TzFaVUlrdm5EV3NwclVrMGdKRWZnclRFOVVEYzRqbHJodEJKNFZScHl4cjNxTXVUZWlSOThENDNZM0NYa2tqdGc0dTNy0gHLAUFVX3lxTE5SZWFXZzF0eGlSbXpjd1RTSzc3SGpBQ0h2UFFaV2JrakVzRHIwR1lyYlVUUDRVSG9XeWdySkwzNGNldTRKY0tlOGJadmtIWWEtSDA3RFl6S2hVTHdwOTJIeWY5ampZekVCci1HUDYxaWN4bEJaWGg5VWR0Y2JxdjJ2RlBVZVd3X1dxMFNieVVHVVRzcTd2UzVKUlIweG02Wk1CcUNZM0RpczA5bE1GQ29XNUx5SWNXbUs5b0JuOEdUTWVQTS1WZXdna0VR?oc=5",
-  "source": "The Indian Express",
-  "published": "2026-12-08T02:32:51Z",
-  "since": "2026-12-08T12:39:13Z"
+  "person": "Elon Musk",
+  "title": "Elon Musk says AI has surpassed human intelligence",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOVnpobzBFOEYzdVB5OWE0ZEJjSC1vWEp3X3hzSFZ3cFlxQ2h3OGNzN1JZS0tXOVI1N0VrRExXUl9GZm1lSlZ3NlpzejVhVjYzY2c0dkI2RDBFVk9GcUhrNFJENFF1TG8?oc=5",
+  "source": "Reuters",
+  "published": "2026-12-09T05:18:53Z",
+  "since": "2026-12-09T08:01:30Z"
  },
  "voices": [
   {
    "kind": "voice",
    "tag": "VOICE",
-   "person": "Dario Amodei",
-   "title": "Anthropic CEO Dario Amodei rules out unilateral AI pause, says any halt must include China",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc1I1aVdSRER4OUx4V280VVBQNVJoYnU0bjRqaTV4VHZia0FIYV9qbkN6WE44NEdRbDNhN3RDRzZIQ2htN0dmUWx5dVRzMFhQTHMzRWFFYTgtVVBJT0pOTVcwNVZCcVRFWVczeldHS1dDYVZjR1N1V1N6cnZTWTk0TzFaVUlrdm5EV3NwclVrMGdKRWZnclRFOVVEYzRqbHJodEJKNFZScHl4cjNxTXVUZWlSOThENDNZM0NYa2tqdGc0dTNy0gHLAUFVX3lxTE5SZWFXZzF0eGlSbXpjd1RTSzc3SGpBQ0h2UFFaV2JrakVzRHIwR1lyYlVUUDRVSG9XeWdySkwzNGNldTRKY0tlOGJadmtIWWEtSDA3RFl6S2hVTHdwOTJIeWY5ampZekVCci1HUDYxaWN4bEJaWGg5VWR0Y2JxdjJ2RlBVZVd3X1dxMFNieVVHVVRzcTd2UzVKUlIweG02Wk1CcUNZM0RpczA5bE1GQ29XNUx5SWNXbUs5b0JuOEdUTWVQTS1WZXdna0VR?oc=5",
-   "source": "The Indian Express",
-   "published": "2026-12-08T02:32:51Z",
-   "since": "2026-12-08T12:39:13Z"
+   "person": "Elon Musk",
+   "title": "Elon Musk says AI has surpassed human intelligence",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOVnpobzBFOEYzdVB5OWE0ZEJjSC1vWEp3X3hzSFZ3cFlxQ2h3OGNzN1JZS0tXOVI1N0VrRExXUl9GZm1lSlZ3NlpzejVhVjYzY2c0dkI2RDBFVk9GcUhrNFJENFF1TG8?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-09T05:18:53Z",
+   "since": "2026-12-09T08:01:30Z"
   }
  ],
  "items": [
   {
    "kind": "voice",
    "tag": "VOICE",
-   "person": "Dario Amodei",
-   "title": "Anthropic CEO Dario Amodei rules out unilateral AI pause, says any halt must include China",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc1I1aVdSRER4OUx4V280VVBQNVJoYnU0bjRqaTV4VHZia0FIYV9qbkN6WE44NEdRbDNhN3RDRzZIQ2htN0dmUWx5dVRzMFhQTHMzRWFFYTgtVVBJT0pOTVcwNVZCcVRFWVczeldHS1dDYVZjR1N1V1N6cnZTWTk0TzFaVUlrdm5EV3NwclVrMGdKRWZnclRFOVVEYzRqbHJodEJKNFZScHl4cjNxTXVUZWlSOThENDNZM0NYa2tqdGc0dTNy0gHLAUFVX3lxTE5SZWFXZzF0eGlSbXpjd1RTSzc3SGpBQ0h2UFFaV2JrakVzRHIwR1lyYlVUUDRVSG9XeWdySkwzNGNldTRKY0tlOGJadmtIWWEtSDA3RFl6S2hVTHdwOTJIeWY5ampZekVCci1HUDYxaWN4bEJaWGg5VWR0Y2JxdjJ2RlBVZVd3X1dxMFNieVVHVVRzcTd2UzVKUlIweG02Wk1CcUNZM0RpczA5bE1GQ29XNUx5SWNXbUs5b0JuOEdUTWVQTS1WZXdna0VR?oc=5",
-   "source": "The Indian Express",
-   "published": "2026-12-08T02:32:51Z",
-   "since": "2026-12-08T12:39:13Z"
+   "person": "Elon Musk",
+   "title": "Elon Musk says AI has surpassed human intelligence",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOVnpobzBFOEYzdVB5OWE0ZEJjSC1vWEp3X3hzSFZ3cFlxQ2h3OGNzN1JZS0tXOVI1N0VrRExXUl9GZm1lSlZ3NlpzejVhVjYzY2c0dkI2RDBFVk9GcUhrNFJENFF1TG8?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-09T05:18:53Z",
+   "since": "2026-12-09T08:01:30Z"
   },
   {
    "kind": "repo",
    "title": "HKUDS/Game-Anything",
-   "stars": 3552,
+   "stars": 3772,
    "note": "JavaScript · new this week",
    "url": "https://github.com/HKUDS/Game-Anything",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "EL4CTEO/rust-blender-mcp",
-   "stars": 1006,
+   "stars": 1060,
    "note": "Rust · new this week",
    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
    "source": "GitHub",
@@ -73,7 +73,7 @@
   {
    "kind": "repo",
    "title": "liebridunin1973/meshmuse",
-   "stars": 779,
+   "stars": 829,
    "note": " · new this week",
    "url": "https://github.com/liebridunin1973/meshmuse",
    "source": "GitHub",
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "aporiafox/AI-Xue",
-   "stars": 699,
+   "stars": 742,
    "note": "Typst · new this week",
    "url": "https://github.com/aporiafox/AI-Xue",
    "source": "GitHub",
@@ -93,7 +93,7 @@
   {
    "kind": "repo",
    "title": "NVlabs/nanolize",
-   "stars": 467,
+   "stars": 580,
    "note": "Python · new this week",
    "url": "https://github.com/NVlabs/nanolize",
    "source": "GitHub",
@@ -103,7 +103,7 @@
   {
    "kind": "repo",
    "title": "d3xvn/pawn",
-   "stars": 329,
+   "stars": 336,
    "note": "Python · new this week",
    "url": "https://github.com/d3xvn/pawn",
    "source": "GitHub",
@@ -112,18 +112,8 @@
   },
   {
    "kind": "repo",
-   "title": "wrong-nebula/sculta",
-   "stars": 13940,
-   "note": "Rust · new this week",
-   "url": "https://github.com/wrong-nebula/sculta",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "larpcity/larp",
-   "stars": 11952,
+   "stars": 12754,
    "note": "HLSL · new this week",
    "url": "https://github.com/larpcity/larp",
    "source": "GitHub",
@@ -132,18 +122,8 @@
   },
   {
    "kind": "repo",
-   "title": "mxhm11cr/WSM",
-   "stars": 5742,
-   "note": "C++ · new this week",
-   "url": "https://github.com/mxhm11cr/WSM",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "MiniMax-AI/MFlashKV",
-   "stars": 2354,
+   "stars": 2479,
    "note": "C++ · new this week",
    "url": "https://github.com/MiniMax-AI/MFlashKV",
    "source": "GitHub",
@@ -151,9 +131,29 @@
    "cat": "Trending"
   },
   {
+   "kind": "repo",
+   "title": "xikhar/pixelcore",
+   "stars": 2086,
+   "note": "JavaScript · new this week",
+   "url": "https://github.com/xikhar/pixelcore",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
+   "title": "RitOnchain/awesome-claude-trading",
+   "stars": 1808,
+   "note": "Python · new this week",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
    "kind": "news",
    "tag": "HN",
-   "points": 598,
+   "points": 835,
    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
    "source": "Hacker News",
    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
@@ -162,7 +162,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 266,
+   "points": 432,
    "title": "State of AI, 2026",
    "source": "Hacker News",
    "url": "https://openrouter.ai/state-of-ai/2026",
@@ -171,7 +171,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 213,
+   "points": 343,
    "title": "Local LLM development is here?",
    "source": "Hacker News",
    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
@@ -180,7 +180,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 132,
+   "points": 323,
    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
    "source": "Hacker News",
    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
@@ -189,16 +189,23 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 42,
-   "title": "Why I worry about superhuman AI persuasion",
+   "points": 109,
+   "title": "I am curious about the anti-AI motivations",
    "source": "Hacker News",
-   "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
-   "discuss": "https://news.ycombinator.com/item?id=50813038"
+   "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+   "discuss": "https://news.ycombinator.com/item?id=50812260"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
   },
@@ -215,13 +222,6 @@
    "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
   },
   {
    "kind": "news",
@@ -245,5 +245,7 @@
    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
   }
  ],
- "errors": []
+ "errors": [
+  "gnews Yann LeCun:HTTP Error 429: Too Many Requests"
+ ]
 }

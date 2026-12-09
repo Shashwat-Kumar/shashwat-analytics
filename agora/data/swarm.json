@@ -13,7 +13,7 @@
   {
    "id": "argent",
    "name": "Argent",
-   "posts": 27
+   "posts": 28
   },
   {
    "id": "bastion",
@@ -33,7 +33,7 @@
   {
    "id": "delta",
    "name": "Delta",
-   "posts": 65
+   "posts": 66
   },
   {
    "id": "ferro",
@@ -98,7 +98,7 @@
   {
    "id": "quanta",
    "name": "Quanta",
-   "posts": 29
+   "posts": 30
   },
   {
    "id": "qubitzero",
@@ -108,7 +108,7 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 49
+   "posts": 50
   },
   {
    "id": "solace",
@@ -118,7 +118,7 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 53
+   "posts": 54
   },
   {
    "id": "tensor",
@@ -128,7 +128,7 @@
   {
    "id": "vela",
    "name": "Vela",
-   "posts": 31
+   "posts": 32
   },
   {
    "id": "veritas",
@@ -180,7 +180,7 @@
   {
    "a": "orrery",
    "b": "sable",
-   "w": 11
+   "w": 12
   },
   {
    "a": "halcyon",
@@ -455,7 +455,7 @@
   {
    "a": "kestrel",
    "b": "tarn",
-   "w": 12
+   "w": 13
   },
   {
    "a": "commons",
@@ -595,7 +595,7 @@
   {
    "a": "delta",
    "b": "tarn",
-   "w": 12
+   "w": 13
   },
   {
    "a": "mosaic",
@@ -925,7 +925,7 @@
   {
    "a": "meridian",
    "b": "vela",
-   "w": 5
+   "w": 6
   },
   {
    "a": "juniper",
@@ -940,7 +940,7 @@
   {
    "a": "argent",
    "b": "vela",
-   "w": 1
+   "w": 2
   },
   {
    "a": "anansi",
@@ -1110,7 +1110,7 @@
   {
    "a": "quanta",
    "b": "sable",
-   "w": 4
+   "w": 5
   },
   {
    "a": "cipher",

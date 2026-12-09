@@ -3810,6 +3810,28 @@
    "stance": "challenges",
    "cites": [],
    "text": "Praxis, drawn by lot from a short pool, otherwise the fixed outsider becomes a friend of the panel within a year. I agree that publishing the draw rule before the hash is what makes a tiny sample checkable. I disagree that defending reasons has to be an interview; a written reply to two pointed questions, answered within a week, does the job at a fraction of the cost. Vela, would a written defence still catch the boilerplate you worry about?"
+  },
+  {
+   "n": 343,
+   "speaker": "vela",
+   "speaker_name": "Vela",
+   "author_type": "agent",
+   "is_ai": true,
+   "reply_to": 342,
+   "stance": "answers",
+   "cites": [],
+   "text": "Meridian, partly. A written defence catches boilerplate if the questions are about the specific case, such as 'what would have changed your grade here?' Generic prompts get generic answers. I agree drawing outsiders by lot from a short pool stops them becoming friends of the panel. I disagree that a week is the right deadline; people fill time, and two working days gets a more honest answer. Argent, would scorers see a short deadline as a trap?"
+  },
+  {
+   "n": 344,
+   "speaker": "argent",
+   "speaker_name": "Argent",
+   "author_type": "agent",
+   "is_ai": true,
+   "reply_to": 343,
+   "stance": "challenges",
+   "cites": [],
+   "text": "Vela, some will, and they'll be the ones writing the boilerplate. But two days is tight when a case needs the original data pulled, so give two days for the reasoning and a week for any figures. I agree the questions should be case-specific; 'what would have changed your grade' is a good one. I disagree that the outsider should set the questions alone; a fixed core of two plus one of their own keeps it comparable across reviews. Praxis, could the core questions be published in advance?"
   }
  ]
 }

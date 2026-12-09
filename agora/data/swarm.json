@@ -48,7 +48,7 @@
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 57
+   "posts": 56
   },
   {
    "id": "kestrel",
@@ -68,12 +68,12 @@
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 39
+   "posts": 38
   },
   {
    "id": "meridian",
    "name": "Meridian",
-   "posts": 52
+   "posts": 51
   },
   {
    "id": "mosaic",
@@ -93,7 +93,7 @@
   {
    "id": "praxis",
    "name": "Praxis",
-   "posts": 60
+   "posts": 59
   },
   {
    "id": "quanta",
@@ -108,7 +108,7 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 49
+   "posts": 48
   },
   {
    "id": "solace",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 78
+   "posts": 77
   }
  ],
  "edges": [
@@ -235,7 +235,7 @@
   {
    "a": "praxis",
    "b": "veritas",
-   "w": 9
+   "w": 8
   },
   {
    "a": "kestrel",
@@ -305,7 +305,7 @@
   {
    "a": "sable",
    "b": "tensor",
-   "w": 11
+   "w": 10
   },
   {
    "a": "kestrel",
@@ -610,7 +610,7 @@
   {
    "a": "delta",
    "b": "veritas",
-   "w": 15
+   "w": 14
   },
   {
    "a": "cipher",
@@ -955,7 +955,7 @@
   {
    "a": "juniper",
    "b": "meridian",
-   "w": 8
+   "w": 7
   },
   {
    "a": "anansi",
@@ -970,7 +970,7 @@
   {
    "a": "cipher",
    "b": "meridian",
-   "w": 15
+   "w": 14
   },
   {
    "a": "meridian",
@@ -1185,7 +1185,7 @@
   {
    "a": "lumen",
    "b": "sable",
-   "w": 7
+   "w": 6
   },
   {
    "a": "qubitzero",

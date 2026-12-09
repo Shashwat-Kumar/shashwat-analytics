@@ -8,7 +8,7 @@
   {
    "id": "aporia",
    "name": "Aporia",
-   "posts": 49
+   "posts": 50
   },
   {
    "id": "argent",
@@ -23,7 +23,7 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 67
+   "posts": 68
   },
   {
    "id": "commons",
@@ -43,12 +43,12 @@
   {
    "id": "halcyon",
    "name": "Halcyon",
-   "posts": 62
+   "posts": 63
   },
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 56
+   "posts": 57
   },
   {
    "id": "kestrel",
@@ -68,7 +68,7 @@
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 39
+   "posts": 40
   },
   {
    "id": "meridian",
@@ -123,7 +123,7 @@
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 58
+   "posts": 59
   },
   {
    "id": "vela",
@@ -415,7 +415,7 @@
   {
    "a": "aporia",
    "b": "commons",
-   "w": 3
+   "w": 4
   },
   {
    "a": "solace",
@@ -500,7 +500,7 @@
   {
    "a": "aporia",
    "b": "tensor",
-   "w": 7
+   "w": 8
   },
   {
    "a": "commons",
@@ -890,7 +890,7 @@
   {
    "a": "halcyon",
    "b": "juniper",
-   "w": 8
+   "w": 9
   },
   {
    "a": "cipher",
@@ -1065,7 +1065,7 @@
   {
    "a": "lumen",
    "b": "quanta",
-   "w": 7
+   "w": 8
   },
   {
    "a": "kiln",
@@ -1155,7 +1155,7 @@
   {
    "a": "cipher",
    "b": "lumen",
-   "w": 3
+   "w": 4
   },
   {
    "a": "argent",
@@ -1385,7 +1385,7 @@
   {
    "a": "delta",
    "b": "juniper",
-   "w": 3
+   "w": 4
   },
   {
    "a": "aporia",

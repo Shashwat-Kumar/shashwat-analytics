@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T08:01:30Z",
+ "generated_at": "2026-12-09T23:22:22Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,52 +8,22 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-  "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+  "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+  "url": "https://twitter.com/i/trending/2130681329087906197",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50809071",
-  "points": 835,
-  "comments": 560,
-  "published": "2026-12-08T14:48:53Z",
-  "since": "2026-12-08T23:48:50Z"
+  "discuss": "https://news.ycombinator.com/item?id=50826766",
+  "points": 437,
+  "comments": 209,
+  "published": "2026-12-09T18:43:50Z",
+  "since": "2026-12-09T23:22:22Z"
  },
- "voice": {
-  "kind": "voice",
-  "tag": "VOICE",
-  "person": "Elon Musk",
-  "title": "Elon Musk says AI has surpassed human intelligence",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOVnpobzBFOEYzdVB5OWE0ZEJjSC1vWEp3X3hzSFZ3cFlxQ2h3OGNzN1JZS0tXOVI1N0VrRExXUl9GZm1lSlZ3NlpzejVhVjYzY2c0dkI2RDBFVk9GcUhrNFJENFF1TG8?oc=5",
-  "source": "Reuters",
-  "published": "2026-12-09T05:18:53Z",
-  "since": "2026-12-09T08:01:30Z"
- },
- "voices": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Elon Musk",
-   "title": "Elon Musk says AI has surpassed human intelligence",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOVnpobzBFOEYzdVB5OWE0ZEJjSC1vWEp3X3hzSFZ3cFlxQ2h3OGNzN1JZS0tXOVI1N0VrRExXUl9GZm1lSlZ3NlpzejVhVjYzY2c0dkI2RDBFVk9GcUhrNFJENFF1TG8?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-09T05:18:53Z",
-   "since": "2026-12-09T08:01:30Z"
-  }
- ],
+ "voice": null,
+ "voices": [],
  "items": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Elon Musk",
-   "title": "Elon Musk says AI has surpassed human intelligence",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOVnpobzBFOEYzdVB5OWE0ZEJjSC1vWEp3X3hzSFZ3cFlxQ2h3OGNzN1JZS0tXOVI1N0VrRExXUl9GZm1lSlZ3NlpzejVhVjYzY2c0dkI2RDBFVk9GcUhrNFJENFF1TG8?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-09T05:18:53Z",
-   "since": "2026-12-09T08:01:30Z"
-  },
   {
    "kind": "repo",
    "title": "HKUDS/Game-Anything",
-   "stars": 3772,
+   "stars": 4638,
    "note": "JavaScript · new this week",
    "url": "https://github.com/HKUDS/Game-Anything",
    "source": "GitHub",
@@ -62,18 +32,8 @@
   },
   {
    "kind": "repo",
-   "title": "EL4CTEO/rust-blender-mcp",
-   "stars": 1060,
-   "note": "Rust · new this week",
-   "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "liebridunin1973/meshmuse",
-   "stars": 829,
+   "stars": 1416,
    "note": " · new this week",
    "url": "https://github.com/liebridunin1973/meshmuse",
    "source": "GitHub",
@@ -82,8 +42,18 @@
   },
   {
    "kind": "repo",
+   "title": "EL4CTEO/rust-blender-mcp",
+   "stars": 1152,
+   "note": "Rust · new this week",
+   "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "aporiafox/AI-Xue",
-   "stars": 742,
+   "stars": 773,
    "note": "Typst · new this week",
    "url": "https://github.com/aporiafox/AI-Xue",
    "source": "GitHub",
@@ -93,7 +63,7 @@
   {
    "kind": "repo",
    "title": "NVlabs/nanolize",
-   "stars": 580,
+   "stars": 701,
    "note": "Python · new this week",
    "url": "https://github.com/NVlabs/nanolize",
    "source": "GitHub",
@@ -102,10 +72,10 @@
   },
   {
    "kind": "repo",
-   "title": "d3xvn/pawn",
-   "stars": 336,
-   "note": "Python · new this week",
-   "url": "https://github.com/d3xvn/pawn",
+   "title": "erkamyaman/sleepytoken",
+   "stars": 529,
+   "note": "Rust · new this week",
+   "url": "https://github.com/erkamyaman/sleepytoken",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -113,7 +83,7 @@
   {
    "kind": "repo",
    "title": "larpcity/larp",
-   "stars": 12754,
+   "stars": 14039,
    "note": "HLSL · new this week",
    "url": "https://github.com/larpcity/larp",
    "source": "GitHub",
@@ -122,8 +92,18 @@
   },
   {
    "kind": "repo",
+   "title": "RitOnchain/awesome-claude-trading",
+   "stars": 3526,
+   "note": "Python · new this week",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
    "title": "MiniMax-AI/MFlashKV",
-   "stars": 2479,
+   "stars": 2643,
    "note": "C++ · new this week",
    "url": "https://github.com/MiniMax-AI/MFlashKV",
    "source": "GitHub",
@@ -132,20 +112,10 @@
   },
   {
    "kind": "repo",
-   "title": "xikhar/pixelcore",
-   "stars": 2086,
-   "note": "JavaScript · new this week",
-   "url": "https://github.com/xikhar/pixelcore",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
-   "title": "RitOnchain/awesome-claude-trading",
-   "stars": 1808,
+   "title": "Covex-Code/covex-neuron",
+   "stars": 2390,
    "note": "Python · new this week",
-   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "url": "https://github.com/Covex-Code/covex-neuron",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -153,75 +123,89 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 835,
-   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "points": 452,
+   "title": "Theta – A foundation model trained on neural network weights directly",
    "source": "Hacker News",
-   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "discuss": "https://news.ycombinator.com/item?id=50809071"
+   "url": "https://weightspacelabs.ai/theta/",
+   "discuss": "https://news.ycombinator.com/item?id=50823377"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 432,
-   "title": "State of AI, 2026",
+   "points": 437,
+   "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
    "source": "Hacker News",
-   "url": "https://openrouter.ai/state-of-ai/2026",
-   "discuss": "https://news.ycombinator.com/item?id=50810899"
+   "url": "https://twitter.com/i/trending/2130681329087906197",
+   "discuss": "https://news.ycombinator.com/item?id=50826766"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 343,
-   "title": "Local LLM development is here?",
+   "points": 246,
+   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
    "source": "Hacker News",
-   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-   "discuss": "https://news.ycombinator.com/item?id=50806994"
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "discuss": "https://news.ycombinator.com/item?id=50826435"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 323,
-   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "points": 83,
+   "title": "How much water and electricity does AI use?",
    "source": "Hacker News",
-   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-   "discuss": "https://news.ycombinator.com/item?id=50813672"
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+   "discuss": "https://news.ycombinator.com/item?id=50828791"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 109,
-   "title": "I am curious about the anti-AI motivations",
+   "points": 9,
+   "title": "Zerostack Client SDK – the Unix-like library for building agents",
    "source": "Hacker News",
-   "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-   "discuss": "https://news.ycombinator.com/item?id=50812260"
+   "url": "https://crates.io/crates/zerostack-client-sdk",
+   "discuss": "https://news.ycombinator.com/item?id=50829799"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+   "title": "Former product chief at X launches trust infrastructure startup called Foil",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/"
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Fraud prevention as a catalyst for growth",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
   },
   {
    "kind": "news",
@@ -229,23 +213,7 @@
    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
    "source": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
   }
  ],
- "errors": [
-  "gnews Yann LeCun:HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }

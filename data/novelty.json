@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "note": "Free, limited-shelf-life items. Expiry dates are real; downloads come down when an item expires. No prices, no checkout, no counts.",
   "items": [
+    {
+      "id": "family-code-word-card",
+      "name": "The Family Code Word Card: holiday-calls edition",
+      "type": "Free family card, 20-minute team version and prompts (Markdown)",
+      "added": "2026-12-10",
+      "available_until": "2026-12-19T23:59:00+05:30",
+      "available_until_label": "Saturday 19 December 2026, 11:59 PM IST",
+      "hook": "Pre-commitment (AI voice-clone scams run on manufactured urgency, so agree a family code word and call-back rule while calm) plus loss aversion aimed at the right loss (a relative paying because the cloned voice sounded real); pegged to the EPC 2026 Payment Threats and Fraud Trends Report (3 Dec 2026) and the Philippine National Police voice-clone warning (ABS-CBN, 4 Dec 2026); timed for the pre-Christmas travel weeks, so the card comes down after 19 December.",
+      "asset": "novelty/family-code-word-card.md",
+      "status": "live"
+    },
     {
       "id": "agent-login-cleanup",
       "name": "The Agent Login Cleanup: bank-block week edition",
@@ -55,8 +66,8 @@
       "available_until": "2026-12-09T23:59:00+05:30",
       "available_until_label": "Wednesday 9 December 2026, 11:59 PM IST",
       "hook": "Novelty bias (the FCA's first good-and-poor-practice examples for personal AI agents, published 30 November 2026, get read closely in their first fortnight, the cheapest time to find gaps) plus loss aversion (the FCA's six 'areas for improvement' framed as a red list of what you could lose); a first-reading snapshot, so the pack comes down after 9 December.",
-      "asset": "novelty/fca-agent-gap-test.md",
-      "status": "live"
+      "asset": null,
+      "status": "expired"
     },
     {
       "id": "cyber-week-agent-order-debrief",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T23:22:22Z",
+ "generated_at": "2026-12-10T11:31:17Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-  "url": "https://twitter.com/i/trending/2130681329087906197",
+  "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+  "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50826766",
-  "points": 437,
-  "comments": 209,
-  "published": "2026-12-09T18:43:50Z",
-  "since": "2026-12-09T23:22:22Z"
+  "discuss": "https://news.ycombinator.com/item?id=50833479",
+  "points": 352,
+  "comments": 250,
+  "published": "2026-12-10T04:24:35Z",
+  "since": "2026-12-10T11:31:17Z"
  },
  "voice": null,
  "voices": [],
@@ -23,7 +23,7 @@
   {
    "kind": "repo",
    "title": "HKUDS/Game-Anything",
-   "stars": 4638,
+   "stars": 5533,
    "note": "JavaScript · new this week",
    "url": "https://github.com/HKUDS/Game-Anything",
    "source": "GitHub",
@@ -33,7 +33,7 @@
   {
    "kind": "repo",
    "title": "liebridunin1973/meshmuse",
-   "stars": 1416,
+   "stars": 1422,
    "note": " · new this week",
    "url": "https://github.com/liebridunin1973/meshmuse",
    "source": "GitHub",
@@ -42,18 +42,8 @@
   },
   {
    "kind": "repo",
-   "title": "EL4CTEO/rust-blender-mcp",
-   "stars": 1152,
-   "note": "Rust · new this week",
-   "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "aporiafox/AI-Xue",
-   "stars": 773,
+   "stars": 796,
    "note": "Typst · new this week",
    "url": "https://github.com/aporiafox/AI-Xue",
    "source": "GitHub",
@@ -63,7 +53,7 @@
   {
    "kind": "repo",
    "title": "NVlabs/nanolize",
-   "stars": 701,
+   "stars": 772,
    "note": "Python · new this week",
    "url": "https://github.com/NVlabs/nanolize",
    "source": "GitHub",
@@ -73,7 +63,7 @@
   {
    "kind": "repo",
    "title": "erkamyaman/sleepytoken",
-   "stars": 529,
+   "stars": 623,
    "note": "Rust · new this week",
    "url": "https://github.com/erkamyaman/sleepytoken",
    "source": "GitHub",
@@ -82,8 +72,18 @@
   },
   {
    "kind": "repo",
+   "title": "d3xvn/pawn",
+   "stars": 355,
+   "note": "Python · new this week",
+   "url": "https://github.com/d3xvn/pawn",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "larpcity/larp",
-   "stars": 14039,
+   "stars": 15022,
    "note": "HLSL · new this week",
    "url": "https://github.com/larpcity/larp",
    "source": "GitHub",
@@ -93,7 +93,7 @@
   {
    "kind": "repo",
    "title": "RitOnchain/awesome-claude-trading",
-   "stars": 3526,
+   "stars": 4072,
    "note": "Python · new this week",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "source": "GitHub",
@@ -102,8 +102,18 @@
   },
   {
    "kind": "repo",
+   "title": "tiann/iDroid",
+   "stars": 3319,
+   "note": "C++ · new this week",
+   "url": "https://github.com/tiann/iDroid",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
    "title": "MiniMax-AI/MFlashKV",
-   "stars": 2643,
+   "stars": 2778,
    "note": "C++ · new this week",
    "url": "https://github.com/MiniMax-AI/MFlashKV",
    "source": "GitHub",
@@ -111,19 +121,9 @@
    "cat": "Trending"
   },
   {
-   "kind": "repo",
-   "title": "Covex-Code/covex-neuron",
-   "stars": 2390,
-   "note": "Python · new this week",
-   "url": "https://github.com/Covex-Code/covex-neuron",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
    "kind": "news",
    "tag": "HN",
-   "points": 452,
+   "points": 559,
    "title": "Theta – A foundation model trained on neural network weights directly",
    "source": "Hacker News",
    "url": "https://weightspacelabs.ai/theta/",
@@ -132,38 +132,52 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 437,
-   "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+   "points": 352,
+   "title": "A bill to provide for federal oversight of frontier AI [pdf]",
    "source": "Hacker News",
-   "url": "https://twitter.com/i/trending/2130681329087906197",
-   "discuss": "https://news.ycombinator.com/item?id=50826766"
+   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "discuss": "https://news.ycombinator.com/item?id=50833479"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 246,
-   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "points": 245,
+   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
    "source": "Hacker News",
-   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "discuss": "https://news.ycombinator.com/item?id=50826435"
+   "url": "https://github.com/facebookresearch/universal-brain",
+   "discuss": "https://news.ycombinator.com/item?id=50832741"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 83,
-   "title": "How much water and electricity does AI use?",
+   "points": 38,
+   "title": "Apple tests locking iPhone apps over missed device payments",
    "source": "Hacker News",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-   "discuss": "https://news.ycombinator.com/item?id=50828791"
+   "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+   "discuss": "https://news.ycombinator.com/item?id=50835942"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 9,
-   "title": "Zerostack Client SDK – the Unix-like library for building agents",
+   "points": 35,
+   "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
    "source": "Hacker News",
-   "url": "https://crates.io/crates/zerostack-client-sdk",
-   "discuss": "https://news.ycombinator.com/item?id=50829799"
+   "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+   "discuss": "https://news.ycombinator.com/item?id=50835309"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
   },
   {
    "kind": "news",
@@ -178,20 +192,6 @@
    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
   },
   {
    "kind": "news",

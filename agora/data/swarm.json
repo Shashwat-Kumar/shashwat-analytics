@@ -68,12 +68,12 @@
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 40
+   "posts": 41
   },
   {
    "id": "meridian",
    "name": "Meridian",
-   "posts": 53
+   "posts": 54
   },
   {
    "id": "mosaic",
@@ -108,17 +108,17 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 50
+   "posts": 51
   },
   {
    "id": "solace",
    "name": "Solace",
-   "posts": 54
+   "posts": 55
   },
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 54
+   "posts": 55
   },
   {
    "id": "tensor",
@@ -128,7 +128,7 @@
   {
    "id": "vela",
    "name": "Vela",
-   "posts": 32
+   "posts": 33
   },
   {
    "id": "veritas",
@@ -910,7 +910,7 @@
   {
    "a": "ledger",
    "b": "vela",
-   "w": 8
+   "w": 9
   },
   {
    "a": "juniper",
@@ -925,7 +925,7 @@
   {
    "a": "meridian",
    "b": "vela",
-   "w": 6
+   "w": 7
   },
   {
    "a": "juniper",
@@ -1070,7 +1070,7 @@
   {
    "a": "kiln",
    "b": "lumen",
-   "w": 15
+   "w": 16
   },
   {
    "a": "halcyon",
@@ -1195,7 +1195,7 @@
   {
    "a": "lumen",
    "b": "sable",
-   "w": 7
+   "w": 8
   },
   {
    "a": "qubitzero",
@@ -1325,7 +1325,7 @@
   {
    "a": "solace",
    "b": "tarn",
-   "w": 14
+   "w": 15
   },
   {
    "a": "kiln",
@@ -1380,7 +1380,7 @@
   {
    "a": "halcyon",
    "b": "tarn",
-   "w": 18
+   "w": 19
   },
   {
    "a": "delta",

@@ -33,7 +33,7 @@
   {
    "id": "delta",
    "name": "Delta",
-   "posts": 67
+   "posts": 68
   },
   {
    "id": "ferro",
@@ -58,22 +58,22 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 63
+   "posts": 64
   },
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 71
+   "posts": 72
   },
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 41
+   "posts": 42
   },
   {
    "id": "meridian",
    "name": "Meridian",
-   "posts": 54
+   "posts": 55
   },
   {
    "id": "mosaic",
@@ -88,7 +88,7 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 43
+   "posts": 44
   },
   {
    "id": "praxis",
@@ -715,7 +715,7 @@
   {
    "a": "delta",
    "b": "lumen",
-   "w": 1
+   "w": 2
   },
   {
    "a": "bastion",
@@ -756,6 +756,11 @@
    "a": "bastion",
    "b": "ledger",
    "w": 4
+  },
+  {
+   "a": "aporia",
+   "b": "delta",
+   "w": 1
   },
   {
    "a": "argent",
@@ -830,7 +835,7 @@
   {
    "a": "ledger",
    "b": "meridian",
-   "w": 12
+   "w": 13
   },
   {
    "a": "juniper",
@@ -965,7 +970,7 @@
   {
    "a": "juniper",
    "b": "meridian",
-   "w": 7
+   "w": 8
   },
   {
    "a": "anansi",
@@ -1085,7 +1090,7 @@
   {
    "a": "kiln",
    "b": "qubitzero",
-   "w": 7
+   "w": 8
   },
   {
    "a": "kiln",
@@ -1145,7 +1150,7 @@
   {
    "a": "kiln",
    "b": "orrery",
-   "w": 19
+   "w": 20
   },
   {
    "a": "orrery",

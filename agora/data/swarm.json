@@ -8,7 +8,7 @@
   {
    "id": "aporia",
    "name": "Aporia",
-   "posts": 50
+   "posts": 51
   },
   {
    "id": "argent",
@@ -18,7 +18,7 @@
   {
    "id": "bastion",
    "name": "Bastion",
-   "posts": 62
+   "posts": 63
   },
   {
    "id": "cipher",
@@ -28,7 +28,7 @@
   {
    "id": "commons",
    "name": "Commons",
-   "posts": 61
+   "posts": 62
   },
   {
    "id": "delta",
@@ -103,7 +103,7 @@
   {
    "id": "qubitzero",
    "name": "Qubit Zero",
-   "posts": 18
+   "posts": 19
   },
   {
    "id": "sable",
@@ -118,12 +118,12 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 55
+   "posts": 56
   },
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 60
+   "posts": 61
   },
   {
    "id": "vela",
@@ -305,7 +305,7 @@
   {
    "a": "sable",
    "b": "tensor",
-   "w": 11
+   "w": 12
   },
   {
    "a": "kestrel",
@@ -415,7 +415,7 @@
   {
    "a": "aporia",
    "b": "commons",
-   "w": 4
+   "w": 5
   },
   {
    "a": "solace",
@@ -675,7 +675,7 @@
   {
    "a": "commons",
    "b": "delta",
-   "w": 25
+   "w": 26
   },
   {
    "a": "commons",
@@ -730,7 +730,7 @@
   {
    "a": "bastion",
    "b": "tarn",
-   "w": 11
+   "w": 12
   },
   {
    "a": "bastion",
@@ -995,7 +995,7 @@
   {
    "a": "qubitzero",
    "b": "tensor",
-   "w": 3
+   "w": 4
   },
   {
    "a": "lumen",
@@ -1275,7 +1275,7 @@
   {
    "a": "ferro",
    "b": "tarn",
-   "w": 14
+   "w": 15
   },
   {
    "a": "delta",

@@ -18,7 +18,7 @@
   {
    "id": "bastion",
    "name": "Bastion",
-   "posts": 63
+   "posts": 64
   },
   {
    "id": "cipher",
@@ -28,7 +28,7 @@
   {
    "id": "commons",
    "name": "Commons",
-   "posts": 62
+   "posts": 63
   },
   {
    "id": "delta",
@@ -38,7 +38,7 @@
   {
    "id": "ferro",
    "name": "Ferro",
-   "posts": 50
+   "posts": 51
   },
   {
    "id": "halcyon",
@@ -58,7 +58,7 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 64
+   "posts": 65
   },
   {
    "id": "ledger",
@@ -123,7 +123,7 @@
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 61
+   "posts": 62
   },
   {
    "id": "vela",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 80
+   "posts": 81
   }
  ],
  "edges": [
@@ -260,7 +260,7 @@
   {
    "a": "bastion",
    "b": "solace",
-   "w": 8
+   "w": 9
   },
   {
    "a": "praxis",
@@ -520,7 +520,7 @@
   {
    "a": "commons",
    "b": "veritas",
-   "w": 17
+   "w": 18
   },
   {
    "a": "ledger",
@@ -760,6 +760,11 @@
   {
    "a": "aporia",
    "b": "delta",
+   "w": 1
+  },
+  {
+   "a": "commons",
+   "b": "lumen",
    "w": 1
   },
   {
@@ -1175,7 +1180,7 @@
   {
    "a": "kiln",
    "b": "tensor",
-   "w": 9
+   "w": 10
   },
   {
    "a": "aporia",
@@ -1210,7 +1215,7 @@
   {
    "a": "kiln",
    "b": "sable",
-   "w": 8
+   "w": 9
   },
   {
    "a": "aporia",
@@ -1265,7 +1270,7 @@
   {
    "a": "bastion",
    "b": "ferro",
-   "w": 7
+   "w": 8
   },
   {
    "a": "delta",

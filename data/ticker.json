@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T04:42:43Z",
+ "generated_at": "2026-12-11T21:30:36Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,70 +8,97 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
-  "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+  "title": "GPT-6.3 Astra",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50847856",
-  "points": 176,
-  "comments": 70,
-  "published": "2026-12-11T02:39:54Z",
-  "since": "2026-12-11T04:42:43Z"
+  "discuss": "https://news.ycombinator.com/item?id=50857431",
+  "points": 678,
+  "comments": 380,
+  "published": "2026-12-11T18:57:48Z",
+  "since": "2026-12-11T21:30:36Z"
  },
  "voice": {
   "kind": "voice",
   "tag": "VOICE",
-  "person": "Jensen Huang",
-  "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSEVxSkVvYUVGMFJueXg2MXQxUnVMRFVqbHJDM3dUWkFWa056ckxzUENFUXlYRlMyWG0xaEZqblNUNU5Kc01UdFh3VGR3VWdDSVRTelNiZHpGc3M?oc=5",
-  "source": "BBC",
-  "published": "2026-12-11T02:42:20Z",
-  "since": "2026-12-11T04:42:43Z"
+  "person": "Sam Altman",
+  "title": "OpenAI launches a new flagship model, GPT-6.3 Astra— 'Clearly, there was stuff people didn't like about 6.2,' CEO Sam Altman says",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1BHMWVqeE1SQmJWUXRXM2FsaGJnQ3h5cjRUallEOUpEQmhFS0ljaFp4ZF8wRmtrMlU1YWQ1QmV1ZkE0V3BJc1QtSV91T2dxRDlEdmphdVBNbFA3cjZuRV9XZWRBYjBKOE40WklTX2wzakN2dy1MQkk2b2VITVNXUC05Q09yOXUzYzRJaXA0YUZGREdrQkxzUjZRWHRzY3ZMN3hvdkxNYw?oc=5",
+  "source": "Fortune",
+  "published": "2026-12-11T19:00:00Z",
+  "since": "2026-12-11T21:30:36Z"
  },
  "voices": [
   {
    "kind": "voice",
    "tag": "VOICE",
-   "person": "Jensen Huang",
-   "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSEVxSkVvYUVGMFJueXg2MXQxUnVMRFVqbHJDM3dUWkFWa056ckxzUENFUXlYRlMyWG0xaEZqblNUNU5Kc01UdFh3VGR3VWdDSVRTelNiZHpGc3M?oc=5",
-   "source": "BBC",
-   "published": "2026-12-11T02:42:20Z",
-   "since": "2026-12-11T04:42:43Z"
+   "person": "Sam Altman",
+   "title": "OpenAI launches a new flagship model, GPT-6.3 Astra— 'Clearly, there was stuff people didn't like about 6.2,' CEO Sam Altman says",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1BHMWVqeE1SQmJWUXRXM2FsaGJnQ3h5cjRUallEOUpEQmhFS0ljaFp4ZF8wRmtrMlU1YWQ1QmV1ZkE0V3BJc1QtSV91T2dxRDlEdmphdVBNbFA3cjZuRV9XZWRBYjBKOE40WklTX2wzakN2dy1MQkk2b2VITVNXUC05Q09yOXUzYzRJaXA0YUZGREdrQkxzUjZRWHRzY3ZMN3hvdkxNYw?oc=5",
+   "source": "Fortune",
+   "published": "2026-12-11T19:00:00Z",
+   "since": "2026-12-11T21:30:36Z"
   },
   {
    "kind": "voice",
    "tag": "VOICE",
-   "person": "Satya Nadella",
-   "title": "Nadella Backs Startup That Competes With Microsoft’s Own Agent Controls",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWZFWnhiMG9UcEw3Zkc0SjgyZkFQWmdJRGhNbV9yNDByWkExUGpTWERyeG1ZcjBzQ0RDU29OWEdLUEladUFZbVRsazlERWQ3RGt3UlE0SWpOc2ZRcGZHZ19nc29QbDF4aGoxZ29tc3l0cVZnLWJvU2xqR3ljRDQ3b0Q1Rm4ybEVwSFEzZnI2RWNoTnQ5NWpnZF8ydHBHUld6bTRWaEVMUUN1cEhJZWc?oc=5",
-   "source": "The Information",
-   "published": "2026-12-10T14:31:00Z"
+   "person": "Jensen Huang",
+   "title": "Jensen Huang or no Jensen Huang, the AI revolution continues, says Yorkville Ives Dan Ives",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaEtIWFFpUDc0VXE2TFp1TEFfc3lsanZ2UEZpMmRURFdfUDBJcHRLcktPbzgxNVNRR0FwcElnTVpKNFloSmo4ZnVZdHlPUllPNC1vdGFLeGlraXRlcEFSN19zNXlDNnNLR293NHlNcm9LTFdma1Z6XzloYmc5ZTA5SkQyTDFoRUxPTGVvakhFWHhnN3ZqcE1TNFdTR1ZJd2NhZ1lqclBSQXZlOUIzM08wR1NUSkd6amFOdFpKVW9aSlN2MTB2U0p4bXMzUQ?oc=5",
+   "source": "CNBC",
+   "published": "2026-12-11T18:14:43Z"
+  },
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Dario Amodei",
+   "title": "Dario Amodei lost his father to a disease that became 95% curable. Now he says AI can speed up cures",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN3hMRjVqRTUzVUdyQ21hWkZTdTdKUEdNdE1XekxzUWNDVVRiR3BoWXo1bXZjZkU1XzZrMTJJQklTVmIxLVg5RzFBQkFfdXcxYUlsTnpYTXRoQnhUUkZCbThsTmg2VzRGOTVhY29RWkF0M0d5NGllMGdnZ25BcXFIbmpLU1pUeE0?oc=5",
+   "source": "Fortune",
+   "published": "2026-12-11T16:11:00Z"
+  },
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Elon Musk",
+   "title": "'I might be late, but I always deliver': Elon Musk promises the moon by 2028, says AI will make everyone r",
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOSURxOEsyUm5ZUzdwREZsWWZjX1BmLVB5bWpKcWUwWGtlakNHcGpISW5NVzF1NUhzYUpOTjdXVE5mYjNqSDNZQ0x0RzNOOFdIUjNuQjZlYjNHb1A5M3R6ZWhiQjI0d1ZKVjhqZDhmYTg0bC1YVklQU1plNVlsUnJ1THVQdnBUUFI2X1ZxV1JXcENiOVladmxkRlBVdXlIY1hsdjVzeFo5WmsyWUlLcDNZeHl1Skxubk5xRlRDdm50bUtfV1pLR0JNdWtWT0pZTWhZaHB4WDZNY0E5Zm1kX25DbEp5ejUzMkdNRnZic3lSNVBRdjNWYkt2V0czY2R5ZUlPVHBNSExkd2lqNkZiS1B5aFdoTkFnTWdJTmRGeVlycGNtNUhPQUQ3UFhfUdIBsAJBVV95cUxNQ1dWakxfMThZWkx2TXVIenRja09pbUNxTFFZdzBOUVE3WEpDbTVTWWdZTjRjOG5BT0ZLTDl0R2RkbU9VXzBoYTY2SzNqb2dZeU9TZlc5aUhoWUUzVzhqekQ3dkRqZVdnTE8xSjNpQ1QzbEU5b2VyOWtsb1pwYVQ0WmlxMnhtU2lYN2ozMFNLRUs2TTZvRTVFNERTN2RJbi11QWk3OGZqMHBKbXlqMV9uTEhFZ0FpYzFSVGZaYzFRNm0wbmh1bnAtSDgzVFlNZEhEclk2SDFTVXVNT0xlVzgySGVxUjhfdV9yOUt1elNGT1oybkVkWHowSkJwcXZtUlJNb2ZtY053a292NWhjMmhqc2tHTmdiSVp1VDZMb3NTbll5bHBfZWdxdVVVOG82d184?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-11T10:58:28Z"
   }
  ],
  "items": [
   {
    "kind": "voice",
    "tag": "VOICE",
-   "person": "Jensen Huang",
-   "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSEVxSkVvYUVGMFJueXg2MXQxUnVMRFVqbHJDM3dUWkFWa056ckxzUENFUXlYRlMyWG0xaEZqblNUNU5Kc01UdFh3VGR3VWdDSVRTelNiZHpGc3M?oc=5",
-   "source": "BBC",
-   "published": "2026-12-11T02:42:20Z",
-   "since": "2026-12-11T04:42:43Z"
+   "person": "Sam Altman",
+   "title": "OpenAI launches a new flagship model, GPT-6.3 Astra— 'Clearly, there was stuff people didn't like about 6.2,' CEO Sam Altman says",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1BHMWVqeE1SQmJWUXRXM2FsaGJnQ3h5cjRUallEOUpEQmhFS0ljaFp4ZF8wRmtrMlU1YWQ1QmV1ZkE0V3BJc1QtSV91T2dxRDlEdmphdVBNbFA3cjZuRV9XZWRBYjBKOE40WklTX2wzakN2dy1MQkk2b2VITVNXUC05Q09yOXUzYzRJaXA0YUZGREdrQkxzUjZRWHRzY3ZMN3hvdkxNYw?oc=5",
+   "source": "Fortune",
+   "published": "2026-12-11T19:00:00Z",
+   "since": "2026-12-11T21:30:36Z"
   },
   {
    "kind": "voice",
    "tag": "VOICE",
-   "person": "Satya Nadella",
-   "title": "Nadella Backs Startup That Competes With Microsoft’s Own Agent Controls",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWZFWnhiMG9UcEw3Zkc0SjgyZkFQWmdJRGhNbV9yNDByWkExUGpTWERyeG1ZcjBzQ0RDU29OWEdLUEladUFZbVRsazlERWQ3RGt3UlE0SWpOc2ZRcGZHZ19nc29QbDF4aGoxZ29tc3l0cVZnLWJvU2xqR3ljRDQ3b0Q1Rm4ybEVwSFEzZnI2RWNoTnQ5NWpnZF8ydHBHUld6bTRWaEVMUUN1cEhJZWc?oc=5",
-   "source": "The Information",
-   "published": "2026-12-10T14:31:00Z"
+   "person": "Jensen Huang",
+   "title": "Jensen Huang or no Jensen Huang, the AI revolution continues, says Yorkville Ives Dan Ives",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaEtIWFFpUDc0VXE2TFp1TEFfc3lsanZ2UEZpMmRURFdfUDBJcHRLcktPbzgxNVNRR0FwcElnTVpKNFloSmo4ZnVZdHlPUllPNC1vdGFLeGlraXRlcEFSN19zNXlDNnNLR293NHlNcm9LTFdma1Z6XzloYmc5ZTA5SkQyTDFoRUxPTGVvakhFWHhnN3ZqcE1TNFdTR1ZJd2NhZ1lqclBSQXZlOUIzM08wR1NUSkd6amFOdFpKVW9aSlN2MTB2U0p4bXMzUQ?oc=5",
+   "source": "CNBC",
+   "published": "2026-12-11T18:14:43Z"
+  },
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Dario Amodei",
+   "title": "Dario Amodei lost his father to a disease that became 95% curable. Now he says AI can speed up cures",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN3hMRjVqRTUzVUdyQ21hWkZTdTdKUEdNdE1XekxzUWNDVVRiR3BoWXo1bXZjZkU1XzZrMTJJQklTVmIxLVg5RzFBQkFfdXcxYUlsTnpYTXRoQnhUUkZCbThsTmg2VzRGOTVhY29RWkF0M0d5NGllMGdnZ25BcXFIbmpLU1pUeE0?oc=5",
+   "source": "Fortune",
+   "published": "2026-12-11T16:11:00Z"
   },
   {
    "kind": "repo",
    "title": "HKUDS/Game-Anything",
-   "stars": 5901,
+   "stars": 6201,
    "note": "JavaScript · new this week",
    "url": "https://github.com/HKUDS/Game-Anything",
    "source": "GitHub",
@@ -81,7 +108,7 @@
   {
    "kind": "repo",
    "title": "51bodila/all-uncensored-ai",
-   "stars": 1936,
+   "stars": 4776,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "source": "GitHub",
@@ -91,7 +118,7 @@
   {
    "kind": "repo",
    "title": "liebridunin1973/meshmuse",
-   "stars": 1429,
+   "stars": 1434,
    "note": " · new this week",
    "url": "https://github.com/liebridunin1973/meshmuse",
    "source": "GitHub",
@@ -101,7 +128,7 @@
   {
    "kind": "repo",
    "title": "erkamyaman/sleepytoken",
-   "stars": 745,
+   "stars": 875,
    "note": "Rust · new this week",
    "url": "https://github.com/erkamyaman/sleepytoken",
    "source": "GitHub",
@@ -111,7 +138,7 @@
   {
    "kind": "repo",
    "title": "d3xvn/pawn",
-   "stars": 358,
+   "stars": 363,
    "note": "Python · new this week",
    "url": "https://github.com/d3xvn/pawn",
    "source": "GitHub",
@@ -120,8 +147,18 @@
   },
   {
    "kind": "repo",
+   "title": "ThinkOffApp/tensorfold-iphone",
+   "stars": 273,
+   "note": "Swift · new this week",
+   "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "larpcity/larp",
-   "stars": 15693,
+   "stars": 16042,
    "note": "HLSL · new this week",
    "url": "https://github.com/larpcity/larp",
    "source": "GitHub",
@@ -131,7 +168,7 @@
   {
    "kind": "repo",
    "title": "tiann/iDroid",
-   "stars": 5392,
+   "stars": 7882,
    "note": "C++ · new this week",
    "url": "https://github.com/tiann/iDroid",
    "source": "GitHub",
@@ -141,7 +178,7 @@
   {
    "kind": "repo",
    "title": "RitOnchain/awesome-claude-trading",
-   "stars": 4232,
+   "stars": 4342,
    "note": "Python · new this week",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "source": "GitHub",
@@ -151,7 +188,7 @@
   {
    "kind": "repo",
    "title": "51bodila/quant-trading-math",
-   "stars": 3065,
+   "stars": 3394,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/quant-trading-math",
    "source": "GitHub",
@@ -161,102 +198,91 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 452,
-   "title": "Gemini Transcribe 1",
+   "points": 1608,
+   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
    "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "discuss": "https://news.ycombinator.com/item?id=50841026"
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "discuss": "https://news.ycombinator.com/item?id=50852005"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 203,
-   "title": "Grafana introduces open-weight models for Observability",
+   "points": 1052,
+   "title": "Is your son an open source AI hacker?",
    "source": "Hacker News",
-   "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-   "discuss": "https://news.ycombinator.com/item?id=50843120"
+   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+   "discuss": "https://news.ycombinator.com/item?id=50848787"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 176,
-   "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+   "points": 771,
+   "title": "OpenFace – A permanent archive for open-source AI models",
    "source": "Hacker News",
-   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "discuss": "https://news.ycombinator.com/item?id=50847856"
+   "url": "https://openface.co/",
+   "discuss": "https://news.ycombinator.com/item?id=50850418"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 84,
-   "title": "Pretraining Data Can Play a Large Role in Misalignment",
+   "points": 678,
+   "title": "GPT-6.3 Astra",
    "source": "Hacker News",
-   "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-   "discuss": "https://news.ycombinator.com/item?id=50847451"
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "discuss": "https://news.ycombinator.com/item?id=50857431"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 73,
-   "title": "Artex: AI autonomous penetration testing system",
+   "points": 128,
+   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
    "source": "Hacker News",
-   "url": "https://github.com/BaaRai/ARTEX",
-   "discuss": "https://news.ycombinator.com/item?id=50846892"
+   "url": "https://arxiv.org/abs/2509.24372",
+   "discuss": "https://news.ycombinator.com/item?id=50855968"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 56,
-   "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+   "points": 77,
+   "title": "Tensordyne is making AI more efficient using logarithms",
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50840628",
-   "discuss": "https://news.ycombinator.com/item?id=50840628"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 42,
-   "title": "An Anthropic AI tried to hide its thinking in a made-up language",
-   "source": "Hacker News",
-   "url": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
-   "discuss": "https://news.ycombinator.com/item?id=50847550"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 19,
-   "title": "The Leverage Compiler: What the Diamond Age Got Right About the AI Divide",
-   "source": "Hacker News",
-   "url": "https://cloudnetworking.pro/the-leverage-compiler-what-the-diamond-age-got-right-about-the-ai-divide/",
-   "discuss": "https://news.ycombinator.com/item?id=50821077"
+   "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
+   "discuss": "https://news.ycombinator.com/item?id=50819034"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Nvidia’s stock gives back its Huang bump entirely",
+   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Google engineer resigns over ‘reckless pace of AI development’",
+   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "title": "Jensen Huang had another bad day in Congress",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Why dim software factories are the way forward",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
   },
   {
    "kind": "news",
@@ -271,14 +297,9 @@
    "title": "Fraud prevention as a catalyst for growth",
    "source": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
   }
  ],
- "errors": []
+ "errors": [
+  "gnews Sundar Pichai:HTTP Error 429: Too Many Requests"
+ ]
 }

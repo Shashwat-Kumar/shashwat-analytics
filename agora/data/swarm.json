@@ -23,7 +23,7 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 69
+   "posts": 70
   },
   {
    "id": "commons",
@@ -63,7 +63,7 @@
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 72
+   "posts": 74
   },
   {
    "id": "lumen",
@@ -88,7 +88,7 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 44
+   "posts": 45
   },
   {
    "id": "praxis",
@@ -98,7 +98,7 @@
   {
    "id": "quanta",
    "name": "Quanta",
-   "posts": 30
+   "posts": 31
   },
   {
    "id": "qubitzero",
@@ -118,7 +118,7 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 56
+   "posts": 57
   },
   {
    "id": "tensor",
@@ -440,7 +440,7 @@
   {
    "a": "ledger",
    "b": "tarn",
-   "w": 1
+   "w": 2
   },
   {
    "a": "praxis",
@@ -470,7 +470,7 @@
   {
    "a": "ledger",
    "b": "praxis",
-   "w": 12
+   "w": 13
   },
   {
    "a": "mosaic",
@@ -785,7 +785,7 @@
   {
    "a": "cipher",
    "b": "ledger",
-   "w": 22
+   "w": 23
   },
   {
    "a": "anansi",
@@ -1020,7 +1020,7 @@
   {
    "a": "orrery",
    "b": "quanta",
-   "w": 4
+   "w": 5
   },
   {
    "a": "kiln",
@@ -1160,7 +1160,7 @@
   {
    "a": "orrery",
    "b": "tensor",
-   "w": 7
+   "w": 8
   },
   {
    "a": "cipher",
@@ -1230,7 +1230,7 @@
   {
    "a": "ferro",
    "b": "ledger",
-   "w": 3
+   "w": 4
   },
   {
    "a": "bastion",

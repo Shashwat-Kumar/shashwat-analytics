@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "note": "Free, limited-shelf-life items. Expiry dates are real; downloads come down when an item expires. No prices, no checkout, no counts.",
   "items": [
+    {
+      "id": "ai-caller-front-door-card",
+      "name": "The AI-Caller Front-Door Card: first-month edition",
+      "type": "Free one-page policy card, 20-minute team session and prompts (Markdown)",
+      "added": "2026-12-11",
+      "available_until": "2026-12-20T23:59:00+05:30",
+      "available_until_label": "Sunday 20 December 2026, 11:59 PM IST",
+      "hook": "Novelty bias used on purpose (AI assistants started calling bank contact centres for customers this autumn; Korean banks report a surge and no common standard, The Herald Business, 10 Dec 2026; OpenAI testing outbound calls by its ChatGPT assistant) plus the default effect (with nothing written down, each agent improvises) plus loss aversion aimed at the right losses (account details to an unverified caller; an urgent lost-card report stuck behind an AI call); a first-month snapshot, so the card comes down after 20 December.",
+      "asset": "novelty/ai-caller-front-door-card.md",
+      "status": "live"
+    },
     {
       "id": "family-code-word-card",
       "name": "The Family Code Word Card: holiday-calls edition",
@@ -43,8 +54,8 @@
       "available_until": "2026-12-10T23:59:00+05:30",
       "available_until_label": "Thursday 10 December 2026, 11:59 PM IST",
       "hook": "Normalcy bias ('it has always worked', so nobody has a plan) plus loss aversion (the real loss in an outage is the day you cannot pay for essentials) and pre-commitment; pegged to the OMFIF/G+D central bank survey (1 Dec 2026) and the UK AI minister's two-accounts remark (2 Dec 2026); the card comes down after 10 December.",
-      "asset": "novelty/payments-blackout-card.md",
-      "status": "live"
+      "asset": null,
+      "status": "expired"
     },
     {
       "id": "ai-desk-recap-card",

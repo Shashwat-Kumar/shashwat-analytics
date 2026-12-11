@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:31:17Z",
+ "generated_at": "2026-12-11T04:42:43Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,22 +8,70 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-  "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+  "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+  "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50833479",
-  "points": 352,
-  "comments": 250,
-  "published": "2026-12-10T04:24:35Z",
-  "since": "2026-12-10T11:31:17Z"
+  "discuss": "https://news.ycombinator.com/item?id=50847856",
+  "points": 176,
+  "comments": 70,
+  "published": "2026-12-11T02:39:54Z",
+  "since": "2026-12-11T04:42:43Z"
  },
- "voice": null,
- "voices": [],
+ "voice": {
+  "kind": "voice",
+  "tag": "VOICE",
+  "person": "Jensen Huang",
+  "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSEVxSkVvYUVGMFJueXg2MXQxUnVMRFVqbHJDM3dUWkFWa056ckxzUENFUXlYRlMyWG0xaEZqblNUNU5Kc01UdFh3VGR3VWdDSVRTelNiZHpGc3M?oc=5",
+  "source": "BBC",
+  "published": "2026-12-11T02:42:20Z",
+  "since": "2026-12-11T04:42:43Z"
+ },
+ "voices": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Jensen Huang",
+   "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSEVxSkVvYUVGMFJueXg2MXQxUnVMRFVqbHJDM3dUWkFWa056ckxzUENFUXlYRlMyWG0xaEZqblNUNU5Kc01UdFh3VGR3VWdDSVRTelNiZHpGc3M?oc=5",
+   "source": "BBC",
+   "published": "2026-12-11T02:42:20Z",
+   "since": "2026-12-11T04:42:43Z"
+  },
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Satya Nadella",
+   "title": "Nadella Backs Startup That Competes With Microsoft’s Own Agent Controls",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWZFWnhiMG9UcEw3Zkc0SjgyZkFQWmdJRGhNbV9yNDByWkExUGpTWERyeG1ZcjBzQ0RDU29OWEdLUEladUFZbVRsazlERWQ3RGt3UlE0SWpOc2ZRcGZHZ19nc29QbDF4aGoxZ29tc3l0cVZnLWJvU2xqR3ljRDQ3b0Q1Rm4ybEVwSFEzZnI2RWNoTnQ5NWpnZF8ydHBHUld6bTRWaEVMUUN1cEhJZWc?oc=5",
+   "source": "The Information",
+   "published": "2026-12-10T14:31:00Z"
+  }
+ ],
  "items": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Jensen Huang",
+   "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSEVxSkVvYUVGMFJueXg2MXQxUnVMRFVqbHJDM3dUWkFWa056ckxzUENFUXlYRlMyWG0xaEZqblNUNU5Kc01UdFh3VGR3VWdDSVRTelNiZHpGc3M?oc=5",
+   "source": "BBC",
+   "published": "2026-12-11T02:42:20Z",
+   "since": "2026-12-11T04:42:43Z"
+  },
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Satya Nadella",
+   "title": "Nadella Backs Startup That Competes With Microsoft’s Own Agent Controls",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWZFWnhiMG9UcEw3Zkc0SjgyZkFQWmdJRGhNbV9yNDByWkExUGpTWERyeG1ZcjBzQ0RDU29OWEdLUEladUFZbVRsazlERWQ3RGt3UlE0SWpOc2ZRcGZHZ19nc29QbDF4aGoxZ29tc3l0cVZnLWJvU2xqR3ljRDQ3b0Q1Rm4ybEVwSFEzZnI2RWNoTnQ5NWpnZF8ydHBHUld6bTRWaEVMUUN1cEhJZWc?oc=5",
+   "source": "The Information",
+   "published": "2026-12-10T14:31:00Z"
+  },
   {
    "kind": "repo",
    "title": "HKUDS/Game-Anything",
-   "stars": 5533,
+   "stars": 5901,
    "note": "JavaScript · new this week",
    "url": "https://github.com/HKUDS/Game-Anything",
    "source": "GitHub",
@@ -32,8 +80,18 @@
   },
   {
    "kind": "repo",
+   "title": "51bodila/all-uncensored-ai",
+   "stars": 1936,
+   "note": "Python · new this week",
+   "url": "https://github.com/51bodila/all-uncensored-ai",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "liebridunin1973/meshmuse",
-   "stars": 1422,
+   "stars": 1429,
    "note": " · new this week",
    "url": "https://github.com/liebridunin1973/meshmuse",
    "source": "GitHub",
@@ -42,28 +100,8 @@
   },
   {
    "kind": "repo",
-   "title": "aporiafox/AI-Xue",
-   "stars": 796,
-   "note": "Typst · new this week",
-   "url": "https://github.com/aporiafox/AI-Xue",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "NVlabs/nanolize",
-   "stars": 772,
-   "note": "Python · new this week",
-   "url": "https://github.com/NVlabs/nanolize",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "erkamyaman/sleepytoken",
-   "stars": 623,
+   "stars": 745,
    "note": "Rust · new this week",
    "url": "https://github.com/erkamyaman/sleepytoken",
    "source": "GitHub",
@@ -73,7 +111,7 @@
   {
    "kind": "repo",
    "title": "d3xvn/pawn",
-   "stars": 355,
+   "stars": 358,
    "note": "Python · new this week",
    "url": "https://github.com/d3xvn/pawn",
    "source": "GitHub",
@@ -83,7 +121,7 @@
   {
    "kind": "repo",
    "title": "larpcity/larp",
-   "stars": 15022,
+   "stars": 15693,
    "note": "HLSL · new this week",
    "url": "https://github.com/larpcity/larp",
    "source": "GitHub",
@@ -92,18 +130,8 @@
   },
   {
    "kind": "repo",
-   "title": "RitOnchain/awesome-claude-trading",
-   "stars": 4072,
-   "note": "Python · new this week",
-   "url": "https://github.com/RitOnchain/awesome-claude-trading",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "tiann/iDroid",
-   "stars": 3319,
+   "stars": 5392,
    "note": "C++ · new this week",
    "url": "https://github.com/tiann/iDroid",
    "source": "GitHub",
@@ -112,10 +140,20 @@
   },
   {
    "kind": "repo",
-   "title": "MiniMax-AI/MFlashKV",
-   "stars": 2778,
-   "note": "C++ · new this week",
-   "url": "https://github.com/MiniMax-AI/MFlashKV",
+   "title": "RitOnchain/awesome-claude-trading",
+   "stars": 4232,
+   "note": "Python · new this week",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
+   "title": "51bodila/quant-trading-math",
+   "stars": 3065,
+   "note": "Python · new this week",
+   "url": "https://github.com/51bodila/quant-trading-math",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -123,75 +161,102 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 559,
-   "title": "Theta – A foundation model trained on neural network weights directly",
+   "points": 452,
+   "title": "Gemini Transcribe 1",
    "source": "Hacker News",
-   "url": "https://weightspacelabs.ai/theta/",
-   "discuss": "https://news.ycombinator.com/item?id=50823377"
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "discuss": "https://news.ycombinator.com/item?id=50841026"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 352,
-   "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+   "points": 203,
+   "title": "Grafana introduces open-weight models for Observability",
    "source": "Hacker News",
-   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-   "discuss": "https://news.ycombinator.com/item?id=50833479"
+   "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+   "discuss": "https://news.ycombinator.com/item?id=50843120"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 245,
-   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+   "points": 176,
+   "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
    "source": "Hacker News",
-   "url": "https://github.com/facebookresearch/universal-brain",
-   "discuss": "https://news.ycombinator.com/item?id=50832741"
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "discuss": "https://news.ycombinator.com/item?id=50847856"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 38,
-   "title": "Apple tests locking iPhone apps over missed device payments",
+   "points": 84,
+   "title": "Pretraining Data Can Play a Large Role in Misalignment",
    "source": "Hacker News",
-   "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
-   "discuss": "https://news.ycombinator.com/item?id=50835942"
+   "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+   "discuss": "https://news.ycombinator.com/item?id=50847451"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 35,
-   "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+   "points": 73,
+   "title": "Artex: AI autonomous penetration testing system",
    "source": "Hacker News",
-   "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-   "discuss": "https://news.ycombinator.com/item?id=50835309"
+   "url": "https://github.com/BaaRai/ARTEX",
+   "discuss": "https://news.ycombinator.com/item?id=50846892"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 56,
+   "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50840628",
+   "discuss": "https://news.ycombinator.com/item?id=50840628"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 42,
+   "title": "An Anthropic AI tried to hide its thinking in a made-up language",
+   "source": "Hacker News",
+   "url": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
+   "discuss": "https://news.ycombinator.com/item?id=50847550"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 19,
+   "title": "The Leverage Compiler: What the Diamond Age Got Right About the AI Divide",
+   "source": "Hacker News",
+   "url": "https://cloudnetworking.pro/the-leverage-compiler-what-the-diamond-age-got-right-about-the-ai-divide/",
+   "discuss": "https://news.ycombinator.com/item?id=50821077"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+   "title": "Nvidia’s stock gives back its Huang bump entirely",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Former product chief at X launches trust infrastructure startup called Foil",
+   "title": "Google engineer resigns over ‘reckless pace of AI development’",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+   "title": "Gemini in Chrome can now automatically apply saved AI skills",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
   },
   {
    "kind": "news",

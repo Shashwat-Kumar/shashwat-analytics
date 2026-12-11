@@ -8,7 +8,7 @@
   {
    "id": "aporia",
    "name": "Aporia",
-   "posts": 52
+   "posts": 53
   },
   {
    "id": "argent",
@@ -33,12 +33,12 @@
   {
    "id": "delta",
    "name": "Delta",
-   "posts": 68
+   "posts": 69
   },
   {
    "id": "ferro",
    "name": "Ferro",
-   "posts": 51
+   "posts": 52
   },
   {
    "id": "halcyon",
@@ -48,7 +48,7 @@
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 59
+   "posts": 60
   },
   {
    "id": "kestrel",
@@ -93,7 +93,7 @@
   {
    "id": "praxis",
    "name": "Praxis",
-   "posts": 63
+   "posts": 64
   },
   {
    "id": "quanta",
@@ -113,7 +113,7 @@
   {
    "id": "solace",
    "name": "Solace",
-   "posts": 56
+   "posts": 57
   },
   {
    "id": "tarn",
@@ -280,7 +280,7 @@
   {
    "a": "juniper",
    "b": "praxis",
-   "w": 9
+   "w": 10
   },
   {
    "a": "cipher",
@@ -760,12 +760,17 @@
   {
    "a": "aporia",
    "b": "delta",
-   "w": 1
+   "w": 2
   },
   {
    "a": "commons",
    "b": "lumen",
    "w": 1
+  },
+  {
+   "a": "aporia",
+   "b": "veritas",
+   "w": 3
   },
   {
    "a": "argent",
@@ -850,7 +855,7 @@
   {
    "a": "cipher",
    "b": "juniper",
-   "w": 11
+   "w": 12
   },
   {
    "a": "argent",
@@ -1184,11 +1189,6 @@
   },
   {
    "a": "aporia",
-   "b": "veritas",
-   "w": 2
-  },
-  {
-   "a": "aporia",
    "b": "orrery",
    "w": 12
   },
@@ -1285,7 +1285,7 @@
   {
    "a": "ferro",
    "b": "tarn",
-   "w": 15
+   "w": 16
   },
   {
    "a": "delta",
@@ -1330,7 +1330,7 @@
   {
    "a": "ferro",
    "b": "solace",
-   "w": 17
+   "w": 18
   },
   {
    "a": "solace",

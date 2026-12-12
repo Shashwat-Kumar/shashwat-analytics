@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T21:30:36Z",
+ "generated_at": "2026-12-12T11:28:08Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,32 +12,22 @@
   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=50857431",
-  "points": 678,
-  "comments": 380,
+  "points": 1484,
+  "comments": 807,
   "published": "2026-12-11T18:57:48Z",
   "since": "2026-12-11T21:30:36Z"
  },
  "voice": {
   "kind": "voice",
   "tag": "VOICE",
-  "person": "Sam Altman",
-  "title": "OpenAI launches a new flagship model, GPT-6.3 Astra— 'Clearly, there was stuff people didn't like about 6.2,' CEO Sam Altman says",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1BHMWVqeE1SQmJWUXRXM2FsaGJnQ3h5cjRUallEOUpEQmhFS0ljaFp4ZF8wRmtrMlU1YWQ1QmV1ZkE0V3BJc1QtSV91T2dxRDlEdmphdVBNbFA3cjZuRV9XZWRBYjBKOE40WklTX2wzakN2dy1MQkk2b2VITVNXUC05Q09yOXUzYzRJaXA0YUZGREdrQkxzUjZRWHRzY3ZMN3hvdkxNYw?oc=5",
-  "source": "Fortune",
-  "published": "2026-12-11T19:00:00Z",
-  "since": "2026-12-11T21:30:36Z"
+  "person": "Jensen Huang",
+  "title": "Jensen Huang or no Jensen Huang, the AI revolution continues, says Yorkville Ives Dan Ives",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaEtIWFFpUDc0VXE2TFp1TEFfc3lsanZ2UEZpMmRURFdfUDBJcHRLcktPbzgxNVNRR0FwcElnTVpKNFloSmo4ZnVZdHlPUllPNC1vdGFLeGlraXRlcEFSN19zNXlDNnNLR293NHlNcm9LTFdma1Z6XzloYmc5ZTA5SkQyTDFoRUxPTGVvakhFWHhnN3ZqcE1TNFdTR1ZJd2NhZ1lqclBSQXZlOUIzM08wR1NUSkd6amFOdFpKVW9aSlN2MTB2U0p4bXMzUQ?oc=5",
+  "source": "CNBC",
+  "published": "2026-12-11T18:43:04Z",
+  "since": "2026-12-12T11:28:08Z"
  },
  "voices": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Sam Altman",
-   "title": "OpenAI launches a new flagship model, GPT-6.3 Astra— 'Clearly, there was stuff people didn't like about 6.2,' CEO Sam Altman says",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1BHMWVqeE1SQmJWUXRXM2FsaGJnQ3h5cjRUallEOUpEQmhFS0ljaFp4ZF8wRmtrMlU1YWQ1QmV1ZkE0V3BJc1QtSV91T2dxRDlEdmphdVBNbFA3cjZuRV9XZWRBYjBKOE40WklTX2wzakN2dy1MQkk2b2VITVNXUC05Q09yOXUzYzRJaXA0YUZGREdrQkxzUjZRWHRzY3ZMN3hvdkxNYw?oc=5",
-   "source": "Fortune",
-   "published": "2026-12-11T19:00:00Z",
-   "since": "2026-12-11T21:30:36Z"
-  },
   {
    "kind": "voice",
    "tag": "VOICE",
@@ -45,7 +35,8 @@
    "title": "Jensen Huang or no Jensen Huang, the AI revolution continues, says Yorkville Ives Dan Ives",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaEtIWFFpUDc0VXE2TFp1TEFfc3lsanZ2UEZpMmRURFdfUDBJcHRLcktPbzgxNVNRR0FwcElnTVpKNFloSmo4ZnVZdHlPUllPNC1vdGFLeGlraXRlcEFSN19zNXlDNnNLR293NHlNcm9LTFdma1Z6XzloYmc5ZTA5SkQyTDFoRUxPTGVvakhFWHhnN3ZqcE1TNFdTR1ZJd2NhZ1lqclBSQXZlOUIzM08wR1NUSkd6amFOdFpKVW9aSlN2MTB2U0p4bXMzUQ?oc=5",
    "source": "CNBC",
-   "published": "2026-12-11T18:14:43Z"
+   "published": "2026-12-11T18:43:04Z",
+   "since": "2026-12-12T11:28:08Z"
   },
   {
    "kind": "voice",
@@ -55,28 +46,9 @@
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN3hMRjVqRTUzVUdyQ21hWkZTdTdKUEdNdE1XekxzUWNDVVRiR3BoWXo1bXZjZkU1XzZrMTJJQklTVmIxLVg5RzFBQkFfdXcxYUlsTnpYTXRoQnhUUkZCbThsTmg2VzRGOTVhY29RWkF0M0d5NGllMGdnZ25BcXFIbmpLU1pUeE0?oc=5",
    "source": "Fortune",
    "published": "2026-12-11T16:11:00Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Elon Musk",
-   "title": "'I might be late, but I always deliver': Elon Musk promises the moon by 2028, says AI will make everyone r",
-   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOSURxOEsyUm5ZUzdwREZsWWZjX1BmLVB5bWpKcWUwWGtlakNHcGpISW5NVzF1NUhzYUpOTjdXVE5mYjNqSDNZQ0x0RzNOOFdIUjNuQjZlYjNHb1A5M3R6ZWhiQjI0d1ZKVjhqZDhmYTg0bC1YVklQU1plNVlsUnJ1THVQdnBUUFI2X1ZxV1JXcENiOVladmxkRlBVdXlIY1hsdjVzeFo5WmsyWUlLcDNZeHl1Skxubk5xRlRDdm50bUtfV1pLR0JNdWtWT0pZTWhZaHB4WDZNY0E5Zm1kX25DbEp5ejUzMkdNRnZic3lSNVBRdjNWYkt2V0czY2R5ZUlPVHBNSExkd2lqNkZiS1B5aFdoTkFnTWdJTmRGeVlycGNtNUhPQUQ3UFhfUdIBsAJBVV95cUxNQ1dWakxfMThZWkx2TXVIenRja09pbUNxTFFZdzBOUVE3WEpDbTVTWWdZTjRjOG5BT0ZLTDl0R2RkbU9VXzBoYTY2SzNqb2dZeU9TZlc5aUhoWUUzVzhqekQ3dkRqZVdnTE8xSjNpQ1QzbEU5b2VyOWtsb1pwYVQ0WmlxMnhtU2lYN2ozMFNLRUs2TTZvRTVFNERTN2RJbi11QWk3OGZqMHBKbXlqMV9uTEhFZ0FpYzFSVGZaYzFRNm0wbmh1bnAtSDgzVFlNZEhEclk2SDFTVXVNT0xlVzgySGVxUjhfdV9yOUt1elNGT1oybkVkWHowSkJwcXZtUlJNb2ZtY053a292NWhjMmhqc2tHTmdiSVp1VDZMb3NTbll5bHBfZWdxdVVVOG82d184?oc=5",
-   "source": "The Economic Times",
-   "published": "2026-12-11T10:58:28Z"
   }
  ],
  "items": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Sam Altman",
-   "title": "OpenAI launches a new flagship model, GPT-6.3 Astra— 'Clearly, there was stuff people didn't like about 6.2,' CEO Sam Altman says",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1BHMWVqeE1SQmJWUXRXM2FsaGJnQ3h5cjRUallEOUpEQmhFS0ljaFp4ZF8wRmtrMlU1YWQ1QmV1ZkE0V3BJc1QtSV91T2dxRDlEdmphdVBNbFA3cjZuRV9XZWRBYjBKOE40WklTX2wzakN2dy1MQkk2b2VITVNXUC05Q09yOXUzYzRJaXA0YUZGREdrQkxzUjZRWHRzY3ZMN3hvdkxNYw?oc=5",
-   "source": "Fortune",
-   "published": "2026-12-11T19:00:00Z",
-   "since": "2026-12-11T21:30:36Z"
-  },
   {
    "kind": "voice",
    "tag": "VOICE",
@@ -84,7 +56,8 @@
    "title": "Jensen Huang or no Jensen Huang, the AI revolution continues, says Yorkville Ives Dan Ives",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaEtIWFFpUDc0VXE2TFp1TEFfc3lsanZ2UEZpMmRURFdfUDBJcHRLcktPbzgxNVNRR0FwcElnTVpKNFloSmo4ZnVZdHlPUllPNC1vdGFLeGlraXRlcEFSN19zNXlDNnNLR293NHlNcm9LTFdma1Z6XzloYmc5ZTA5SkQyTDFoRUxPTGVvakhFWHhnN3ZqcE1TNFdTR1ZJd2NhZ1lqclBSQXZlOUIzM08wR1NUSkd6amFOdFpKVW9aSlN2MTB2U0p4bXMzUQ?oc=5",
    "source": "CNBC",
-   "published": "2026-12-11T18:14:43Z"
+   "published": "2026-12-11T18:43:04Z",
+   "since": "2026-12-12T11:28:08Z"
   },
   {
    "kind": "voice",
@@ -98,7 +71,7 @@
   {
    "kind": "repo",
    "title": "HKUDS/Game-Anything",
-   "stars": 6201,
+   "stars": 6350,
    "note": "JavaScript · new this week",
    "url": "https://github.com/HKUDS/Game-Anything",
    "source": "GitHub",
@@ -108,7 +81,7 @@
   {
    "kind": "repo",
    "title": "51bodila/all-uncensored-ai",
-   "stars": 4776,
+   "stars": 5434,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "source": "GitHub",
@@ -118,7 +91,7 @@
   {
    "kind": "repo",
    "title": "liebridunin1973/meshmuse",
-   "stars": 1434,
+   "stars": 1435,
    "note": " · new this week",
    "url": "https://github.com/liebridunin1973/meshmuse",
    "source": "GitHub",
@@ -128,7 +101,7 @@
   {
    "kind": "repo",
    "title": "erkamyaman/sleepytoken",
-   "stars": 875,
+   "stars": 1004,
    "note": "Rust · new this week",
    "url": "https://github.com/erkamyaman/sleepytoken",
    "source": "GitHub",
@@ -137,8 +110,18 @@
   },
   {
    "kind": "repo",
+   "title": "51bodila/awesome-chatgpt-trading",
+   "stars": 568,
+   "note": "Python · new this week",
+   "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "d3xvn/pawn",
-   "stars": 363,
+   "stars": 364,
    "note": "Python · new this week",
    "url": "https://github.com/d3xvn/pawn",
    "source": "GitHub",
@@ -147,28 +130,8 @@
   },
   {
    "kind": "repo",
-   "title": "ThinkOffApp/tensorfold-iphone",
-   "stars": 273,
-   "note": "Swift · new this week",
-   "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "larpcity/larp",
-   "stars": 16042,
-   "note": "HLSL · new this week",
-   "url": "https://github.com/larpcity/larp",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "tiann/iDroid",
-   "stars": 7882,
+   "stars": 9086,
    "note": "C++ · new this week",
    "url": "https://github.com/tiann/iDroid",
    "source": "GitHub",
@@ -178,7 +141,7 @@
   {
    "kind": "repo",
    "title": "RitOnchain/awesome-claude-trading",
-   "stars": 4342,
+   "stars": 4388,
    "note": "Python · new this week",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "source": "GitHub",
@@ -187,8 +150,18 @@
   },
   {
    "kind": "repo",
+   "title": "skuza-oss/vodka",
+   "stars": 4354,
+   "note": "HLSL · new this week",
+   "url": "https://github.com/skuza-oss/vodka",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
    "title": "51bodila/quant-trading-math",
-   "stars": 3394,
+   "stars": 3577,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/quant-trading-math",
    "source": "GitHub",
@@ -198,7 +171,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1608,
+   "points": 1998,
    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
    "source": "Hacker News",
    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
@@ -207,25 +180,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1052,
-   "title": "Is your son an open source AI hacker?",
-   "source": "Hacker News",
-   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "discuss": "https://news.ycombinator.com/item?id=50848787"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 771,
-   "title": "OpenFace – A permanent archive for open-source AI models",
-   "source": "Hacker News",
-   "url": "https://openface.co/",
-   "discuss": "https://news.ycombinator.com/item?id=50850418"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 678,
+   "points": 1484,
    "title": "GPT-6.3 Astra",
    "source": "Hacker News",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
@@ -234,7 +189,25 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 128,
+   "points": 422,
+   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "source": "Hacker News",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "discuss": "https://news.ycombinator.com/item?id=50859326"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 233,
+   "title": "Ask HN: Technical books for learning AI?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50854831",
+   "discuss": "https://news.ycombinator.com/item?id=50854831"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 210,
    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
    "source": "Hacker News",
    "url": "https://arxiv.org/abs/2509.24372",
@@ -243,11 +216,36 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 77,
-   "title": "Tensordyne is making AI more efficient using logarithms",
+   "points": 152,
+   "title": "Search smuggling: AI rigs its research to prove its point",
    "source": "Hacker News",
-   "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
-   "discuss": "https://news.ycombinator.com/item?id=50819034"
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "discuss": "https://news.ycombinator.com/item?id=50863065"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 66,
+   "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+   "source": "Hacker News",
+   "url": "https://eraofai.org/",
+   "discuss": "https://news.ycombinator.com/item?id=50861666"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 14,
+   "title": "One-shot fifteen minute game creation as an AI benchmark",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50864361",
+   "discuss": "https://news.ycombinator.com/item?id=50864361"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
   },
   {
    "kind": "news",
@@ -273,13 +271,6 @@
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Jensen Huang had another bad day in Congress",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
    "title": "Why dim software factories are the way forward",
    "source": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
@@ -299,7 +290,5 @@
    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
   }
  ],
- "errors": [
-  "gnews Sundar Pichai:HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }

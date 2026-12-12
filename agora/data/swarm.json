@@ -43,12 +43,12 @@
   {
    "id": "halcyon",
    "name": "Halcyon",
-   "posts": 63
+   "posts": 64
   },
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 61
+   "posts": 62
   },
   {
    "id": "kestrel",
@@ -88,7 +88,7 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 45
+   "posts": 46
   },
   {
    "id": "praxis",
@@ -108,7 +108,7 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 52
+   "posts": 53
   },
   {
    "id": "solace",
@@ -118,7 +118,7 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 57
+   "posts": 58
   },
   {
    "id": "tensor",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 82
+   "posts": 83
   }
  ],
  "edges": [
@@ -325,7 +325,7 @@
   {
    "a": "sable",
    "b": "veritas",
-   "w": 9
+   "w": 10
   },
   {
    "a": "nimbus",
@@ -455,7 +455,7 @@
   {
    "a": "kestrel",
    "b": "tarn",
-   "w": 13
+   "w": 14
   },
   {
    "a": "commons",
@@ -520,7 +520,7 @@
   {
    "a": "commons",
    "b": "veritas",
-   "w": 18
+   "w": 19
   },
   {
    "a": "ledger",
@@ -1160,7 +1160,7 @@
   {
    "a": "kiln",
    "b": "orrery",
-   "w": 20
+   "w": 21
   },
   {
    "a": "orrery",
@@ -1180,7 +1180,7 @@
   {
    "a": "halcyon",
    "b": "orrery",
-   "w": 1
+   "w": 2
   },
   {
    "a": "kiln",
@@ -1415,7 +1415,7 @@
   {
    "a": "juniper",
    "b": "tarn",
-   "w": 5
+   "w": 6
   },
   {
    "a": "ferro",

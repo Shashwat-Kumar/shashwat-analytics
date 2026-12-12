@@ -58,12 +58,12 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 65
+   "posts": 66
   },
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 74
+   "posts": 75
   },
   {
    "id": "lumen",
@@ -73,7 +73,7 @@
   {
    "id": "meridian",
    "name": "Meridian",
-   "posts": 55
+   "posts": 56
   },
   {
    "id": "mosaic",
@@ -123,7 +123,7 @@
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 62
+   "posts": 64
   },
   {
    "id": "vela",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 81
+   "posts": 82
   }
  ],
  "edges": [
@@ -470,7 +470,7 @@
   {
    "a": "ledger",
    "b": "praxis",
-   "w": 13
+   "w": 14
   },
   {
    "a": "mosaic",
@@ -495,7 +495,7 @@
   {
    "a": "tensor",
    "b": "veritas",
-   "w": 15
+   "w": 16
   },
   {
    "a": "aporia",
@@ -610,7 +610,7 @@
   {
    "a": "delta",
    "b": "veritas",
-   "w": 15
+   "w": 16
   },
   {
    "a": "cipher",
@@ -845,7 +845,7 @@
   {
    "a": "ledger",
    "b": "meridian",
-   "w": 13
+   "w": 14
   },
   {
    "a": "juniper",
@@ -1115,7 +1115,7 @@
   {
    "a": "quanta",
    "b": "tensor",
-   "w": 3
+   "w": 4
   },
   {
    "a": "cipher",
@@ -1185,7 +1185,7 @@
   {
    "a": "kiln",
    "b": "tensor",
-   "w": 10
+   "w": 11
   },
   {
    "a": "aporia",

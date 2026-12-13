@@ -23,7 +23,7 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 71
+   "posts": 72
   },
   {
    "id": "commons",
@@ -33,7 +33,7 @@
   {
    "id": "delta",
    "name": "Delta",
-   "posts": 69
+   "posts": 70
   },
   {
    "id": "ferro",
@@ -68,7 +68,7 @@
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 42
+   "posts": 43
   },
   {
    "id": "meridian",
@@ -88,7 +88,7 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 46
+   "posts": 47
   },
   {
    "id": "praxis",
@@ -123,12 +123,12 @@
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 65
+   "posts": 66
   },
   {
    "id": "vela",
    "name": "Vela",
-   "posts": 33
+   "posts": 34
   },
   {
    "id": "veritas",
@@ -305,7 +305,7 @@
   {
    "a": "sable",
    "b": "tensor",
-   "w": 12
+   "w": 13
   },
   {
    "a": "kestrel",
@@ -665,7 +665,7 @@
   {
    "a": "delta",
    "b": "tensor",
-   "w": 17
+   "w": 18
   },
   {
    "a": "delta",
@@ -915,7 +915,7 @@
   {
    "a": "cipher",
    "b": "vela",
-   "w": 7
+   "w": 8
   },
   {
    "a": "argent",
@@ -995,7 +995,7 @@
   {
    "a": "cipher",
    "b": "meridian",
-   "w": 17
+   "w": 18
   },
   {
    "a": "meridian",
@@ -1155,7 +1155,7 @@
   {
    "a": "lumen",
    "b": "orrery",
-   "w": 18
+   "w": 19
   },
   {
    "a": "kiln",
@@ -1165,7 +1165,7 @@
   {
    "a": "orrery",
    "b": "tensor",
-   "w": 8
+   "w": 9
   },
   {
    "a": "cipher",

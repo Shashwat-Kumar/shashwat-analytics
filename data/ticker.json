@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T03:15:07Z",
+ "generated_at": "2026-12-13T18:02:10Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,22 +8,52 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-  "url": "https://math.mit.edu/~drew/erh/",
+  "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+  "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50870672",
-  "points": 198,
-  "comments": 118,
-  "published": "2026-12-12T22:48:46Z",
-  "since": "2026-12-13T03:15:07Z"
+  "discuss": "https://news.ycombinator.com/item?id=50876782",
+  "points": 88,
+  "comments": 20,
+  "published": "2026-12-13T14:26:20Z",
+  "since": "2026-12-13T18:02:10Z"
  },
- "voice": null,
- "voices": [],
+ "voice": {
+  "kind": "voice",
+  "tag": "VOICE",
+  "person": "Dario Amodei",
+  "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
+  "source": "CNBC",
+  "published": "2026-12-13T15:46:31Z",
+  "since": "2026-12-13T18:02:10Z"
+ },
+ "voices": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Dario Amodei",
+   "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
+   "source": "CNBC",
+   "published": "2026-12-13T15:46:31Z",
+   "since": "2026-12-13T18:02:10Z"
+  }
+ ],
  "items": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Dario Amodei",
+   "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
+   "source": "CNBC",
+   "published": "2026-12-13T15:46:31Z",
+   "since": "2026-12-13T18:02:10Z"
+  },
   {
    "kind": "repo",
    "title": "51bodila/all-uncensored-ai",
-   "stars": 5834,
+   "stars": 6136,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "source": "GitHub",
@@ -33,7 +63,7 @@
   {
    "kind": "repo",
    "title": "liebridunin1973/meshmuse",
-   "stars": 1438,
+   "stars": 1440,
    "note": " · new this week",
    "url": "https://github.com/liebridunin1973/meshmuse",
    "source": "GitHub",
@@ -43,7 +73,7 @@
   {
    "kind": "repo",
    "title": "erkamyaman/sleepytoken",
-   "stars": 1083,
+   "stars": 1187,
    "note": "Rust · new this week",
    "url": "https://github.com/erkamyaman/sleepytoken",
    "source": "GitHub",
@@ -53,7 +83,7 @@
   {
    "kind": "repo",
    "title": "51bodila/awesome-chatgpt-trading",
-   "stars": 881,
+   "stars": 972,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
    "source": "GitHub",
@@ -63,7 +93,7 @@
   {
    "kind": "repo",
    "title": "ThinkOffApp/tensorfold-iphone",
-   "stars": 350,
+   "stars": 375,
    "note": "Swift · new this week",
    "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
    "source": "GitHub",
@@ -72,10 +102,10 @@
   },
   {
    "kind": "repo",
-   "title": "MANMAY01-bug/local-llm-chat-ui",
-   "stars": 224,
-   "note": "CMake · new this week",
-   "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+   "title": "51bodila/jailbreak-ai",
+   "stars": 250,
+   "note": "Python · new this week",
+   "url": "https://github.com/51bodila/jailbreak-ai",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -83,7 +113,7 @@
   {
    "kind": "repo",
    "title": "tiann/iDroid",
-   "stars": 10247,
+   "stars": 11291,
    "note": "C++ · new this week",
    "url": "https://github.com/tiann/iDroid",
    "source": "GitHub",
@@ -93,7 +123,7 @@
   {
    "kind": "repo",
    "title": "RitOnchain/awesome-claude-trading",
-   "stars": 4449,
+   "stars": 4499,
    "note": "Python · new this week",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "source": "GitHub",
@@ -103,7 +133,7 @@
   {
    "kind": "repo",
    "title": "51bodila/quant-trading-math",
-   "stars": 3671,
+   "stars": 3753,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/quant-trading-math",
    "source": "GitHub",
@@ -112,10 +142,10 @@
   },
   {
    "kind": "repo",
-   "title": "QwenLM/Qwen-SVG",
-   "stars": 2957,
-   "note": " · new this week",
-   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "title": "anshpay/simbox",
+   "stars": 3094,
+   "note": "Python · new this week",
+   "url": "https://github.com/anshpay/simbox",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -123,11 +153,25 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 198,
-   "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+   "points": 88,
+   "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
    "source": "Hacker News",
-   "url": "https://math.mit.edu/~drew/erh/",
-   "discuss": "https://news.ycombinator.com/item?id=50870672"
+   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+   "discuss": "https://news.ycombinator.com/item?id=50876782"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "There’s more to the AI viking slop that’s circulating the internet",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
   },
   {
    "kind": "news",
@@ -146,19 +190,26 @@
   {
    "kind": "news",
    "tag": "AI",
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+   "title": "Why dim software factories are the way forward",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Fraud prevention as a catalyst for growth",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
   }
  ],
  "errors": [
-  "MIT Technology Review:HTTP Error 403: Forbidden"
+  "gnews Mustafa Suleyman:HTTP Error 429: Too Many Requests"
  ]
 }

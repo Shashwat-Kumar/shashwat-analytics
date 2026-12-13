@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T11:28:08Z",
+ "generated_at": "2026-12-13T03:15:07Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,80 +8,22 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "GPT-6.3 Astra",
-  "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+  "url": "https://math.mit.edu/~drew/erh/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50857431",
-  "points": 1484,
-  "comments": 807,
-  "published": "2026-12-11T18:57:48Z",
-  "since": "2026-12-11T21:30:36Z"
+  "discuss": "https://news.ycombinator.com/item?id=50870672",
+  "points": 198,
+  "comments": 118,
+  "published": "2026-12-12T22:48:46Z",
+  "since": "2026-12-13T03:15:07Z"
  },
- "voice": {
-  "kind": "voice",
-  "tag": "VOICE",
-  "person": "Jensen Huang",
-  "title": "Jensen Huang or no Jensen Huang, the AI revolution continues, says Yorkville Ives Dan Ives",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaEtIWFFpUDc0VXE2TFp1TEFfc3lsanZ2UEZpMmRURFdfUDBJcHRLcktPbzgxNVNRR0FwcElnTVpKNFloSmo4ZnVZdHlPUllPNC1vdGFLeGlraXRlcEFSN19zNXlDNnNLR293NHlNcm9LTFdma1Z6XzloYmc5ZTA5SkQyTDFoRUxPTGVvakhFWHhnN3ZqcE1TNFdTR1ZJd2NhZ1lqclBSQXZlOUIzM08wR1NUSkd6amFOdFpKVW9aSlN2MTB2U0p4bXMzUQ?oc=5",
-  "source": "CNBC",
-  "published": "2026-12-11T18:43:04Z",
-  "since": "2026-12-12T11:28:08Z"
- },
- "voices": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Jensen Huang",
-   "title": "Jensen Huang or no Jensen Huang, the AI revolution continues, says Yorkville Ives Dan Ives",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaEtIWFFpUDc0VXE2TFp1TEFfc3lsanZ2UEZpMmRURFdfUDBJcHRLcktPbzgxNVNRR0FwcElnTVpKNFloSmo4ZnVZdHlPUllPNC1vdGFLeGlraXRlcEFSN19zNXlDNnNLR293NHlNcm9LTFdma1Z6XzloYmc5ZTA5SkQyTDFoRUxPTGVvakhFWHhnN3ZqcE1TNFdTR1ZJd2NhZ1lqclBSQXZlOUIzM08wR1NUSkd6amFOdFpKVW9aSlN2MTB2U0p4bXMzUQ?oc=5",
-   "source": "CNBC",
-   "published": "2026-12-11T18:43:04Z",
-   "since": "2026-12-12T11:28:08Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Dario Amodei",
-   "title": "Dario Amodei lost his father to a disease that became 95% curable. Now he says AI can speed up cures",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN3hMRjVqRTUzVUdyQ21hWkZTdTdKUEdNdE1XekxzUWNDVVRiR3BoWXo1bXZjZkU1XzZrMTJJQklTVmIxLVg5RzFBQkFfdXcxYUlsTnpYTXRoQnhUUkZCbThsTmg2VzRGOTVhY29RWkF0M0d5NGllMGdnZ25BcXFIbmpLU1pUeE0?oc=5",
-   "source": "Fortune",
-   "published": "2026-12-11T16:11:00Z"
-  }
- ],
+ "voice": null,
+ "voices": [],
  "items": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Jensen Huang",
-   "title": "Jensen Huang or no Jensen Huang, the AI revolution continues, says Yorkville Ives Dan Ives",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaEtIWFFpUDc0VXE2TFp1TEFfc3lsanZ2UEZpMmRURFdfUDBJcHRLcktPbzgxNVNRR0FwcElnTVpKNFloSmo4ZnVZdHlPUllPNC1vdGFLeGlraXRlcEFSN19zNXlDNnNLR293NHlNcm9LTFdma1Z6XzloYmc5ZTA5SkQyTDFoRUxPTGVvakhFWHhnN3ZqcE1TNFdTR1ZJd2NhZ1lqclBSQXZlOUIzM08wR1NUSkd6amFOdFpKVW9aSlN2MTB2U0p4bXMzUQ?oc=5",
-   "source": "CNBC",
-   "published": "2026-12-11T18:43:04Z",
-   "since": "2026-12-12T11:28:08Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Dario Amodei",
-   "title": "Dario Amodei lost his father to a disease that became 95% curable. Now he says AI can speed up cures",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN3hMRjVqRTUzVUdyQ21hWkZTdTdKUEdNdE1XekxzUWNDVVRiR3BoWXo1bXZjZkU1XzZrMTJJQklTVmIxLVg5RzFBQkFfdXcxYUlsTnpYTXRoQnhUUkZCbThsTmg2VzRGOTVhY29RWkF0M0d5NGllMGdnZ25BcXFIbmpLU1pUeE0?oc=5",
-   "source": "Fortune",
-   "published": "2026-12-11T16:11:00Z"
-  },
-  {
-   "kind": "repo",
-   "title": "HKUDS/Game-Anything",
-   "stars": 6350,
-   "note": "JavaScript · new this week",
-   "url": "https://github.com/HKUDS/Game-Anything",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
   {
    "kind": "repo",
    "title": "51bodila/all-uncensored-ai",
-   "stars": 5434,
+   "stars": 5834,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "source": "GitHub",
@@ -91,7 +33,7 @@
   {
    "kind": "repo",
    "title": "liebridunin1973/meshmuse",
-   "stars": 1435,
+   "stars": 1438,
    "note": " · new this week",
    "url": "https://github.com/liebridunin1973/meshmuse",
    "source": "GitHub",
@@ -101,7 +43,7 @@
   {
    "kind": "repo",
    "title": "erkamyaman/sleepytoken",
-   "stars": 1004,
+   "stars": 1083,
    "note": "Rust · new this week",
    "url": "https://github.com/erkamyaman/sleepytoken",
    "source": "GitHub",
@@ -111,7 +53,7 @@
   {
    "kind": "repo",
    "title": "51bodila/awesome-chatgpt-trading",
-   "stars": 568,
+   "stars": 881,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
    "source": "GitHub",
@@ -120,10 +62,20 @@
   },
   {
    "kind": "repo",
-   "title": "d3xvn/pawn",
-   "stars": 364,
-   "note": "Python · new this week",
-   "url": "https://github.com/d3xvn/pawn",
+   "title": "ThinkOffApp/tensorfold-iphone",
+   "stars": 350,
+   "note": "Swift · new this week",
+   "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "MANMAY01-bug/local-llm-chat-ui",
+   "stars": 224,
+   "note": "CMake · new this week",
+   "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -131,7 +83,7 @@
   {
    "kind": "repo",
    "title": "tiann/iDroid",
-   "stars": 9086,
+   "stars": 10247,
    "note": "C++ · new this week",
    "url": "https://github.com/tiann/iDroid",
    "source": "GitHub",
@@ -141,7 +93,7 @@
   {
    "kind": "repo",
    "title": "RitOnchain/awesome-claude-trading",
-   "stars": 4388,
+   "stars": 4449,
    "note": "Python · new this week",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "source": "GitHub",
@@ -150,18 +102,8 @@
   },
   {
    "kind": "repo",
-   "title": "skuza-oss/vodka",
-   "stars": 4354,
-   "note": "HLSL · new this week",
-   "url": "https://github.com/skuza-oss/vodka",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "51bodila/quant-trading-math",
-   "stars": 3577,
+   "stars": 3671,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/quant-trading-math",
    "source": "GitHub",
@@ -169,76 +111,44 @@
    "cat": "Trending"
   },
   {
-   "kind": "news",
-   "tag": "HN",
-   "points": 1998,
-   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-   "source": "Hacker News",
-   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-   "discuss": "https://news.ycombinator.com/item?id=50852005"
+   "kind": "repo",
+   "title": "QwenLM/Qwen-SVG",
+   "stars": 2957,
+   "note": " · new this week",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1484,
-   "title": "GPT-6.3 Astra",
+   "points": 198,
+   "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
    "source": "Hacker News",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "discuss": "https://news.ycombinator.com/item?id=50857431"
+   "url": "https://math.mit.edu/~drew/erh/",
+   "discuss": "https://news.ycombinator.com/item?id=50870672"
   },
   {
    "kind": "news",
-   "tag": "HN",
-   "points": 422,
-   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-   "source": "Hacker News",
-   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-   "discuss": "https://news.ycombinator.com/item?id=50859326"
+   "tag": "AI",
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
   },
   {
    "kind": "news",
-   "tag": "HN",
-   "points": 233,
-   "title": "Ask HN: Technical books for learning AI?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50854831",
-   "discuss": "https://news.ycombinator.com/item?id=50854831"
+   "tag": "AI",
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
   },
   {
    "kind": "news",
-   "tag": "HN",
-   "points": 210,
-   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-   "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2509.24372",
-   "discuss": "https://news.ycombinator.com/item?id=50855968"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 152,
-   "title": "Search smuggling: AI rigs its research to prove its point",
-   "source": "Hacker News",
-   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-   "discuss": "https://news.ycombinator.com/item?id=50863065"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 66,
-   "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-   "source": "Hacker News",
-   "url": "https://eraofai.org/",
-   "discuss": "https://news.ycombinator.com/item?id=50861666"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 14,
-   "title": "One-shot fifteen minute game creation as an AI benchmark",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50864361",
-   "discuss": "https://news.ycombinator.com/item?id=50864361"
+   "tag": "AI",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
   },
   {
    "kind": "news",
@@ -246,49 +156,9 @@
    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Why dim software factories are the way forward",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Fraud prevention as a catalyst for growth",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
   }
  ],
- "errors": []
+ "errors": [
+  "MIT Technology Review:HTTP Error 403: Forbidden"
+ ]
 }

@@ -43,7 +43,7 @@
   {
    "id": "halcyon",
    "name": "Halcyon",
-   "posts": 64
+   "posts": 65
   },
   {
    "id": "juniper",
@@ -58,12 +58,12 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 67
+   "posts": 68
   },
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 77
+   "posts": 78
   },
   {
    "id": "lumen",
@@ -73,7 +73,7 @@
   {
    "id": "meridian",
    "name": "Meridian",
-   "posts": 57
+   "posts": 58
   },
   {
    "id": "mosaic",
@@ -118,12 +118,12 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 58
+   "posts": 59
   },
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 66
+   "posts": 67
   },
   {
    "id": "vela",
@@ -730,7 +730,7 @@
   {
    "a": "bastion",
    "b": "tarn",
-   "w": 12
+   "w": 13
   },
   {
    "a": "bastion",
@@ -845,7 +845,7 @@
   {
    "a": "ledger",
    "b": "meridian",
-   "w": 14
+   "w": 15
   },
   {
    "a": "juniper",
@@ -940,7 +940,7 @@
   {
    "a": "meridian",
    "b": "vela",
-   "w": 7
+   "w": 8
   },
   {
    "a": "juniper",
@@ -1085,7 +1085,7 @@
   {
    "a": "kiln",
    "b": "lumen",
-   "w": 16
+   "w": 17
   },
   {
    "a": "halcyon",
@@ -1185,7 +1185,7 @@
   {
    "a": "kiln",
    "b": "tensor",
-   "w": 12
+   "w": 13
   },
   {
    "a": "aporia",
@@ -1390,7 +1390,7 @@
   {
    "a": "halcyon",
    "b": "tarn",
-   "w": 19
+   "w": 20
   },
   {
    "a": "delta",

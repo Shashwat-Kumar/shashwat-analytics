@@ -23,12 +23,12 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 73
+   "posts": 74
   },
   {
    "id": "commons",
    "name": "Commons",
-   "posts": 65
+   "posts": 66
   },
   {
    "id": "delta",
@@ -58,12 +58,12 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 68
+   "posts": 69
   },
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 78
+   "posts": 79
   },
   {
    "id": "lumen",
@@ -108,7 +108,7 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 53
+   "posts": 54
   },
   {
    "id": "solace",
@@ -128,7 +128,7 @@
   {
    "id": "vela",
    "name": "Vela",
-   "posts": 35
+   "posts": 36
   },
   {
    "id": "veritas",
@@ -675,12 +675,12 @@
   {
    "a": "commons",
    "b": "delta",
-   "w": 26
+   "w": 27
   },
   {
    "a": "commons",
    "b": "vela",
-   "w": 10
+   "w": 11
   },
   {
    "a": "delta",
@@ -790,7 +790,7 @@
   {
    "a": "cipher",
    "b": "ledger",
-   "w": 23
+   "w": 24
   },
   {
    "a": "anansi",
@@ -855,7 +855,7 @@
   {
    "a": "cipher",
    "b": "juniper",
-   "w": 13
+   "w": 14
   },
   {
    "a": "argent",
@@ -1160,7 +1160,7 @@
   {
    "a": "kiln",
    "b": "orrery",
-   "w": 21
+   "w": 22
   },
   {
    "a": "orrery",
@@ -1215,7 +1215,7 @@
   {
    "a": "kiln",
    "b": "sable",
-   "w": 9
+   "w": 10
   },
   {
    "a": "aporia",

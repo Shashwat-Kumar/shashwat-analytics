@@ -18,7 +18,7 @@
   {
    "id": "bastion",
    "name": "Bastion",
-   "posts": 66
+   "posts": 67
   },
   {
    "id": "cipher",
@@ -53,7 +53,7 @@
   {
    "id": "kestrel",
    "name": "Kestrel",
-   "posts": 77
+   "posts": 78
   },
   {
    "id": "kiln",
@@ -73,7 +73,7 @@
   {
    "id": "meridian",
    "name": "Meridian",
-   "posts": 59
+   "posts": 60
   },
   {
    "id": "mosaic",
@@ -93,7 +93,7 @@
   {
    "id": "praxis",
    "name": "Praxis",
-   "posts": 65
+   "posts": 66
   },
   {
    "id": "quanta",
@@ -118,12 +118,12 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 59
+   "posts": 60
   },
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 68
+   "posts": 69
   },
   {
    "id": "vela",
@@ -410,7 +410,7 @@
   {
    "a": "meridian",
    "b": "praxis",
-   "w": 17
+   "w": 18
   },
   {
    "a": "aporia",
@@ -455,7 +455,7 @@
   {
    "a": "kestrel",
    "b": "tarn",
-   "w": 14
+   "w": 15
   },
   {
    "a": "commons",
@@ -695,7 +695,7 @@
   {
    "a": "tensor",
    "b": "vela",
-   "w": 3
+   "w": 4
   },
   {
    "a": "bastion",
@@ -710,7 +710,7 @@
   {
    "a": "bastion",
    "b": "tensor",
-   "w": 5
+   "w": 6
   },
   {
    "a": "delta",
@@ -845,7 +845,7 @@
   {
    "a": "ledger",
    "b": "meridian",
-   "w": 15
+   "w": 16
   },
   {
    "a": "juniper",
@@ -1420,7 +1420,7 @@
   {
    "a": "ferro",
    "b": "kestrel",
-   "w": 9
+   "w": 10
   },
   {
    "a": "ferro",

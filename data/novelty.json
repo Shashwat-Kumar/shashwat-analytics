@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "note": "Free, limited-shelf-life items. Expiry dates are real; downloads come down when an item expires. No prices, no checkout, no counts.",
   "items": [
+    {
+      "id": "confirm-screen-check",
+      "name": "The Confirm-Screen Check: first-week edition",
+      "type": "Free personal check, 20-minute team version and prompts (Markdown)",
+      "added": "2026-12-14",
+      "available_until": "2026-12-22T23:59:00+05:30",
+      "available_until_label": "Tuesday 22 December 2026, 11:59 PM IST",
+      "hook": "Automation bias and habituation (after a few correct proposals, confirming an AI-prepared payment becomes a reflex) plus loss aversion aimed at the right loss (a payment you confirmed yourself, to an account taken from a fake or altered invoice, may be hard to get back) plus novelty bias used on purpose; pegged to LHV letting customers' AI assistants prepare payments they confirm in the bank's app (13 Dec 2026) and the ABM/AIBIM credentials-and-AI-apps reminder (11 Dec 2026); a first-week snapshot, so it comes down after 22 December.",
+      "asset": "novelty/confirm-screen-check.md",
+      "status": "live"
+    },
     {
       "id": "ai-caller-front-door-card",
       "name": "The AI-Caller Front-Door Card: first-month edition",
@@ -43,8 +54,8 @@
       "available_until": "2026-12-11T23:59:00+05:30",
       "available_until_label": "Friday 11 December 2026, 11:59 PM IST",
       "hook": "Loss aversion with a time lag ('harvest now, decrypt later': data collected today can be decrypted later) plus real urgency (the regulators' clock) and novelty bias used on purpose; pegged to the NSA PQC advisory and ONCD/NSA/CISA joint statement (2 Dec 2026), NIST statement and NY DFS industry letter (3 Dec 2026); the card comes down after 11 December.",
-      "asset": "novelty/pqc-crypto-inventory-card.md",
-      "status": "live"
+      "asset": null,
+      "status": "expired"
     },
     {
       "id": "payments-blackout-card",
@@ -65,9 +76,9 @@
       "available_until": "2026-12-11T23:59:00+05:30",
       "available_until_label": "Friday 11 December 2026, 11:59 PM IST",
       "hook": "Novelty bias (a year-in-review card format arriving in the first week of December, when recap cards fill feeds) plus the endowment effect (you build the card from your own numbers, so you keep it and act on it); a survivorship-bias check flags what the recap leaves out. Recap season is short, so the builder and pack come down after 11 December.",
-      "asset": "novelty/ai-desk-recap-card.md",
+      "asset": null,
       "tool": "novelty/ai-desk-recap-card.js",
-      "status": "live"
+      "status": "expired"
     },
     {
       "id": "fca-agent-gap-test",

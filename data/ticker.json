@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T18:02:10Z",
+ "generated_at": "2026-12-14T07:44:21Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,35 +8,35 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-  "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+  "title": "Young viewers are losing interest in AI-made content",
+  "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50876782",
-  "points": 88,
-  "comments": 20,
-  "published": "2026-12-13T14:26:20Z",
-  "since": "2026-12-13T18:02:10Z"
+  "discuss": "https://news.ycombinator.com/item?id=50883914",
+  "points": 430,
+  "comments": 494,
+  "published": "2026-12-14T01:37:28Z",
+  "since": "2026-12-14T07:44:21Z"
  },
  "voice": {
   "kind": "voice",
   "tag": "VOICE",
   "person": "Dario Amodei",
-  "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
-  "source": "CNBC",
-  "published": "2026-12-13T15:46:31Z",
-  "since": "2026-12-13T18:02:10Z"
+  "title": "Anthropic CEO Dario Amodei says none of its models too risky to release",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPazg3MDRSR200dGNBS0ZoV1Z3SVp5dFh3Q3ljdnBDcWoxLVk2TW1mOGIyQmVJdmVUNUYtMHAwSmtDYmVNcVlnbXhvT2pRczdXaEJJUmVrUER3NFBOYXpWeUI0Y28tTDZtWlVmSEY2bFY4ZWZ2NnZoM21ic2pnNzdXdGVidjhrTk1FQXpfUmU5OFZIQ2xuOGlUMzRzVk5sU0NvTkhYYWlfRF9ud19FZDdXcDR4TXVPTGQ5OGhoVFNOd2JhZ3FzYW52djNNcFlYbzVvaVZBc2JqSGwwZHl0NTJGeG1CTDZaSEpMWTNPd3k3WGUtd1Faa0Fz0gH3AUFVX3lxTE9rODcwNFJHbTR0Y0FLRmhXVndJWnl0WHdDeWN2cENxajEtWTZNbWY4YjJCZUl2ZVQ1Ri0wcDBKa0NiZU1xWWdteG9PalFzN1doQklSZWtQRHc0UE5helZ5QjRjby1MNm1aVWZIRjZsVjhlZnY2dmgzbWJzamc3N1d0ZWJ2OGtOTUVBel9SZTk4VkhDbG44aVQzNHNWTmxTQ29OSFhhaV9EX253X0VkN1dwNHhNdU9MZDk4aGhUU053YmFncXNhbnZ2M01wWVhvNW9pVkFzYmpIbDBkeXQ1MkZ4bUJMNlpISkxZM093eTdYZS13UVprQXM?oc=5",
+  "source": "Business Standard",
+  "published": "2026-12-14T04:43:20Z",
+  "since": "2026-12-14T07:44:21Z"
  },
  "voices": [
   {
    "kind": "voice",
    "tag": "VOICE",
    "person": "Dario Amodei",
-   "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
-   "source": "CNBC",
-   "published": "2026-12-13T15:46:31Z",
-   "since": "2026-12-13T18:02:10Z"
+   "title": "Anthropic CEO Dario Amodei says none of its models too risky to release",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPazg3MDRSR200dGNBS0ZoV1Z3SVp5dFh3Q3ljdnBDcWoxLVk2TW1mOGIyQmVJdmVUNUYtMHAwSmtDYmVNcVlnbXhvT2pRczdXaEJJUmVrUER3NFBOYXpWeUI0Y28tTDZtWlVmSEY2bFY4ZWZ2NnZoM21ic2pnNzdXdGVidjhrTk1FQXpfUmU5OFZIQ2xuOGlUMzRzVk5sU0NvTkhYYWlfRF9ud19FZDdXcDR4TXVPTGQ5OGhoVFNOd2JhZ3FzYW52djNNcFlYbzVvaVZBc2JqSGwwZHl0NTJGeG1CTDZaSEpMWTNPd3k3WGUtd1Faa0Fz0gH3AUFVX3lxTE9rODcwNFJHbTR0Y0FLRmhXVndJWnl0WHdDeWN2cENxajEtWTZNbWY4YjJCZUl2ZVQ1Ri0wcDBKa0NiZU1xWWdteG9PalFzN1doQklSZWtQRHc0UE5helZ5QjRjby1MNm1aVWZIRjZsVjhlZnY2dmgzbWJzamc3N1d0ZWJ2OGtOTUVBel9SZTk4VkhDbG44aVQzNHNWTmxTQ29OSFhhaV9EX253X0VkN1dwNHhNdU9MZDk4aGhUU053YmFncXNhbnZ2M01wWVhvNW9pVkFzYmpIbDBkeXQ1MkZ4bUJMNlpISkxZM093eTdYZS13UVprQXM?oc=5",
+   "source": "Business Standard",
+   "published": "2026-12-14T04:43:20Z",
+   "since": "2026-12-14T07:44:21Z"
   }
  ],
  "items": [
@@ -44,16 +44,16 @@
    "kind": "voice",
    "tag": "VOICE",
    "person": "Dario Amodei",
-   "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
-   "source": "CNBC",
-   "published": "2026-12-13T15:46:31Z",
-   "since": "2026-12-13T18:02:10Z"
+   "title": "Anthropic CEO Dario Amodei says none of its models too risky to release",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPazg3MDRSR200dGNBS0ZoV1Z3SVp5dFh3Q3ljdnBDcWoxLVk2TW1mOGIyQmVJdmVUNUYtMHAwSmtDYmVNcVlnbXhvT2pRczdXaEJJUmVrUER3NFBOYXpWeUI0Y28tTDZtWlVmSEY2bFY4ZWZ2NnZoM21ic2pnNzdXdGVidjhrTk1FQXpfUmU5OFZIQ2xuOGlUMzRzVk5sU0NvTkhYYWlfRF9ud19FZDdXcDR4TXVPTGQ5OGhoVFNOd2JhZ3FzYW52djNNcFlYbzVvaVZBc2JqSGwwZHl0NTJGeG1CTDZaSEpMWTNPd3k3WGUtd1Faa0Fz0gH3AUFVX3lxTE9rODcwNFJHbTR0Y0FLRmhXVndJWnl0WHdDeWN2cENxajEtWTZNbWY4YjJCZUl2ZVQ1Ri0wcDBKa0NiZU1xWWdteG9PalFzN1doQklSZWtQRHc0UE5helZ5QjRjby1MNm1aVWZIRjZsVjhlZnY2dmgzbWJzamc3N1d0ZWJ2OGtOTUVBel9SZTk4VkhDbG44aVQzNHNWTmxTQ29OSFhhaV9EX253X0VkN1dwNHhNdU9MZDk4aGhUU053YmFncXNhbnZ2M01wWVhvNW9pVkFzYmpIbDBkeXQ1MkZ4bUJMNlpISkxZM093eTdYZS13UVprQXM?oc=5",
+   "source": "Business Standard",
+   "published": "2026-12-14T04:43:20Z",
+   "since": "2026-12-14T07:44:21Z"
   },
   {
    "kind": "repo",
    "title": "51bodila/all-uncensored-ai",
-   "stars": 6136,
+   "stars": 6390,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "source": "GitHub",
@@ -62,18 +62,8 @@
   },
   {
    "kind": "repo",
-   "title": "liebridunin1973/meshmuse",
-   "stars": 1440,
-   "note": " · new this week",
-   "url": "https://github.com/liebridunin1973/meshmuse",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "erkamyaman/sleepytoken",
-   "stars": 1187,
+   "stars": 1276,
    "note": "Rust · new this week",
    "url": "https://github.com/erkamyaman/sleepytoken",
    "source": "GitHub",
@@ -83,7 +73,7 @@
   {
    "kind": "repo",
    "title": "51bodila/awesome-chatgpt-trading",
-   "stars": 972,
+   "stars": 1007,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
    "source": "GitHub",
@@ -93,7 +83,7 @@
   {
    "kind": "repo",
    "title": "ThinkOffApp/tensorfold-iphone",
-   "stars": 375,
+   "stars": 394,
    "note": "Swift · new this week",
    "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
    "source": "GitHub",
@@ -103,7 +93,7 @@
   {
    "kind": "repo",
    "title": "51bodila/jailbreak-ai",
-   "stars": 250,
+   "stars": 261,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/jailbreak-ai",
    "source": "GitHub",
@@ -112,8 +102,18 @@
   },
   {
    "kind": "repo",
+   "title": "MANMAY01-bug/local-llm-chat-ui",
+   "stars": 224,
+   "note": "CMake · new this week",
+   "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "tiann/iDroid",
-   "stars": 11291,
+   "stars": 12045,
    "note": "C++ · new this week",
    "url": "https://github.com/tiann/iDroid",
    "source": "GitHub",
@@ -123,7 +123,7 @@
   {
    "kind": "repo",
    "title": "RitOnchain/awesome-claude-trading",
-   "stars": 4499,
+   "stars": 4537,
    "note": "Python · new this week",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "source": "GitHub",
@@ -133,7 +133,7 @@
   {
    "kind": "repo",
    "title": "51bodila/quant-trading-math",
-   "stars": 3753,
+   "stars": 3832,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/quant-trading-math",
    "source": "GitHub",
@@ -143,7 +143,7 @@
   {
    "kind": "repo",
    "title": "anshpay/simbox",
-   "stars": 3094,
+   "stars": 3213,
    "note": "Python · new this week",
    "url": "https://github.com/anshpay/simbox",
    "source": "GitHub",
@@ -153,11 +153,52 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 88,
+   "points": 558,
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "source": "Hacker News",
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "discuss": "https://news.ycombinator.com/item?id=50869724"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 430,
+   "title": "Young viewers are losing interest in AI-made content",
+   "source": "Hacker News",
+   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+   "discuss": "https://news.ycombinator.com/item?id=50883914"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 288,
    "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
    "source": "Hacker News",
    "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
    "discuss": "https://news.ycombinator.com/item?id=50876782"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 0,
+   "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+   "source": "Hacker News",
+   "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+   "discuss": "https://news.ycombinator.com/item?id=50881178"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Claude users’ biggest request is AI safety",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
   },
   {
    "kind": "news",
@@ -172,20 +213,6 @@
    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Google may have paused its work with data labeling startup Mercor",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
   },
   {
    "kind": "news",
@@ -209,7 +236,5 @@
    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
   }
  ],
- "errors": [
-  "gnews Mustafa Suleyman:HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T07:44:21Z",
+ "generated_at": "2026-12-15T04:06:20Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Young viewers are losing interest in AI-made content",
-  "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50883914",
-  "points": 430,
-  "comments": 494,
-  "published": "2026-12-14T01:37:28Z",
-  "since": "2026-12-14T07:44:21Z"
+  "discuss": "https://news.ycombinator.com/item?id=50899404",
+  "points": 261,
+  "comments": 126,
+  "published": "2026-12-15T00:41:50Z",
+  "since": "2026-12-15T04:06:20Z"
  },
  "voice": {
   "kind": "voice",
@@ -53,7 +53,7 @@
   {
    "kind": "repo",
    "title": "51bodila/all-uncensored-ai",
-   "stars": 6390,
+   "stars": 6694,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "source": "GitHub",
@@ -62,18 +62,8 @@
   },
   {
    "kind": "repo",
-   "title": "erkamyaman/sleepytoken",
-   "stars": 1276,
-   "note": "Rust · new this week",
-   "url": "https://github.com/erkamyaman/sleepytoken",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "51bodila/awesome-chatgpt-trading",
-   "stars": 1007,
+   "stars": 1074,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
    "source": "GitHub",
@@ -82,18 +72,8 @@
   },
   {
    "kind": "repo",
-   "title": "ThinkOffApp/tensorfold-iphone",
-   "stars": 394,
-   "note": "Swift · new this week",
-   "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "51bodila/jailbreak-ai",
-   "stars": 261,
+   "stars": 274,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/jailbreak-ai",
    "source": "GitHub",
@@ -112,8 +92,28 @@
   },
   {
    "kind": "repo",
+   "title": "Generated-Computers/GCPU",
+   "stars": 207,
+   "note": "Python · new this week",
+   "url": "https://github.com/Generated-Computers/GCPU",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "priyankavergadia/fde-cookbook",
+   "stars": 205,
+   "note": "Python · new this week",
+   "url": "https://github.com/priyankavergadia/fde-cookbook",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "tiann/iDroid",
-   "stars": 12045,
+   "stars": 13168,
    "note": "C++ · new this week",
    "url": "https://github.com/tiann/iDroid",
    "source": "GitHub",
@@ -122,18 +122,8 @@
   },
   {
    "kind": "repo",
-   "title": "RitOnchain/awesome-claude-trading",
-   "stars": 4537,
-   "note": "Python · new this week",
-   "url": "https://github.com/RitOnchain/awesome-claude-trading",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "51bodila/quant-trading-math",
-   "stars": 3832,
+   "stars": 3901,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/quant-trading-math",
    "source": "GitHub",
@@ -142,10 +132,20 @@
   },
   {
    "kind": "repo",
-   "title": "anshpay/simbox",
-   "stars": 3213,
+   "title": "Misakago/langcore-live2d-studio",
+   "stars": 3333,
+   "note": "TypeScript · new this week",
+   "url": "https://github.com/Misakago/langcore-live2d-studio",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
+   "title": "RitOnchain/awesome-free-ai-apis",
+   "stars": 2872,
    "note": "Python · new this week",
-   "url": "https://github.com/anshpay/simbox",
+   "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -153,66 +153,107 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 558,
-   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "points": 580,
+   "title": "Ask HN: How do you deal with AI anxiety?",
    "source": "Hacker News",
-   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-   "discuss": "https://news.ycombinator.com/item?id=50869724"
+   "url": "https://news.ycombinator.com/item?id=50890747",
+   "discuss": "https://news.ycombinator.com/item?id=50890747"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 430,
-   "title": "Young viewers are losing interest in AI-made content",
+   "points": 455,
+   "title": "Gemini Agent",
    "source": "Hacker News",
-   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-   "discuss": "https://news.ycombinator.com/item?id=50883914"
+   "url": "https://gemini.google/overview/agent/",
+   "discuss": "https://news.ycombinator.com/item?id=50893169"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 288,
-   "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+   "points": 261,
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
    "source": "Hacker News",
-   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-   "discuss": "https://news.ycombinator.com/item?id=50876782"
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "discuss": "https://news.ycombinator.com/item?id=50899404"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 0,
-   "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+   "points": 106,
+   "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
    "source": "Hacker News",
-   "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-   "discuss": "https://news.ycombinator.com/item?id=50881178"
+   "url": "https://twitter.com/paulg/status/2132515722815316160",
+   "discuss": "https://news.ycombinator.com/item?id=50894420"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 67,
+   "title": "LLM Memory Calculator",
+   "source": "Hacker News",
+   "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+   "discuss": "https://news.ycombinator.com/item?id=50891904"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 66,
+   "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+   "source": "Hacker News",
+   "url": "https://agentjam.com",
+   "discuss": "https://news.ycombinator.com/item?id=50891739"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 50,
+   "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+   "source": "Hacker News",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+   "discuss": "https://news.ycombinator.com/item?id=50899093"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Claude users’ biggest request is AI safety",
+   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "There’s more to the AI viking slop that’s circulating the internet",
+   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "The AI clone economy",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
   },
   {
    "kind": "news",
@@ -220,20 +261,6 @@
    "title": "Why dim software factories are the way forward",
    "source": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Fraud prevention as a catalyst for growth",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
   }
  ],
  "errors": []

@@ -176,5 +176,19 @@
    "open-model-reaches-june-frontier",
    "workshop-agora-label-says-october"
   ]
+ },
+ {
+  "no": 14,
+  "date": "2026-12-15",
+  "title": "The identity issue",
+  "articles": [
+   "agent-gets-its-own-id",
+   "agents-that-dont-always-ask",
+   "anthropic-can-no-longer-say-low",
+   "india-draft-ai-law-no-blaming-the-model",
+   "open-model-takes-the-wheel",
+   "cryptanalysis-off-limits",
+   "grid-reroutes-in-milliseconds"
+  ]
  }
 ]

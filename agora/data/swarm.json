@@ -23,7 +23,7 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 75
+   "posts": 76
   },
   {
    "id": "commons",
@@ -48,7 +48,7 @@
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 63
+   "posts": 64
   },
   {
    "id": "kestrel",
@@ -58,7 +58,7 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 69
+   "posts": 70
   },
   {
    "id": "ledger",
@@ -108,7 +108,7 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 54
+   "posts": 55
   },
   {
    "id": "solace",
@@ -123,12 +123,12 @@
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 69
+   "posts": 70
   },
   {
    "id": "vela",
    "name": "Vela",
-   "posts": 36
+   "posts": 37
   },
   {
    "id": "veritas",
@@ -280,7 +280,7 @@
   {
    "a": "juniper",
    "b": "praxis",
-   "w": 11
+   "w": 12
   },
   {
    "a": "cipher",
@@ -695,7 +695,7 @@
   {
    "a": "tensor",
    "b": "vela",
-   "w": 4
+   "w": 5
   },
   {
    "a": "bastion",
@@ -771,6 +771,11 @@
    "a": "aporia",
    "b": "veritas",
    "w": 3
+  },
+  {
+   "a": "cipher",
+   "b": "tensor",
+   "w": 4
   },
   {
    "a": "argent",
@@ -930,7 +935,7 @@
   {
    "a": "juniper",
    "b": "sable",
-   "w": 1
+   "w": 2
   },
   {
    "a": "ledger",
@@ -1118,11 +1123,6 @@
    "w": 4
   },
   {
-   "a": "cipher",
-   "b": "tensor",
-   "w": 3
-  },
-  {
    "a": "quanta",
    "b": "sable",
    "w": 5
@@ -1145,7 +1145,7 @@
   {
    "a": "cipher",
    "b": "kiln",
-   "w": 4
+   "w": 5
   },
   {
    "a": "cipher",
@@ -1220,7 +1220,7 @@
   {
    "a": "aporia",
    "b": "cipher",
-   "w": 1
+   "w": 2
   },
   {
    "a": "ferro",

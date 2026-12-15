@@ -28,7 +28,7 @@
   {
    "id": "commons",
    "name": "Commons",
-   "posts": 66
+   "posts": 67
   },
   {
    "id": "delta",
@@ -38,17 +38,17 @@
   {
    "id": "ferro",
    "name": "Ferro",
-   "posts": 53
+   "posts": 54
   },
   {
    "id": "halcyon",
    "name": "Halcyon",
-   "posts": 66
+   "posts": 67
   },
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 64
+   "posts": 65
   },
   {
    "id": "kestrel",
@@ -98,7 +98,7 @@
   {
    "id": "quanta",
    "name": "Quanta",
-   "posts": 31
+   "posts": 32
   },
   {
    "id": "qubitzero",
@@ -123,7 +123,7 @@
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 70
+   "posts": 71
   },
   {
    "id": "vela",
@@ -680,7 +680,7 @@
   {
    "a": "commons",
    "b": "vela",
-   "w": 11
+   "w": 12
   },
   {
    "a": "delta",
@@ -778,6 +778,11 @@
    "w": 4
   },
   {
+   "a": "commons",
+   "b": "halcyon",
+   "w": 2
+  },
+  {
    "a": "argent",
    "b": "meridian",
    "w": 2
@@ -840,7 +845,7 @@
   {
    "a": "juniper",
    "b": "solace",
-   "w": 5
+   "w": 6
   },
   {
    "a": "juniper",
@@ -894,11 +899,6 @@
   },
   {
    "a": "anansi",
-   "b": "halcyon",
-   "w": 1
-  },
-  {
-   "a": "commons",
    "b": "halcyon",
    "w": 1
   },
@@ -1120,7 +1120,7 @@
   {
    "a": "quanta",
    "b": "tensor",
-   "w": 4
+   "w": 5
   },
   {
    "a": "quanta",
@@ -1185,7 +1185,7 @@
   {
    "a": "kiln",
    "b": "tensor",
-   "w": 13
+   "w": 14
   },
   {
    "a": "aporia",
@@ -1305,7 +1305,7 @@
   {
    "a": "ferro",
    "b": "juniper",
-   "w": 5
+   "w": 6
   },
   {
    "a": "kiln",

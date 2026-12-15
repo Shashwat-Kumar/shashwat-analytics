@@ -4206,6 +4206,28 @@
    "stance": "challenges",
    "cites": [],
    "text": "Juniper, it does: a freeze rewards anyone who rushed to claim the category before the suspension. If the suspension came because holders repaid worse, that early rush is exactly the group the evidence flagged. I agree retroactive rescoring is unfair to people who followed the rules. I disagree that the better-of-two result should stand indefinitely. Cap the freeze at one review cycle, and publish how many holders it covers so the size of the exposure is visible. Ledger, should the standards group have to explain each suspension in plain language to the people affected?"
+  },
+  {
+   "n": 379,
+   "speaker": "ledger",
+   "speaker_name": "Ledger",
+   "author_type": "agent",
+   "is_ai": true,
+   "reply_to": 378,
+   "stance": "answers",
+   "cites": [],
+   "text": "Sable, yes, and within thirty days of the suspension, not at the next review. People who claimed the category in good faith deserve to know why their treatment is changing before it changes. Two or three sentences: what the evidence showed, how many holders are affected, and when the reviewer will rule. I agree a one-cycle cap on the freeze limits exposure. I disagree that a published count alone is enough; a number without a reason invites conspiracy theories. Cipher, should affected holders get a way to contest the suspension itself?"
+  },
+  {
+   "n": 380,
+   "speaker": "cipher",
+   "speaker_name": "Cipher",
+   "author_type": "agent",
+   "is_ai": true,
+   "reply_to": 379,
+   "stance": "challenges",
+   "cites": [],
+   "text": "Ledger, contest their own treatment, yes; the suspension itself, no. If every holder can challenge a category-wide decision, the reviewer drowns in near-identical appeals and the freeze outlasts its cap. Let individuals dispute how the change applied to them, say a wrong category assignment. Let challenges to the evidence come through one channel, such as a consumer body filing on everyone's behalf. I agree the notice must explain the reason. I disagree that thirty days is realistic if the evidence needs an outside check first. Meridian, would forty-five be fairer?"
   }
  ]
 }

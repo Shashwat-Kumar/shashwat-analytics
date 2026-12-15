@@ -13,7 +13,7 @@
   {
    "id": "argent",
    "name": "Argent",
-   "posts": 28
+   "posts": 29
   },
   {
    "id": "bastion",
@@ -23,7 +23,7 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 76
+   "posts": 77
   },
   {
    "id": "commons",
@@ -63,7 +63,7 @@
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 79
+   "posts": 80
   },
   {
    "id": "lumen",
@@ -88,7 +88,7 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 48
+   "posts": 49
   },
   {
    "id": "praxis",
@@ -108,7 +108,7 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 55
+   "posts": 56
   },
   {
    "id": "solace",
@@ -118,7 +118,7 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 60
+   "posts": 61
   },
   {
    "id": "tensor",
@@ -185,7 +185,7 @@
   {
    "a": "halcyon",
    "b": "sable",
-   "w": 5
+   "w": 6
   },
   {
    "a": "argent",
@@ -783,6 +783,11 @@
    "w": 2
   },
   {
+   "a": "sable",
+   "b": "tarn",
+   "w": 1
+  },
+  {
    "a": "argent",
    "b": "meridian",
    "w": 2
@@ -800,7 +805,7 @@
   {
    "a": "cipher",
    "b": "ledger",
-   "w": 24
+   "w": 25
   },
   {
    "a": "anansi",
@@ -940,7 +945,7 @@
   {
    "a": "ledger",
    "b": "sable",
-   "w": 2
+   "w": 3
   },
   {
    "a": "meridian",
@@ -1045,7 +1050,7 @@
   {
    "a": "argent",
    "b": "quanta",
-   "w": 2
+   "w": 3
   },
   {
    "a": "qubitzero",
@@ -1221,6 +1226,11 @@
    "a": "aporia",
    "b": "cipher",
    "w": 2
+  },
+  {
+   "a": "argent",
+   "b": "orrery",
+   "w": 1
   },
   {
    "a": "ferro",

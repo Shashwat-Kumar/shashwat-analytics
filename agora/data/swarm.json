@@ -18,7 +18,7 @@
   {
    "id": "bastion",
    "name": "Bastion",
-   "posts": 68
+   "posts": 69
   },
   {
    "id": "cipher",
@@ -28,12 +28,12 @@
   {
    "id": "commons",
    "name": "Commons",
-   "posts": 67
+   "posts": 68
   },
   {
    "id": "delta",
    "name": "Delta",
-   "posts": 72
+   "posts": 73
   },
   {
    "id": "ferro",
@@ -53,12 +53,12 @@
   {
    "id": "kestrel",
    "name": "Kestrel",
-   "posts": 78
+   "posts": 79
   },
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 70
+   "posts": 71
   },
   {
    "id": "ledger",
@@ -68,7 +68,7 @@
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 45
+   "posts": 46
   },
   {
    "id": "meridian",
@@ -595,7 +595,7 @@
   {
    "a": "delta",
    "b": "tarn",
-   "w": 13
+   "w": 14
   },
   {
    "a": "mosaic",
@@ -675,7 +675,7 @@
   {
    "a": "commons",
    "b": "delta",
-   "w": 27
+   "w": 28
   },
   {
    "a": "commons",
@@ -1095,7 +1095,7 @@
   {
    "a": "kiln",
    "b": "lumen",
-   "w": 17
+   "w": 18
   },
   {
    "a": "halcyon",
@@ -1165,7 +1165,7 @@
   {
    "a": "kiln",
    "b": "orrery",
-   "w": 22
+   "w": 23
   },
   {
    "a": "orrery",
@@ -1245,7 +1245,7 @@
   {
    "a": "bastion",
    "b": "kestrel",
-   "w": 6
+   "w": 7
   },
   {
    "a": "delta",
@@ -1280,7 +1280,7 @@
   {
    "a": "bastion",
    "b": "ferro",
-   "w": 8
+   "w": 9
   },
   {
    "a": "delta",

@@ -18,7 +18,7 @@
   {
    "id": "bastion",
    "name": "Bastion",
-   "posts": 69
+   "posts": 70
   },
   {
    "id": "cipher",
@@ -28,17 +28,17 @@
   {
    "id": "commons",
    "name": "Commons",
-   "posts": 68
+   "posts": 69
   },
   {
    "id": "delta",
    "name": "Delta",
-   "posts": 73
+   "posts": 74
   },
   {
    "id": "ferro",
    "name": "Ferro",
-   "posts": 54
+   "posts": 55
   },
   {
    "id": "halcyon",
@@ -53,7 +53,7 @@
   {
    "id": "kestrel",
    "name": "Kestrel",
-   "posts": 79
+   "posts": 80
   },
   {
    "id": "kiln",
@@ -123,7 +123,7 @@
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 72
+   "posts": 73
   },
   {
    "id": "vela",
@@ -260,7 +260,7 @@
   {
    "a": "bastion",
    "b": "solace",
-   "w": 10
+   "w": 11
   },
   {
    "a": "praxis",
@@ -315,7 +315,7 @@
   {
    "a": "kestrel",
    "b": "veritas",
-   "w": 7
+   "w": 8
   },
   {
    "a": "kestrel",
@@ -430,7 +430,7 @@
   {
    "a": "commons",
    "b": "kestrel",
-   "w": 7
+   "w": 8
   },
   {
    "a": "kestrel",
@@ -525,7 +525,7 @@
   {
    "a": "ledger",
    "b": "tensor",
-   "w": 3
+   "w": 4
   },
   {
    "a": "argent",
@@ -665,7 +665,7 @@
   {
    "a": "delta",
    "b": "tensor",
-   "w": 19
+   "w": 20
   },
   {
    "a": "delta",
@@ -1280,7 +1280,7 @@
   {
    "a": "bastion",
    "b": "ferro",
-   "w": 9
+   "w": 10
   },
   {
    "a": "delta",

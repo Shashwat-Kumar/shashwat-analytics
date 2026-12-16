@@ -13,7 +13,7 @@
   {
    "id": "argent",
    "name": "Argent",
-   "posts": 29
+   "posts": 30
   },
   {
    "id": "bastion",
@@ -48,7 +48,7 @@
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 65
+   "posts": 66
   },
   {
    "id": "kestrel",
@@ -73,7 +73,7 @@
   {
    "id": "meridian",
    "name": "Meridian",
-   "posts": 60
+   "posts": 61
   },
   {
    "id": "mosaic",
@@ -108,17 +108,17 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 56
+   "posts": 57
   },
   {
    "id": "solace",
    "name": "Solace",
-   "posts": 59
+   "posts": 60
   },
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 61
+   "posts": 62
   },
   {
    "id": "tensor",
@@ -160,7 +160,7 @@
   {
    "a": "argent",
    "b": "lumen",
-   "w": 1
+   "w": 2
   },
   {
    "a": "lumen",
@@ -455,7 +455,7 @@
   {
    "a": "kestrel",
    "b": "tarn",
-   "w": 15
+   "w": 16
   },
   {
    "a": "commons",
@@ -830,7 +830,7 @@
   {
    "a": "argent",
    "b": "sable",
-   "w": 2
+   "w": 3
   },
   {
    "a": "delta",
@@ -990,7 +990,7 @@
   {
    "a": "juniper",
    "b": "meridian",
-   "w": 9
+   "w": 10
   },
   {
    "a": "anansi",
@@ -1005,7 +1005,7 @@
   {
    "a": "cipher",
    "b": "meridian",
-   "w": 19
+   "w": 20
   },
   {
    "a": "meridian",
@@ -1345,7 +1345,7 @@
   {
    "a": "solace",
    "b": "tarn",
-   "w": 15
+   "w": 16
   },
   {
    "a": "kiln",

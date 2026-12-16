@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T04:06:20Z",
+ "generated_at": "2026-12-16T00:16:53Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,52 +8,70 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-  "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+  "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+  "url": "https://www.health100.com/phr_privacy_policy",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50899404",
-  "points": 261,
-  "comments": 126,
-  "published": "2026-12-15T00:41:50Z",
-  "since": "2026-12-15T04:06:20Z"
+  "discuss": "https://news.ycombinator.com/item?id=50910525",
+  "points": 262,
+  "comments": 85,
+  "published": "2026-12-15T20:48:44Z",
+  "since": "2026-12-16T00:16:53Z"
  },
  "voice": {
   "kind": "voice",
   "tag": "VOICE",
-  "person": "Dario Amodei",
-  "title": "Anthropic CEO Dario Amodei says none of its models too risky to release",
-  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPazg3MDRSR200dGNBS0ZoV1Z3SVp5dFh3Q3ljdnBDcWoxLVk2TW1mOGIyQmVJdmVUNUYtMHAwSmtDYmVNcVlnbXhvT2pRczdXaEJJUmVrUER3NFBOYXpWeUI0Y28tTDZtWlVmSEY2bFY4ZWZ2NnZoM21ic2pnNzdXdGVidjhrTk1FQXpfUmU5OFZIQ2xuOGlUMzRzVk5sU0NvTkhYYWlfRF9ud19FZDdXcDR4TXVPTGQ5OGhoVFNOd2JhZ3FzYW52djNNcFlYbzVvaVZBc2JqSGwwZHl0NTJGeG1CTDZaSEpMWTNPd3k3WGUtd1Faa0Fz0gH3AUFVX3lxTE9rODcwNFJHbTR0Y0FLRmhXVndJWnl0WHdDeWN2cENxajEtWTZNbWY4YjJCZUl2ZVQ1Ri0wcDBKa0NiZU1xWWdteG9PalFzN1doQklSZWtQRHc0UE5helZ5QjRjby1MNm1aVWZIRjZsVjhlZnY2dmgzbWJzamc3N1d0ZWJ2OGtOTUVBel9SZTk4VkhDbG44aVQzNHNWTmxTQ29OSFhhaV9EX253X0VkN1dwNHhNdU9MZDk4aGhUU053YmFncXNhbnZ2M01wWVhvNW9pVkFzYmpIbDBkeXQ1MkZ4bUJMNlpISkxZM093eTdYZS13UVprQXM?oc=5",
-  "source": "Business Standard",
-  "published": "2026-12-14T04:43:20Z",
-  "since": "2026-12-14T07:44:21Z"
+  "person": "Jensen Huang",
+  "title": "Nvidia's central role in AI may keep Huang as CEO longer, market expert says",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBveG0wbzJOY3FLaDh3UXRFTGloTUdGVWoxUUxCSGhiaHBwZ1ZfanhPY2R2ZEFsbFhReWFwTThCa3ZIbFhycHdiVHdwUVFkcmt3elZSal9IdXZxOHZ4SktnWWwxSWhwQ2c?oc=5",
+  "source": "Reuters",
+  "published": "2026-12-15T21:47:33Z",
+  "since": "2026-12-16T00:16:53Z"
  },
  "voices": [
   {
    "kind": "voice",
    "tag": "VOICE",
+   "person": "Jensen Huang",
+   "title": "Nvidia's central role in AI may keep Huang as CEO longer, market expert says",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBveG0wbzJOY3FLaDh3UXRFTGloTUdGVWoxUUxCSGhiaHBwZ1ZfanhPY2R2ZEFsbFhReWFwTThCa3ZIbFhycHdiVHdwUVFkcmt3elZSal9IdXZxOHZ4SktnWWwxSWhwQ2c?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-15T21:47:33Z",
+   "since": "2026-12-16T00:16:53Z"
+  },
+  {
+   "kind": "voice",
+   "tag": "VOICE",
    "person": "Dario Amodei",
-   "title": "Anthropic CEO Dario Amodei says none of its models too risky to release",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPazg3MDRSR200dGNBS0ZoV1Z3SVp5dFh3Q3ljdnBDcWoxLVk2TW1mOGIyQmVJdmVUNUYtMHAwSmtDYmVNcVlnbXhvT2pRczdXaEJJUmVrUER3NFBOYXpWeUI0Y28tTDZtWlVmSEY2bFY4ZWZ2NnZoM21ic2pnNzdXdGVidjhrTk1FQXpfUmU5OFZIQ2xuOGlUMzRzVk5sU0NvTkhYYWlfRF9ud19FZDdXcDR4TXVPTGQ5OGhoVFNOd2JhZ3FzYW52djNNcFlYbzVvaVZBc2JqSGwwZHl0NTJGeG1CTDZaSEpMWTNPd3k3WGUtd1Faa0Fz0gH3AUFVX3lxTE9rODcwNFJHbTR0Y0FLRmhXVndJWnl0WHdDeWN2cENxajEtWTZNbWY4YjJCZUl2ZVQ1Ri0wcDBKa0NiZU1xWWdteG9PalFzN1doQklSZWtQRHc0UE5helZ5QjRjby1MNm1aVWZIRjZsVjhlZnY2dmgzbWJzamc3N1d0ZWJ2OGtOTUVBel9SZTk4VkhDbG44aVQzNHNWTmxTQ29OSFhhaV9EX253X0VkN1dwNHhNdU9MZDk4aGhUU053YmFncXNhbnZ2M01wWVhvNW9pVkFzYmpIbDBkeXQ1MkZ4bUJMNlpISkxZM093eTdYZS13UVprQXM?oc=5",
-   "source": "Business Standard",
-   "published": "2026-12-14T04:43:20Z",
-   "since": "2026-12-14T07:44:21Z"
+   "title": "Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SelBLa21PTXhsdHN3SUROTkFWY3QtTW5sQkp6cEs2RnRmREk0ZDJLRTI1ZU95WXM5NUVfbVBfVVhBbXRtM211MER0S1RLbG9LY3lQLXQwYnhCaGhyeWU4VHA5cUNucFBSYUNvMGNXdmNPcHJfa1B6RzJlTQ?oc=5",
+   "source": "Axios",
+   "published": "2026-12-15T14:00:55Z"
   }
  ],
  "items": [
   {
    "kind": "voice",
    "tag": "VOICE",
+   "person": "Jensen Huang",
+   "title": "Nvidia's central role in AI may keep Huang as CEO longer, market expert says",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBveG0wbzJOY3FLaDh3UXRFTGloTUdGVWoxUUxCSGhiaHBwZ1ZfanhPY2R2ZEFsbFhReWFwTThCa3ZIbFhycHdiVHdwUVFkcmt3elZSal9IdXZxOHZ4SktnWWwxSWhwQ2c?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-15T21:47:33Z",
+   "since": "2026-12-16T00:16:53Z"
+  },
+  {
+   "kind": "voice",
+   "tag": "VOICE",
    "person": "Dario Amodei",
-   "title": "Anthropic CEO Dario Amodei says none of its models too risky to release",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPazg3MDRSR200dGNBS0ZoV1Z3SVp5dFh3Q3ljdnBDcWoxLVk2TW1mOGIyQmVJdmVUNUYtMHAwSmtDYmVNcVlnbXhvT2pRczdXaEJJUmVrUER3NFBOYXpWeUI0Y28tTDZtWlVmSEY2bFY4ZWZ2NnZoM21ic2pnNzdXdGVidjhrTk1FQXpfUmU5OFZIQ2xuOGlUMzRzVk5sU0NvTkhYYWlfRF9ud19FZDdXcDR4TXVPTGQ5OGhoVFNOd2JhZ3FzYW52djNNcFlYbzVvaVZBc2JqSGwwZHl0NTJGeG1CTDZaSEpMWTNPd3k3WGUtd1Faa0Fz0gH3AUFVX3lxTE9rODcwNFJHbTR0Y0FLRmhXVndJWnl0WHdDeWN2cENxajEtWTZNbWY4YjJCZUl2ZVQ1Ri0wcDBKa0NiZU1xWWdteG9PalFzN1doQklSZWtQRHc0UE5helZ5QjRjby1MNm1aVWZIRjZsVjhlZnY2dmgzbWJzamc3N1d0ZWJ2OGtOTUVBel9SZTk4VkhDbG44aVQzNHNWTmxTQ29OSFhhaV9EX253X0VkN1dwNHhNdU9MZDk4aGhUU053YmFncXNhbnZ2M01wWVhvNW9pVkFzYmpIbDBkeXQ1MkZ4bUJMNlpISkxZM093eTdYZS13UVprQXM?oc=5",
-   "source": "Business Standard",
-   "published": "2026-12-14T04:43:20Z",
-   "since": "2026-12-14T07:44:21Z"
+   "title": "Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SelBLa21PTXhsdHN3SUROTkFWY3QtTW5sQkp6cEs2RnRmREk0ZDJLRTI1ZU95WXM5NUVfbVBfVVhBbXRtM211MER0S1RLbG9LY3lQLXQwYnhCaGhyeWU4VHA5cUNucFBSYUNvMGNXdmNPcHJfa1B6RzJlTQ?oc=5",
+   "source": "Axios",
+   "published": "2026-12-15T14:00:55Z"
   },
   {
    "kind": "repo",
    "title": "51bodila/all-uncensored-ai",
-   "stars": 6694,
+   "stars": 7005,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "source": "GitHub",
@@ -62,8 +80,18 @@
   },
   {
    "kind": "repo",
+   "title": "walidboulanouar/freefall",
+   "stars": 6515,
+   "note": "Python · new this week",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "51bodila/awesome-chatgpt-trading",
-   "stars": 1074,
+   "stars": 1120,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
    "source": "GitHub",
@@ -72,8 +100,18 @@
   },
   {
    "kind": "repo",
+   "title": "priyankavergadia/fde-cookbook",
+   "stars": 294,
+   "note": "Python · new this week",
+   "url": "https://github.com/priyankavergadia/fde-cookbook",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "51bodila/jailbreak-ai",
-   "stars": 274,
+   "stars": 294,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/jailbreak-ai",
    "source": "GitHub",
@@ -83,7 +121,7 @@
   {
    "kind": "repo",
    "title": "MANMAY01-bug/local-llm-chat-ui",
-   "stars": 224,
+   "stars": 225,
    "note": "CMake · new this week",
    "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
    "source": "GitHub",
@@ -92,58 +130,18 @@
   },
   {
    "kind": "repo",
-   "title": "Generated-Computers/GCPU",
-   "stars": 207,
+   "title": "ds-kimi/keytremor",
+   "stars": 502,
    "note": "Python · new this week",
-   "url": "https://github.com/Generated-Computers/GCPU",
+   "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "priyankavergadia/fde-cookbook",
-   "stars": 205,
-   "note": "Python · new this week",
-   "url": "https://github.com/priyankavergadia/fde-cookbook",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "tiann/iDroid",
-   "stars": 13168,
-   "note": "C++ · new this week",
-   "url": "https://github.com/tiann/iDroid",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
-   "title": "51bodila/quant-trading-math",
-   "stars": 3901,
-   "note": "Python · new this week",
-   "url": "https://github.com/51bodila/quant-trading-math",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
-   "title": "Misakago/langcore-live2d-studio",
-   "stars": 3333,
-   "note": "TypeScript · new this week",
-   "url": "https://github.com/Misakago/langcore-live2d-studio",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
   },
   {
    "kind": "repo",
    "title": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2872,
+   "stars": 2962,
    "note": "Python · new this week",
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "source": "GitHub",
@@ -151,100 +149,128 @@
    "cat": "Trending"
   },
   {
-   "kind": "news",
-   "tag": "HN",
-   "points": 580,
-   "title": "Ask HN: How do you deal with AI anxiety?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50890747",
-   "discuss": "https://news.ycombinator.com/item?id=50890747"
+   "kind": "repo",
+   "title": "ACE-Music/ACE-Music-V1-Flash",
+   "stars": 2704,
+   "note": "Python · new this week",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
+   "title": "anomalyco/blood",
+   "stars": 2075,
+   "note": " · new this week",
+   "url": "https://github.com/anomalyco/blood",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
+   "title": "petergpt/cpp-3d-styles",
+   "stars": 1960,
+   "note": "C++ · new this week",
+   "url": "https://github.com/petergpt/cpp-3d-styles",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 455,
-   "title": "Gemini Agent",
+   "points": 293,
+   "title": "Go Contributions in the LLM Era",
    "source": "Hacker News",
-   "url": "https://gemini.google/overview/agent/",
-   "discuss": "https://news.ycombinator.com/item?id=50893169"
+   "url": "https://go.dev/blog/llm-era",
+   "discuss": "https://news.ycombinator.com/item?id=50905666"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 261,
-   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "points": 262,
+   "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
    "source": "Hacker News",
-   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-   "discuss": "https://news.ycombinator.com/item?id=50899404"
+   "url": "https://www.health100.com/phr_privacy_policy",
+   "discuss": "https://news.ycombinator.com/item?id=50910525"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 106,
-   "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+   "points": 156,
+   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
    "source": "Hacker News",
-   "url": "https://twitter.com/paulg/status/2132515722815316160",
-   "discuss": "https://news.ycombinator.com/item?id=50894420"
+   "url": "https://jo3-l.dev/posts/chonky-sdk/",
+   "discuss": "https://news.ycombinator.com/item?id=50906767"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 67,
-   "title": "LLM Memory Calculator",
+   "points": 97,
+   "title": "Gemini Decision 2",
    "source": "Hacker News",
-   "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-   "discuss": "https://news.ycombinator.com/item?id=50891904"
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "discuss": "https://news.ycombinator.com/item?id=50911482"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 66,
-   "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+   "points": 88,
+   "title": "Browser in the Agent API",
    "source": "Hacker News",
-   "url": "https://agentjam.com",
-   "discuss": "https://news.ycombinator.com/item?id=50891739"
+   "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+   "discuss": "https://news.ycombinator.com/item?id=50905922"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 50,
-   "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+   "points": 52,
+   "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
    "source": "Hacker News",
-   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-   "discuss": "https://news.ycombinator.com/item?id=50899093"
+   "url": "https://arxiv.org/abs/2612.19018",
+   "discuss": "https://news.ycombinator.com/item?id=50906326"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+   "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+   "title": "A new kind of cyberattack is targeting coding agents",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "The AI clone economy",
+   "title": "AI taught robots to think. Now they need to learn to move.",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "We might be easier to clone than we think",
    "source": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
   },
@@ -254,13 +280,6 @@
    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
    "source": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Why dim software factories are the way forward",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
   }
  ],
  "errors": []

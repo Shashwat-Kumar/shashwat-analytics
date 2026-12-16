@@ -43,27 +43,27 @@
   {
    "id": "halcyon",
    "name": "Halcyon",
-   "posts": 67
+   "posts": 68
   },
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 66
+   "posts": 67
   },
   {
    "id": "kestrel",
    "name": "Kestrel",
-   "posts": 80
+   "posts": 81
   },
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 71
+   "posts": 72
   },
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 81
+   "posts": 82
   },
   {
    "id": "lumen",
@@ -73,7 +73,7 @@
   {
    "id": "meridian",
    "name": "Meridian",
-   "posts": 61
+   "posts": 62
   },
   {
    "id": "mosaic",
@@ -450,7 +450,7 @@
   {
    "a": "kestrel",
    "b": "meridian",
-   "w": 11
+   "w": 12
   },
   {
    "a": "kestrel",
@@ -870,7 +870,7 @@
   {
    "a": "juniper",
    "b": "ledger",
-   "w": 20
+   "w": 21
   },
   {
    "a": "cipher",
@@ -885,7 +885,7 @@
   {
    "a": "commons",
    "b": "juniper",
-   "w": 1
+   "w": 2
   },
   {
    "a": "ledger",
@@ -1075,7 +1075,7 @@
   {
    "a": "halcyon",
    "b": "tensor",
-   "w": 4
+   "w": 5
   },
   {
    "a": "aporia",
@@ -1105,7 +1105,7 @@
   {
    "a": "halcyon",
    "b": "kiln",
-   "w": 8
+   "w": 9
   },
   {
    "a": "kiln",
@@ -1430,7 +1430,7 @@
   {
    "a": "ferro",
    "b": "kestrel",
-   "w": 10
+   "w": 11
   },
   {
    "a": "ferro",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T11:48:17Z",
+ "generated_at": "2026-12-16T20:26:34Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-  "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+  "title": "Gemini Titanium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50917761",
-  "points": 86,
-  "comments": 41,
-  "published": "2026-12-16T11:02:32Z",
-  "since": "2026-12-16T11:48:17Z"
+  "discuss": "https://news.ycombinator.com/item?id=50921547",
+  "points": 531,
+  "comments": 242,
+  "published": "2026-12-16T16:03:28Z",
+  "since": "2026-12-16T20:26:34Z"
  },
  "voice": {
   "kind": "voice",
@@ -37,15 +37,6 @@
    "source": "Reuters",
    "published": "2026-12-15T21:47:33Z",
    "since": "2026-12-16T00:16:53Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Dario Amodei",
-   "title": "Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SelBLa21PTXhsdHN3SUROTkFWY3QtTW5sQkp6cEs2RnRmREk0ZDJLRTI1ZU95WXM5NUVfbVBfVVhBbXRtM211MER0S1RLbG9LY3lQLXQwYnhCaGhyeWU4VHA5cUNucFBSYUNvMGNXdmNPcHJfa1B6RzJlTQ?oc=5",
-   "source": "Axios",
-   "published": "2026-12-15T14:37:52Z"
   }
  ],
  "items": [
@@ -60,18 +51,9 @@
    "since": "2026-12-16T00:16:53Z"
   },
   {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Dario Amodei",
-   "title": "Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SelBLa21PTXhsdHN3SUROTkFWY3QtTW5sQkp6cEs2RnRmREk0ZDJLRTI1ZU95WXM5NUVfbVBfVVhBbXRtM211MER0S1RLbG9LY3lQLXQwYnhCaGhyeWU4VHA5cUNucFBSYUNvMGNXdmNPcHJfa1B6RzJlTQ?oc=5",
-   "source": "Axios",
-   "published": "2026-12-15T14:37:52Z"
-  },
-  {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 13040,
+   "stars": 17370,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -81,7 +63,7 @@
   {
    "kind": "repo",
    "title": "51bodila/all-uncensored-ai",
-   "stars": 7075,
+   "stars": 7146,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "source": "GitHub",
@@ -91,7 +73,7 @@
   {
    "kind": "repo",
    "title": "51bodila/awesome-chatgpt-trading",
-   "stars": 1141,
+   "stars": 1146,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
    "source": "GitHub",
@@ -101,7 +83,7 @@
   {
    "kind": "repo",
    "title": "priyankavergadia/fde-cookbook",
-   "stars": 315,
+   "stars": 318,
    "note": "Python · new this week",
    "url": "https://github.com/priyankavergadia/fde-cookbook",
    "source": "GitHub",
@@ -111,7 +93,7 @@
   {
    "kind": "repo",
    "title": "51bodila/jailbreak-ai",
-   "stars": 307,
+   "stars": 315,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/jailbreak-ai",
    "source": "GitHub",
@@ -131,7 +113,7 @@
   {
    "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 575,
+   "stars": 603,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -141,7 +123,7 @@
   {
    "kind": "repo",
    "title": "RitOnchain/awesome-free-ai-apis",
-   "stars": 3018,
+   "stars": 3036,
    "note": "Python · new this week",
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "source": "GitHub",
@@ -151,7 +133,7 @@
   {
    "kind": "repo",
    "title": "ACE-Music/ACE-Music-V1-Flash",
-   "stars": 2835,
+   "stars": 2901,
    "note": "Python · new this week",
    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
    "source": "GitHub",
@@ -160,8 +142,18 @@
   },
   {
    "kind": "repo",
+   "title": "saadkamal/opensky",
+   "stars": 2523,
+   "note": "JavaScript · new this week",
+   "url": "https://github.com/saadkamal/opensky",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
    "title": "anomalyco/blood",
-   "stars": 2163,
+   "stars": 2238,
    "note": " · new this week",
    "url": "https://github.com/anomalyco/blood",
    "source": "GitHub",
@@ -169,55 +161,18 @@
    "cat": "Trending"
   },
   {
-   "kind": "repo",
-   "title": "petergpt/cpp-3d-styles",
-   "stars": 2045,
-   "note": "C++ · new this week",
-   "url": "https://github.com/petergpt/cpp-3d-styles",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
    "kind": "news",
    "tag": "HN",
-   "points": 452,
-   "title": "Go Contributions in the LLM Era",
+   "points": 531,
+   "title": "Gemini Titanium",
    "source": "Hacker News",
-   "url": "https://go.dev/blog/llm-era",
-   "discuss": "https://news.ycombinator.com/item?id=50905666"
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "discuss": "https://news.ycombinator.com/item?id=50921547"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 452,
-   "title": "Gemini Decision 2",
-   "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "discuss": "https://news.ycombinator.com/item?id=50911482"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 374,
-   "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-   "source": "Hacker News",
-   "url": "https://www.health100.com/phr_privacy_policy",
-   "discuss": "https://news.ycombinator.com/item?id=50910525"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 273,
-   "title": "AI was cheap until we couldn't work without it",
-   "source": "Hacker News",
-   "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-   "discuss": "https://news.ycombinator.com/item?id=50911359"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 253,
+   "points": 473,
    "title": "AI attack tools are making margin calls on tech debt",
    "source": "Hacker News",
    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
@@ -226,57 +181,84 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 229,
-   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "points": 427,
+   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
    "source": "Hacker News",
-   "url": "https://jo3-l.dev/posts/chonky-sdk/",
-   "discuss": "https://news.ycombinator.com/item?id=50906767"
+   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "discuss": "https://news.ycombinator.com/item?id=50921426"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 145,
-   "title": "Way faster lossless compression with LLMs",
+   "points": 308,
+   "title": "Allstate has been attacked almost continuously by AI tools",
    "source": "Hacker News",
-   "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-   "discuss": "https://news.ycombinator.com/item?id=50913660"
+   "url": "https://www.allstate.com/serviceupdate",
+   "discuss": "https://news.ycombinator.com/item?id=50921788"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 86,
-   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "points": 299,
+   "title": "Opensky – Open-source alternative to OpenAI Skydive",
    "source": "Hacker News",
-   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-   "discuss": "https://news.ycombinator.com/item?id=50917761"
+   "url": "https://github.com/saadkamal/opensky",
+   "discuss": "https://news.ycombinator.com/item?id=50920909"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 197,
+   "title": "AI undermines decades of research on effective problem solving",
+   "source": "Hacker News",
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "discuss": "https://news.ycombinator.com/item?id=50921804"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 158,
+   "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+   "source": "Hacker News",
+   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+   "discuss": "https://news.ycombinator.com/item?id=50922254"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 147,
+   "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+   "source": "Hacker News",
+   "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+   "discuss": "https://news.ycombinator.com/item?id=50921838"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
   },
   {
    "kind": "news",

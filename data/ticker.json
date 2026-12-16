@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T00:16:53Z",
+ "generated_at": "2026-12-16T11:48:17Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
-  "url": "https://www.health100.com/phr_privacy_policy",
+  "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+  "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50910525",
-  "points": 262,
-  "comments": 85,
-  "published": "2026-12-15T20:48:44Z",
-  "since": "2026-12-16T00:16:53Z"
+  "discuss": "https://news.ycombinator.com/item?id=50917761",
+  "points": 86,
+  "comments": 41,
+  "published": "2026-12-16T11:02:32Z",
+  "since": "2026-12-16T11:48:17Z"
  },
  "voice": {
   "kind": "voice",
@@ -45,7 +45,7 @@
    "title": "Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SelBLa21PTXhsdHN3SUROTkFWY3QtTW5sQkp6cEs2RnRmREk0ZDJLRTI1ZU95WXM5NUVfbVBfVVhBbXRtM211MER0S1RLbG9LY3lQLXQwYnhCaGhyeWU4VHA5cUNucFBSYUNvMGNXdmNPcHJfa1B6RzJlTQ?oc=5",
    "source": "Axios",
-   "published": "2026-12-15T14:00:55Z"
+   "published": "2026-12-15T14:37:52Z"
   }
  ],
  "items": [
@@ -66,22 +66,12 @@
    "title": "Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SelBLa21PTXhsdHN3SUROTkFWY3QtTW5sQkp6cEs2RnRmREk0ZDJLRTI1ZU95WXM5NUVfbVBfVVhBbXRtM211MER0S1RLbG9LY3lQLXQwYnhCaGhyeWU4VHA5cUNucFBSYUNvMGNXdmNPcHJfa1B6RzJlTQ?oc=5",
    "source": "Axios",
-   "published": "2026-12-15T14:00:55Z"
-  },
-  {
-   "kind": "repo",
-   "title": "51bodila/all-uncensored-ai",
-   "stars": 7005,
-   "note": "Python · new this week",
-   "url": "https://github.com/51bodila/all-uncensored-ai",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
+   "published": "2026-12-15T14:37:52Z"
   },
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 6515,
+   "stars": 13040,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -90,8 +80,18 @@
   },
   {
    "kind": "repo",
+   "title": "51bodila/all-uncensored-ai",
+   "stars": 7075,
+   "note": "Python · new this week",
+   "url": "https://github.com/51bodila/all-uncensored-ai",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "51bodila/awesome-chatgpt-trading",
-   "stars": 1120,
+   "stars": 1141,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
    "source": "GitHub",
@@ -101,7 +101,7 @@
   {
    "kind": "repo",
    "title": "priyankavergadia/fde-cookbook",
-   "stars": 294,
+   "stars": 315,
    "note": "Python · new this week",
    "url": "https://github.com/priyankavergadia/fde-cookbook",
    "source": "GitHub",
@@ -111,7 +111,7 @@
   {
    "kind": "repo",
    "title": "51bodila/jailbreak-ai",
-   "stars": 294,
+   "stars": 307,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/jailbreak-ai",
    "source": "GitHub",
@@ -131,7 +131,7 @@
   {
    "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 502,
+   "stars": 575,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -141,7 +141,7 @@
   {
    "kind": "repo",
    "title": "RitOnchain/awesome-free-ai-apis",
-   "stars": 2962,
+   "stars": 3018,
    "note": "Python · new this week",
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "source": "GitHub",
@@ -151,7 +151,7 @@
   {
    "kind": "repo",
    "title": "ACE-Music/ACE-Music-V1-Flash",
-   "stars": 2704,
+   "stars": 2835,
    "note": "Python · new this week",
    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
    "source": "GitHub",
@@ -161,7 +161,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/blood",
-   "stars": 2075,
+   "stars": 2163,
    "note": " · new this week",
    "url": "https://github.com/anomalyco/blood",
    "source": "GitHub",
@@ -171,7 +171,7 @@
   {
    "kind": "repo",
    "title": "petergpt/cpp-3d-styles",
-   "stars": 1960,
+   "stars": 2045,
    "note": "C++ · new this week",
    "url": "https://github.com/petergpt/cpp-3d-styles",
    "source": "GitHub",
@@ -181,7 +181,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 293,
+   "points": 452,
    "title": "Go Contributions in the LLM Era",
    "source": "Hacker News",
    "url": "https://go.dev/blog/llm-era",
@@ -190,25 +190,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 262,
-   "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
-   "source": "Hacker News",
-   "url": "https://www.health100.com/phr_privacy_policy",
-   "discuss": "https://news.ycombinator.com/item?id=50910525"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 156,
-   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-   "source": "Hacker News",
-   "url": "https://jo3-l.dev/posts/chonky-sdk/",
-   "discuss": "https://news.ycombinator.com/item?id=50906767"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 97,
+   "points": 452,
    "title": "Gemini Decision 2",
    "source": "Hacker News",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
@@ -217,20 +199,63 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 88,
-   "title": "Browser in the Agent API",
+   "points": 374,
+   "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
    "source": "Hacker News",
-   "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-   "discuss": "https://news.ycombinator.com/item?id=50905922"
+   "url": "https://www.health100.com/phr_privacy_policy",
+   "discuss": "https://news.ycombinator.com/item?id=50910525"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 52,
-   "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+   "points": 273,
+   "title": "AI was cheap until we couldn't work without it",
    "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2612.19018",
-   "discuss": "https://news.ycombinator.com/item?id=50906326"
+   "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+   "discuss": "https://news.ycombinator.com/item?id=50911359"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 253,
+   "title": "AI attack tools are making margin calls on tech debt",
+   "source": "Hacker News",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "discuss": "https://news.ycombinator.com/item?id=50914441"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 229,
+   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "source": "Hacker News",
+   "url": "https://jo3-l.dev/posts/chonky-sdk/",
+   "discuss": "https://news.ycombinator.com/item?id=50906767"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 145,
+   "title": "Way faster lossless compression with LLMs",
+   "source": "Hacker News",
+   "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+   "discuss": "https://news.ycombinator.com/item?id=50913660"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 86,
+   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "source": "Hacker News",
+   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "discuss": "https://news.ycombinator.com/item?id=50917761"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
   },
   {
    "kind": "news",
@@ -242,7 +267,7 @@
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
   },
@@ -252,13 +277,6 @@
    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "A new kind of cyberattack is targeting coding agents",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
   },
   {
    "kind": "news",

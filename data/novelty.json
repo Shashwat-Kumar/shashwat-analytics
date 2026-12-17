@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "Free, limited-shelf-life items. Expiry dates are real; downloads come down when an item expires. No prices, no checkout, no counts.",
   "items": [
+    {
+      "id": "i-sent-it-myself-card",
+      "name": "The \"I Sent It Myself\" Card: year-end transfers edition",
+      "type": "Free one-page card, 20-minute team version and prompts (Markdown)",
+      "added": "2026-12-17",
+      "available_until": "2026-12-25T23:59:00+05:30",
+      "available_until_label": "Friday 25 December 2026, 11:59 PM IST",
+      "hook": "Illusion of agency ('I'm the one doing it, so I'm in control': approving a transfer with your own PIN or OTP feels like your own decision) plus authority and fear (callers posing as police or officials make the transfer feel like compliance) plus loss aversion aimed at the right loss (the shame that delays reporting while money moves on); pegged to Asian Banking & Finance and Fintech News Singapore, 16 December 2026, citing Singapore Police Force figures that 80.8% of reported scams in H1 2026 involved victims making the transfers themselves, and to The Times of India, 16 December 2026, on a Nagpur 'digital arrest' victim who transferred Rs 18.50 lakh himself; a year-end snapshot, so it comes down after 25 December.",
+      "asset": "novelty/i-sent-it-myself-card.md",
+      "status": "live"
+    },
     {
       "id": "forgotten-server-sweep",
       "name": "The Forgotten-Server Sweep: before-the-freeze edition",

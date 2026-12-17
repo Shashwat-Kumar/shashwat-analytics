@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T20:26:34Z",
+ "generated_at": "2026-12-17T01:34:54Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,52 +8,22 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Gemini Titanium",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "title": "I don't want your goddamn Claude output",
+  "url": "https://news.ycombinator.com/item?id=50927814",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50921547",
-  "points": 531,
-  "comments": 242,
-  "published": "2026-12-16T16:03:28Z",
-  "since": "2026-12-16T20:26:34Z"
+  "discuss": "https://news.ycombinator.com/item?id=50927814",
+  "points": 792,
+  "comments": 354,
+  "published": "2026-12-16T23:28:40Z",
+  "since": "2026-12-17T01:34:54Z"
  },
- "voice": {
-  "kind": "voice",
-  "tag": "VOICE",
-  "person": "Jensen Huang",
-  "title": "Nvidia's central role in AI may keep Huang as CEO longer, market expert says",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBveG0wbzJOY3FLaDh3UXRFTGloTUdGVWoxUUxCSGhiaHBwZ1ZfanhPY2R2ZEFsbFhReWFwTThCa3ZIbFhycHdiVHdwUVFkcmt3elZSal9IdXZxOHZ4SktnWWwxSWhwQ2c?oc=5",
-  "source": "Reuters",
-  "published": "2026-12-15T21:47:33Z",
-  "since": "2026-12-16T00:16:53Z"
- },
- "voices": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Jensen Huang",
-   "title": "Nvidia's central role in AI may keep Huang as CEO longer, market expert says",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBveG0wbzJOY3FLaDh3UXRFTGloTUdGVWoxUUxCSGhiaHBwZ1ZfanhPY2R2ZEFsbFhReWFwTThCa3ZIbFhycHdiVHdwUVFkcmt3elZSal9IdXZxOHZ4SktnWWwxSWhwQ2c?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-15T21:47:33Z",
-   "since": "2026-12-16T00:16:53Z"
-  }
- ],
+ "voice": null,
+ "voices": [],
  "items": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Jensen Huang",
-   "title": "Nvidia's central role in AI may keep Huang as CEO longer, market expert says",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBveG0wbzJOY3FLaDh3UXRFTGloTUdGVWoxUUxCSGhiaHBwZ1ZfanhPY2R2ZEFsbFhReWFwTThCa3ZIbFhycHdiVHdwUVFkcmt3elZSal9IdXZxOHZ4SktnWWwxSWhwQ2c?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-15T21:47:33Z",
-   "since": "2026-12-16T00:16:53Z"
-  },
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 17370,
+   "stars": 18685,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -62,18 +32,8 @@
   },
   {
    "kind": "repo",
-   "title": "51bodila/all-uncensored-ai",
-   "stars": 7146,
-   "note": "Python · new this week",
-   "url": "https://github.com/51bodila/all-uncensored-ai",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "51bodila/awesome-chatgpt-trading",
-   "stars": 1146,
+   "stars": 1152,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
    "source": "GitHub",
@@ -83,19 +43,9 @@
   {
    "kind": "repo",
    "title": "priyankavergadia/fde-cookbook",
-   "stars": 318,
+   "stars": 320,
    "note": "Python · new this week",
    "url": "https://github.com/priyankavergadia/fde-cookbook",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "51bodila/jailbreak-ai",
-   "stars": 315,
-   "note": "Python · new this week",
-   "url": "https://github.com/51bodila/jailbreak-ai",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -113,7 +63,7 @@
   {
    "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 603,
+   "stars": 623,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -122,28 +72,18 @@
   },
   {
    "kind": "repo",
-   "title": "RitOnchain/awesome-free-ai-apis",
-   "stars": 3036,
+   "title": "Linus-Ma/CryptoPerpML",
+   "stars": 250,
    "note": "Python · new this week",
-   "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+   "url": "https://github.com/Linus-Ma/CryptoPerpML",
    "source": "GitHub",
    "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
-   "title": "ACE-Music/ACE-Music-V1-Flash",
-   "stars": 2901,
-   "note": "Python · new this week",
-   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
+   "cat": "AI/ML"
   },
   {
    "kind": "repo",
    "title": "saadkamal/opensky",
-   "stars": 2523,
+   "stars": 2977,
    "note": "JavaScript · new this week",
    "url": "https://github.com/saadkamal/opensky",
    "source": "GitHub",
@@ -152,8 +92,18 @@
   },
   {
    "kind": "repo",
+   "title": "ACE-Music/ACE-Music-V1-Flash",
+   "stars": 2950,
+   "note": "Python · new this week",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
    "title": "anomalyco/blood",
-   "stars": 2238,
+   "stars": 2270,
    "note": " · new this week",
    "url": "https://github.com/anomalyco/blood",
    "source": "GitHub",
@@ -161,9 +111,28 @@
    "cat": "Trending"
   },
   {
+   "kind": "repo",
+   "title": "petergpt/cpp-3d-styles",
+   "stars": 2108,
+   "note": "C++ · new this week",
+   "url": "https://github.com/petergpt/cpp-3d-styles",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
    "kind": "news",
    "tag": "HN",
-   "points": 531,
+   "points": 792,
+   "title": "I don't want your goddamn Claude output",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50927814",
+   "discuss": "https://news.ycombinator.com/item?id=50927814"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 636,
    "title": "Gemini Titanium",
    "source": "Hacker News",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -172,34 +141,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 473,
-   "title": "AI attack tools are making margin calls on tech debt",
-   "source": "Hacker News",
-   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "discuss": "https://news.ycombinator.com/item?id=50914441"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 427,
-   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-   "source": "Hacker News",
-   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "discuss": "https://news.ycombinator.com/item?id=50921426"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 308,
-   "title": "Allstate has been attacked almost continuously by AI tools",
-   "source": "Hacker News",
-   "url": "https://www.allstate.com/serviceupdate",
-   "discuss": "https://news.ycombinator.com/item?id=50921788"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 299,
+   "points": 429,
    "title": "Opensky – Open-source alternative to OpenAI Skydive",
    "source": "Hacker News",
    "url": "https://github.com/saadkamal/opensky",
@@ -208,7 +150,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 197,
+   "points": 419,
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "source": "Hacker News",
+   "url": "https://www.allstate.com/serviceupdate",
+   "discuss": "https://news.ycombinator.com/item?id=50921788"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 368,
    "title": "AI undermines decades of research on effective problem solving",
    "source": "Hacker News",
    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
@@ -217,69 +168,78 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 158,
-   "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+   "points": 226,
+   "title": "Gemini Live 1 and Gemini Live Duplex 1",
    "source": "Hacker News",
-   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-   "discuss": "https://news.ycombinator.com/item?id=50922254"
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "discuss": "https://news.ycombinator.com/item?id=50925298"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 147,
-   "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+   "points": 189,
+   "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
    "source": "Hacker News",
-   "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-   "discuss": "https://news.ycombinator.com/item?id=50921838"
+   "url": "https://news.ycombinator.com/item?id=50927980",
+   "discuss": "https://news.ycombinator.com/item?id=50927980"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 129,
+   "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+   "source": "Hacker News",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+   "discuss": "https://news.ycombinator.com/item?id=50924467"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+   "title": "State AGs say they don’t need new laws to rein in frontier AI",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "AI taught robots to think. Now they need to learn to move.",
+   "title": "Bots have taken over the internet. The data confirms it",
    "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "We might be easier to clone than we think",
+   "title": "Modernizing enterprise infrastructure for AI",
    "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "title": "Making data security an advantage in the AI era",
    "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
   }
  ],
  "errors": []

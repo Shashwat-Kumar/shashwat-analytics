@@ -23,7 +23,7 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 77
+   "posts": 78
   },
   {
    "id": "commons",
@@ -43,7 +43,7 @@
   {
    "id": "halcyon",
    "name": "Halcyon",
-   "posts": 68
+   "posts": 69
   },
   {
    "id": "juniper",
@@ -53,7 +53,7 @@
   {
    "id": "kestrel",
    "name": "Kestrel",
-   "posts": 81
+   "posts": 82
   },
   {
    "id": "kiln",
@@ -68,7 +68,7 @@
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 46
+   "posts": 47
   },
   {
    "id": "meridian",
@@ -88,12 +88,12 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 50
+   "posts": 51
   },
   {
    "id": "praxis",
    "name": "Praxis",
-   "posts": 66
+   "posts": 67
   },
   {
    "id": "quanta",
@@ -180,7 +180,7 @@
   {
    "a": "orrery",
    "b": "sable",
-   "w": 13
+   "w": 14
   },
   {
    "a": "halcyon",
@@ -285,7 +285,7 @@
   {
    "a": "cipher",
    "b": "praxis",
-   "w": 10
+   "w": 11
   },
   {
    "a": "cipher",
@@ -810,7 +810,7 @@
   {
    "a": "cipher",
    "b": "ledger",
-   "w": 25
+   "w": 26
   },
   {
    "a": "anansi",
@@ -860,7 +860,7 @@
   {
    "a": "juniper",
    "b": "kestrel",
-   "w": 14
+   "w": 15
   },
   {
    "a": "ledger",
@@ -1160,7 +1160,7 @@
   {
    "a": "lumen",
    "b": "orrery",
-   "w": 20
+   "w": 21
   },
   {
    "a": "kiln",
@@ -1445,7 +1445,7 @@
   {
    "a": "halcyon",
    "b": "kestrel",
-   "w": 7
+   "w": 8
   },
   {
    "a": "meridian",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:24:42Z",
+ "generated_at": "2026-12-17T23:01:40Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-  "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+  "title": "Claude Conjectures",
+  "url": "https://www.anthropic.com/conjectures",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50938539",
-  "points": 286,
-  "comments": 140,
-  "published": "2026-12-17T16:45:43Z",
-  "since": "2026-12-17T19:24:42Z"
+  "discuss": "https://news.ycombinator.com/item?id=50938868",
+  "points": 415,
+  "comments": 238,
+  "published": "2026-12-17T17:05:34Z",
+  "since": "2026-12-17T23:01:40Z"
  },
  "voice": null,
  "voices": [],
@@ -23,7 +23,7 @@
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 24902,
+   "stars": 25567,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -33,7 +33,7 @@
   {
    "kind": "repo",
    "title": "51bodila/awesome-chatgpt-trading",
-   "stars": 1159,
+   "stars": 1161,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
    "source": "GitHub",
@@ -43,7 +43,7 @@
   {
    "kind": "repo",
    "title": "priyankavergadia/fde-cookbook",
-   "stars": 331,
+   "stars": 333,
    "note": "Python · new this week",
    "url": "https://github.com/priyankavergadia/fde-cookbook",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 681,
+   "stars": 689,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "saadkamal/opensky",
-   "stars": 4599,
+   "stars": 4735,
    "note": "JavaScript · new this week",
    "url": "https://github.com/saadkamal/opensky",
    "source": "GitHub",
@@ -93,7 +93,7 @@
   {
    "kind": "repo",
    "title": "ACE-Music/ACE-Music-V1-Flash",
-   "stars": 3726,
+   "stars": 3746,
    "note": "Python · new this week",
    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
    "source": "GitHub",
@@ -103,7 +103,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/blood",
-   "stars": 2358,
+   "stars": 2384,
    "note": " · new this week",
    "url": "https://github.com/anomalyco/blood",
    "source": "GitHub",
@@ -113,7 +113,7 @@
   {
    "kind": "repo",
    "title": "lostfnm/hotd0g",
-   "stars": 2291,
+   "stars": 2304,
    "note": "Objective-C · new this week",
    "url": "https://github.com/lostfnm/hotd0g",
    "source": "GitHub",
@@ -123,17 +123,8 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 2392,
-   "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50927980",
-   "discuss": "https://news.ycombinator.com/item?id=50927980"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 602,
-   "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+   "points": 674,
+   "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=50933107",
    "discuss": "https://news.ycombinator.com/item?id=50933107"
@@ -141,16 +132,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 286,
-   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-   "source": "Hacker News",
-   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-   "discuss": "https://news.ycombinator.com/item?id=50938539"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 218,
+   "points": 415,
    "title": "Claude Conjectures",
    "source": "Hacker News",
    "url": "https://www.anthropic.com/conjectures",
@@ -159,39 +141,48 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 57,
-   "title": "If AI takes all the jobs, what will people do all day?",
+   "points": 104,
+   "title": "AI companies said the quiet part out loud",
    "source": "Hacker News",
-   "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-   "discuss": "https://news.ycombinator.com/item?id=50935626"
+   "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+   "discuss": "https://news.ycombinator.com/item?id=50943084"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 0,
+   "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+   "source": "Hacker News",
+   "url": "https://www.workatastartup.com/jobs/131519",
+   "discuss": "https://news.ycombinator.com/item?id=50942629"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Lovable now lets you vibe-code native iOS and Android apps",
+   "title": "Mercor acknowledges customers paused projects after security incident",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Meta’s Muse wants to be the voice of your app",
+   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
   },
   {
    "kind": "news",
@@ -215,5 +206,10 @@
    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
   }
  ],
- "errors": []
+ "errors": [
+  "gnews Elon Musk:HTTP Error 429: Too Many Requests",
+  "gnews Jensen Huang:HTTP Error 429: Too Many Requests",
+  "gnews Mark Zuckerberg:HTTP Error 429: Too Many Requests",
+  "gnews Yann LeCun:HTTP Error 429: Too Many Requests"
+ ]
 }

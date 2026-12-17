@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:40:15Z",
+ "generated_at": "2026-12-17T19:24:42Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-  "url": "https://news.ycombinator.com/item?id=50933107",
+  "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+  "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50933107",
-  "points": 391,
-  "comments": 167,
-  "published": "2026-12-17T09:18:12Z",
-  "since": "2026-12-17T14:40:15Z"
+  "discuss": "https://news.ycombinator.com/item?id=50938539",
+  "points": 286,
+  "comments": 140,
+  "published": "2026-12-17T16:45:43Z",
+  "since": "2026-12-17T19:24:42Z"
  },
  "voice": null,
  "voices": [],
@@ -23,7 +23,7 @@
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 23710,
+   "stars": 24902,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -33,7 +33,7 @@
   {
    "kind": "repo",
    "title": "51bodila/awesome-chatgpt-trading",
-   "stars": 1157,
+   "stars": 1159,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
    "source": "GitHub",
@@ -43,7 +43,7 @@
   {
    "kind": "repo",
    "title": "priyankavergadia/fde-cookbook",
-   "stars": 326,
+   "stars": 331,
    "note": "Python · new this week",
    "url": "https://github.com/priyankavergadia/fde-cookbook",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 666,
+   "stars": 681,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "saadkamal/opensky",
-   "stars": 4313,
+   "stars": 4599,
    "note": "JavaScript · new this week",
    "url": "https://github.com/saadkamal/opensky",
    "source": "GitHub",
@@ -93,7 +93,7 @@
   {
    "kind": "repo",
    "title": "ACE-Music/ACE-Music-V1-Flash",
-   "stars": 3692,
+   "stars": 3726,
    "note": "Python · new this week",
    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
    "source": "GitHub",
@@ -103,7 +103,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/blood",
-   "stars": 2325,
+   "stars": 2358,
    "note": " · new this week",
    "url": "https://github.com/anomalyco/blood",
    "source": "GitHub",
@@ -113,7 +113,7 @@
   {
    "kind": "repo",
    "title": "lostfnm/hotd0g",
-   "stars": 2268,
+   "stars": 2291,
    "note": "Objective-C · new this week",
    "url": "https://github.com/lostfnm/hotd0g",
    "source": "GitHub",
@@ -123,7 +123,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 2090,
+   "points": 2392,
    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=50927980",
@@ -132,34 +132,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 563,
-   "title": "Opensky – Open-source alternative to OpenAI Skydive",
-   "source": "Hacker News",
-   "url": "https://github.com/saadkamal/opensky",
-   "discuss": "https://news.ycombinator.com/item?id=50920909"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 560,
-   "title": "AI undermines decades of research on effective problem solving",
-   "source": "Hacker News",
-   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-   "discuss": "https://news.ycombinator.com/item?id=50921804"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 531,
-   "title": "Allstate has been attacked almost continuously by AI tools",
-   "source": "Hacker News",
-   "url": "https://www.allstate.com/serviceupdate",
-   "discuss": "https://news.ycombinator.com/item?id=50921788"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 391,
+   "points": 602,
    "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=50933107",
@@ -168,48 +141,57 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 379,
-   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "points": 286,
+   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
    "source": "Hacker News",
-   "url": "https://wisdomtable.ai/",
-   "discuss": "https://news.ycombinator.com/item?id=50927560"
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "discuss": "https://news.ycombinator.com/item?id=50938539"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 339,
-   "title": "Gemini Live 1 and Gemini Live Duplex 1",
+   "points": 218,
+   "title": "Claude Conjectures",
    "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "discuss": "https://news.ycombinator.com/item?id=50925298"
+   "url": "https://www.anthropic.com/conjectures",
+   "discuss": "https://news.ycombinator.com/item?id=50938868"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 57,
+   "title": "If AI takes all the jobs, what will people do all day?",
+   "source": "Hacker News",
+   "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+   "discuss": "https://news.ycombinator.com/item?id=50935626"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+   "title": "Mistral takes aim at China’s open AI dominance with two new models",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "How Higgsfield built a fast-growing business around AI video",
+   "title": "Lovable now lets you vibe-code native iOS and Android apps",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "title": "Meta’s Muse wants to be the voice of your app",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "title": "Claude will now let you trigger tasks and write emails by voice",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
   },
   {
    "kind": "news",

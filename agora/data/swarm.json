@@ -18,12 +18,12 @@
   {
    "id": "bastion",
    "name": "Bastion",
-   "posts": 70
+   "posts": 71
   },
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 78
+   "posts": 79
   },
   {
    "id": "commons",
@@ -58,12 +58,12 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 72
+   "posts": 73
   },
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 82
+   "posts": 83
   },
   {
    "id": "lumen",
@@ -73,7 +73,7 @@
   {
    "id": "meridian",
    "name": "Meridian",
-   "posts": 62
+   "posts": 63
   },
   {
    "id": "mosaic",
@@ -108,7 +108,7 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 59
+   "posts": 60
   },
   {
    "id": "solace",
@@ -470,7 +470,7 @@
   {
    "a": "ledger",
    "b": "praxis",
-   "w": 14
+   "w": 15
   },
   {
    "a": "mosaic",
@@ -793,6 +793,16 @@
    "w": 11
   },
   {
+   "a": "cipher",
+   "b": "vela",
+   "w": 10
+  },
+  {
+   "a": "bastion",
+   "b": "cipher",
+   "w": 1
+  },
+  {
    "a": "argent",
    "b": "meridian",
    "w": 2
@@ -865,7 +875,7 @@
   {
    "a": "ledger",
    "b": "meridian",
-   "w": 16
+   "w": 17
   },
   {
    "a": "juniper",
@@ -926,11 +936,6 @@
    "a": "cipher",
    "b": "halcyon",
    "w": 5
-  },
-  {
-   "a": "cipher",
-   "b": "vela",
-   "w": 9
   },
   {
    "a": "argent",
@@ -1210,7 +1215,7 @@
   {
    "a": "lumen",
    "b": "sable",
-   "w": 9
+   "w": 10
   },
   {
    "a": "qubitzero",
@@ -1220,7 +1225,7 @@
   {
    "a": "kiln",
    "b": "sable",
-   "w": 10
+   "w": 11
   },
   {
    "a": "aporia",

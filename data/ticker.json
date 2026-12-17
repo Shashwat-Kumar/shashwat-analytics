@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:34:54Z",
+ "generated_at": "2026-12-17T07:44:39Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "I don't want your goddamn Claude output",
-  "url": "https://news.ycombinator.com/item?id=50927814",
+  "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+  "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50927814",
-  "points": 792,
-  "comments": 354,
-  "published": "2026-12-16T23:28:40Z",
-  "since": "2026-12-17T01:34:54Z"
+  "discuss": "https://news.ycombinator.com/item?id=50930674",
+  "points": 232,
+  "comments": 200,
+  "published": "2026-12-17T04:20:49Z",
+  "since": "2026-12-17T07:44:39Z"
  },
  "voice": null,
  "voices": [],
@@ -23,7 +23,7 @@
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 18685,
+   "stars": 21367,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -33,7 +33,7 @@
   {
    "kind": "repo",
    "title": "51bodila/awesome-chatgpt-trading",
-   "stars": 1152,
+   "stars": 1153,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
    "source": "GitHub",
@@ -43,7 +43,7 @@
   {
    "kind": "repo",
    "title": "priyankavergadia/fde-cookbook",
-   "stars": 320,
+   "stars": 323,
    "note": "Python · new this week",
    "url": "https://github.com/priyankavergadia/fde-cookbook",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 623,
+   "stars": 640,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -73,7 +73,7 @@
   {
    "kind": "repo",
    "title": "Linus-Ma/CryptoPerpML",
-   "stars": 250,
+   "stars": 249,
    "note": "Python · new this week",
    "url": "https://github.com/Linus-Ma/CryptoPerpML",
    "source": "GitHub",
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "saadkamal/opensky",
-   "stars": 2977,
+   "stars": 3651,
    "note": "JavaScript · new this week",
    "url": "https://github.com/saadkamal/opensky",
    "source": "GitHub",
@@ -93,7 +93,7 @@
   {
    "kind": "repo",
    "title": "ACE-Music/ACE-Music-V1-Flash",
-   "stars": 2950,
+   "stars": 3513,
    "note": "Python · new this week",
    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
    "source": "GitHub",
@@ -103,7 +103,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/blood",
-   "stars": 2270,
+   "stars": 2294,
    "note": " · new this week",
    "url": "https://github.com/anomalyco/blood",
    "source": "GitHub",
@@ -112,10 +112,10 @@
   },
   {
    "kind": "repo",
-   "title": "petergpt/cpp-3d-styles",
-   "stars": 2108,
-   "note": "C++ · new this week",
-   "url": "https://github.com/petergpt/cpp-3d-styles",
+   "title": "lostfnm/hotd0g",
+   "stars": 2173,
+   "note": "Objective-C · new this week",
+   "url": "https://github.com/lostfnm/hotd0g",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -123,16 +123,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 792,
-   "title": "I don't want your goddamn Claude output",
+   "points": 1245,
+   "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50927814",
-   "discuss": "https://news.ycombinator.com/item?id=50927814"
+   "url": "https://news.ycombinator.com/item?id=50927980",
+   "discuss": "https://news.ycombinator.com/item?id=50927980"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 636,
+   "points": 690,
    "title": "Gemini Titanium",
    "source": "Hacker News",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -141,7 +141,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 429,
+   "points": 498,
    "title": "Opensky – Open-source alternative to OpenAI Skydive",
    "source": "Hacker News",
    "url": "https://github.com/saadkamal/opensky",
@@ -150,7 +150,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 419,
+   "points": 489,
    "title": "Allstate has been attacked almost continuously by AI tools",
    "source": "Hacker News",
    "url": "https://www.allstate.com/serviceupdate",
@@ -159,7 +159,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 368,
+   "points": 469,
    "title": "AI undermines decades of research on effective problem solving",
    "source": "Hacker News",
    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
@@ -168,7 +168,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 226,
+   "points": 293,
    "title": "Gemini Live 1 and Gemini Live Duplex 1",
    "source": "Hacker News",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
@@ -177,20 +177,27 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 189,
-   "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
+   "points": 257,
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50927980",
-   "discuss": "https://news.ycombinator.com/item?id=50927980"
+   "url": "https://wisdomtable.ai/",
+   "discuss": "https://news.ycombinator.com/item?id=50927560"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 129,
-   "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+   "points": 232,
+   "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
    "source": "Hacker News",
-   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-   "discuss": "https://news.ycombinator.com/item?id=50924467"
+   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+   "discuss": "https://news.ycombinator.com/item?id=50930674"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "How Higgsfield built a fast-growing business around AI video",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
   },
   {
    "kind": "news",
@@ -212,13 +219,6 @@
    "title": "Google launches Titanium, its first dedicated frontier cyber model",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "State AGs say they don’t need new laws to rein in frontier AI",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
   },
   {
    "kind": "news",

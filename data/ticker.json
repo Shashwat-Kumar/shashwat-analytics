@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T07:44:39Z",
+ "generated_at": "2026-12-17T14:40:15Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-  "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+  "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+  "url": "https://news.ycombinator.com/item?id=50933107",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50930674",
-  "points": 232,
-  "comments": 200,
-  "published": "2026-12-17T04:20:49Z",
-  "since": "2026-12-17T07:44:39Z"
+  "discuss": "https://news.ycombinator.com/item?id=50933107",
+  "points": 391,
+  "comments": 167,
+  "published": "2026-12-17T09:18:12Z",
+  "since": "2026-12-17T14:40:15Z"
  },
  "voice": null,
  "voices": [],
@@ -23,7 +23,7 @@
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 21367,
+   "stars": 23710,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -33,7 +33,7 @@
   {
    "kind": "repo",
    "title": "51bodila/awesome-chatgpt-trading",
-   "stars": 1153,
+   "stars": 1157,
    "note": "Python · new this week",
    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
    "source": "GitHub",
@@ -43,7 +43,7 @@
   {
    "kind": "repo",
    "title": "priyankavergadia/fde-cookbook",
-   "stars": 323,
+   "stars": 326,
    "note": "Python · new this week",
    "url": "https://github.com/priyankavergadia/fde-cookbook",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 640,
+   "stars": 666,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "saadkamal/opensky",
-   "stars": 3651,
+   "stars": 4313,
    "note": "JavaScript · new this week",
    "url": "https://github.com/saadkamal/opensky",
    "source": "GitHub",
@@ -93,7 +93,7 @@
   {
    "kind": "repo",
    "title": "ACE-Music/ACE-Music-V1-Flash",
-   "stars": 3513,
+   "stars": 3692,
    "note": "Python · new this week",
    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
    "source": "GitHub",
@@ -103,7 +103,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/blood",
-   "stars": 2294,
+   "stars": 2325,
    "note": " · new this week",
    "url": "https://github.com/anomalyco/blood",
    "source": "GitHub",
@@ -113,7 +113,7 @@
   {
    "kind": "repo",
    "title": "lostfnm/hotd0g",
-   "stars": 2173,
+   "stars": 2268,
    "note": "Objective-C · new this week",
    "url": "https://github.com/lostfnm/hotd0g",
    "source": "GitHub",
@@ -123,7 +123,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1245,
+   "points": 2090,
    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=50927980",
@@ -132,16 +132,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 690,
-   "title": "Gemini Titanium",
-   "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "discuss": "https://news.ycombinator.com/item?id=50921547"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 498,
+   "points": 563,
    "title": "Opensky – Open-source alternative to OpenAI Skydive",
    "source": "Hacker News",
    "url": "https://github.com/saadkamal/opensky",
@@ -150,16 +141,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 489,
-   "title": "Allstate has been attacked almost continuously by AI tools",
-   "source": "Hacker News",
-   "url": "https://www.allstate.com/serviceupdate",
-   "discuss": "https://news.ycombinator.com/item?id=50921788"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 469,
+   "points": 560,
    "title": "AI undermines decades of research on effective problem solving",
    "source": "Hacker News",
    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
@@ -168,16 +150,25 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 293,
-   "title": "Gemini Live 1 and Gemini Live Duplex 1",
+   "points": 531,
+   "title": "Allstate has been attacked almost continuously by AI tools",
    "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "discuss": "https://news.ycombinator.com/item?id=50925298"
+   "url": "https://www.allstate.com/serviceupdate",
+   "discuss": "https://news.ycombinator.com/item?id=50921788"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 257,
+   "points": 391,
+   "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50933107",
+   "discuss": "https://news.ycombinator.com/item?id=50933107"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 379,
    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
    "source": "Hacker News",
    "url": "https://wisdomtable.ai/",
@@ -186,11 +177,18 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 232,
-   "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+   "points": 339,
+   "title": "Gemini Live 1 and Gemini Live Duplex 1",
    "source": "Hacker News",
-   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-   "discuss": "https://news.ycombinator.com/item?id=50930674"
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "discuss": "https://news.ycombinator.com/item?id=50925298"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
   },
   {
    "kind": "news",
@@ -216,9 +214,9 @@
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Google launches Titanium, its first dedicated frontier cyber model",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+   "title": "These 10 charts show what changed in AI in 2026",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
   },
   {
    "kind": "news",
@@ -233,13 +231,6 @@
    "title": "Modernizing enterprise infrastructure for AI",
    "source": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Making data security an advantage in the AI era",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
   }
  ],
  "errors": []

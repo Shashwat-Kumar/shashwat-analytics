@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:17:06Z",
+ "generated_at": "2026-12-18T19:51:18Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-  "url": "https://github.com/jonathanmuller/NoModem",
+  "title": "Gemini Helium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50947421",
-  "points": 437,
-  "comments": 131,
-  "published": "2026-12-18T05:40:48Z",
-  "since": "2026-12-18T08:29:47Z"
+  "discuss": "https://news.ycombinator.com/item?id=50953587",
+  "points": 391,
+  "comments": 337,
+  "published": "2026-12-18T16:33:12Z",
+  "since": "2026-12-18T19:51:18Z"
  },
  "voice": {
   "kind": "voice",
@@ -53,7 +53,7 @@
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 29244,
+   "stars": 30079,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 720,
+   "stars": 723,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "saadkamal/opensky",
-   "stars": 5439,
+   "stars": 5587,
    "note": "JavaScript · new this week",
    "url": "https://github.com/saadkamal/opensky",
    "source": "GitHub",
@@ -92,8 +92,18 @@
   },
   {
    "kind": "repo",
+   "title": "anthropics/rattle",
+   "stars": 4495,
+   "note": "Rust · new this week",
+   "url": "https://github.com/anthropics/rattle",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
    "title": "lymvista/DeskDive",
-   "stars": 2904,
+   "stars": 3131,
    "note": "Rust · new this week",
    "url": "https://github.com/lymvista/DeskDive",
    "source": "GitHub",
@@ -103,7 +113,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/blood",
-   "stars": 2442,
+   "stars": 2463,
    "note": " · new this week",
    "url": "https://github.com/anomalyco/blood",
    "source": "GitHub",
@@ -111,28 +121,9 @@
    "cat": "Trending"
   },
   {
-   "kind": "repo",
-   "title": "azakhary/humanoit",
-   "stars": 1992,
-   "note": "JavaScript · new this week",
-   "url": "https://github.com/azakhary/humanoit",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
    "kind": "news",
    "tag": "HN",
-   "points": 639,
-   "title": "Claude Conjectures",
-   "source": "Hacker News",
-   "url": "https://www.anthropic.com/conjectures",
-   "discuss": "https://news.ycombinator.com/item?id=50938868"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 254,
+   "points": 399,
    "title": "Lies, Damned Lies, and AI Benchmarks",
    "source": "Hacker News",
    "url": "https://hamel.dev/blog/posts/benchmarks/",
@@ -141,7 +132,34 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 197,
+   "points": 391,
+   "title": "Gemini Helium",
+   "source": "Hacker News",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "discuss": "https://news.ycombinator.com/item?id=50953587"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 364,
+   "title": "Anthropic's Rattle Language",
+   "source": "Hacker News",
+   "url": "https://github.com/anthropics/rattle",
+   "discuss": "https://news.ycombinator.com/item?id=50953345"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 288,
+   "title": "GPT‑Live‑1.2 with full-duplex video",
+   "source": "Hacker News",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "discuss": "https://news.ycombinator.com/item?id=50953208"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 247,
    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
    "source": "Hacker News",
    "url": "https://github.com/web-casa/divemakeup",
@@ -150,20 +168,36 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 104,
-   "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+   "points": 90,
+   "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
    "source": "Hacker News",
-   "url": "https://www.gr.inc/releases/relic",
-   "discuss": "https://news.ycombinator.com/item?id=50946994"
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "discuss": "https://news.ycombinator.com/item?id=50955223"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 21,
+   "points": 72,
+   "title": "Gemini Helium",
+   "source": "Hacker News",
+   "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+   "discuss": "https://news.ycombinator.com/item?id=50953462"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 67,
    "title": "Using Apple's foundation models in Wolfram Language sessions",
    "source": "Hacker News",
    "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
    "discuss": "https://news.ycombinator.com/item?id=50951473"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
   },
   {
    "kind": "news",
@@ -185,13 +219,6 @@
    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Mercor acknowledges customers paused projects after security incident",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
   },
   {
    "kind": "news",

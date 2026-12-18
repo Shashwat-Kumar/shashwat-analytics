@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "note": "Free, limited-shelf-life items. Expiry dates are real; downloads come down when an item expires. No prices, no checkout, no counts.",
   "items": [
+    {
+      "id": "pilot-rollover-card",
+      "name": "The Pilot Rollover Card: 2027 budget week edition",
+      "type": "Free one-page card, 25-minute team exercise and prompts (Markdown)",
+      "added": "2026-12-18",
+      "available_until": "2026-12-26T23:59:00+05:30",
+      "available_until_label": "Saturday 26 December 2026, 11:59 PM IST",
+      "hook": "Sunk-cost fallacy ('we already spent six months on this pilot, so give it Q1') plus planning fallacy (assuming data and governance will sort themselves out after sign-off) and pre-commitment/loss aversion (setting a hard Q1 graduate-or-retire gate before 2027 budgets lock); pegged to FinTech Global (17 Dec 2026) citing ComplyAdvantage's State of Financial Crime 2026 research (99% have AI budgets/projects, ~1 in 3 live with agentic screening/monitoring); download comes down after 26 December.",
+      "asset": "novelty/pilot-rollover-card.md",
+      "status": "live"
+    },
     {
       "id": "i-sent-it-myself-card",
       "name": "The \"I Sent It Myself\" Card: year-end transfers edition",

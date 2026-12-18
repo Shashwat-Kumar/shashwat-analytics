@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T23:01:40Z",
+ "generated_at": "2026-12-18T02:09:01Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,18 +12,48 @@
   "url": "https://www.anthropic.com/conjectures",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=50938868",
-  "points": 415,
-  "comments": 238,
+  "points": 494,
+  "comments": 289,
   "published": "2026-12-17T17:05:34Z",
   "since": "2026-12-17T23:01:40Z"
  },
- "voice": null,
- "voices": [],
+ "voice": {
+  "kind": "voice",
+  "tag": "VOICE",
+  "person": "Elon Musk",
+  "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5",
+  "source": "Reuters",
+  "published": "2026-12-17T22:14:09Z",
+  "since": "2026-12-18T02:09:01Z"
+ },
+ "voices": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Elon Musk",
+   "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-17T22:14:09Z",
+   "since": "2026-12-18T02:09:01Z"
+  }
+ ],
  "items": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Elon Musk",
+   "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-17T22:14:09Z",
+   "since": "2026-12-18T02:09:01Z"
+  },
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 25567,
+   "stars": 26212,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -32,38 +62,8 @@
   },
   {
    "kind": "repo",
-   "title": "51bodila/awesome-chatgpt-trading",
-   "stars": 1161,
-   "note": "Python · new this week",
-   "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "priyankavergadia/fde-cookbook",
-   "stars": 333,
-   "note": "Python · new this week",
-   "url": "https://github.com/priyankavergadia/fde-cookbook",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "MANMAY01-bug/local-llm-chat-ui",
-   "stars": 225,
-   "note": "CMake · new this week",
-   "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 689,
+   "stars": 695,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -73,7 +73,7 @@
   {
    "kind": "repo",
    "title": "Linus-Ma/CryptoPerpML",
-   "stars": 249,
+   "stars": 281,
    "note": "Python · new this week",
    "url": "https://github.com/Linus-Ma/CryptoPerpML",
    "source": "GitHub",
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "saadkamal/opensky",
-   "stars": 4735,
+   "stars": 4889,
    "note": "JavaScript · new this week",
    "url": "https://github.com/saadkamal/opensky",
    "source": "GitHub",
@@ -92,18 +92,8 @@
   },
   {
    "kind": "repo",
-   "title": "ACE-Music/ACE-Music-V1-Flash",
-   "stars": 3746,
-   "note": "Python · new this week",
-   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "anomalyco/blood",
-   "stars": 2384,
+   "stars": 2392,
    "note": " · new this week",
    "url": "https://github.com/anomalyco/blood",
    "source": "GitHub",
@@ -112,10 +102,20 @@
   },
   {
    "kind": "repo",
-   "title": "lostfnm/hotd0g",
-   "stars": 2304,
-   "note": "Objective-C · new this week",
-   "url": "https://github.com/lostfnm/hotd0g",
+   "title": "lymvista/DeskDive",
+   "stars": 2329,
+   "note": "Rust · new this week",
+   "url": "https://github.com/lymvista/DeskDive",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
+   "title": "azakhary/humanoit",
+   "stars": 1652,
+   "note": "JavaScript · new this week",
+   "url": "https://github.com/azakhary/humanoit",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -123,29 +123,11 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 674,
-   "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50933107",
-   "discuss": "https://news.ycombinator.com/item?id=50933107"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 415,
+   "points": 494,
    "title": "Claude Conjectures",
    "source": "Hacker News",
    "url": "https://www.anthropic.com/conjectures",
    "discuss": "https://news.ycombinator.com/item?id=50938868"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 104,
-   "title": "AI companies said the quiet part out loud",
-   "source": "Hacker News",
-   "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-   "discuss": "https://news.ycombinator.com/item?id=50943084"
   },
   {
    "kind": "news",
@@ -155,6 +137,20 @@
    "source": "Hacker News",
    "url": "https://www.workatastartup.com/jobs/131519",
    "discuss": "https://news.ycombinator.com/item?id=50942629"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
   },
   {
    "kind": "news",
@@ -169,20 +165,6 @@
    "title": "Mercor acknowledges customers paused projects after security incident",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
   },
   {
    "kind": "news",
@@ -206,10 +188,5 @@
    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
   }
  ],
- "errors": [
-  "gnews Elon Musk:HTTP Error 429: Too Many Requests",
-  "gnews Jensen Huang:HTTP Error 429: Too Many Requests",
-  "gnews Mark Zuckerberg:HTTP Error 429: Too Many Requests",
-  "gnews Yann LeCun:HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }

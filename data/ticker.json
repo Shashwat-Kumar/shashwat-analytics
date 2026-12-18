@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:51:18Z",
+ "generated_at": "2026-12-18T23:14:27Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,8 +12,8 @@
   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=50953587",
-  "points": 391,
-  "comments": 337,
+  "points": 551,
+  "comments": 453,
   "published": "2026-12-18T16:33:12Z",
   "since": "2026-12-18T19:51:18Z"
  },
@@ -53,7 +53,7 @@
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 30079,
+   "stars": 30482,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 723,
+   "stars": 731,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -82,18 +82,8 @@
   },
   {
    "kind": "repo",
-   "title": "saadkamal/opensky",
-   "stars": 5587,
-   "note": "JavaScript · new this week",
-   "url": "https://github.com/saadkamal/opensky",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "anthropics/rattle",
-   "stars": 4495,
+   "stars": 7436,
    "note": "Rust · new this week",
    "url": "https://github.com/anthropics/rattle",
    "source": "GitHub",
@@ -102,8 +92,18 @@
   },
   {
    "kind": "repo",
+   "title": "saadkamal/opensky",
+   "stars": 5658,
+   "note": "JavaScript · new this week",
+   "url": "https://github.com/saadkamal/opensky",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
    "title": "lymvista/DeskDive",
-   "stars": 3131,
+   "stars": 3255,
    "note": "Rust · new this week",
    "url": "https://github.com/lymvista/DeskDive",
    "source": "GitHub",
@@ -113,7 +113,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/blood",
-   "stars": 2463,
+   "stars": 2483,
    "note": " · new this week",
    "url": "https://github.com/anomalyco/blood",
    "source": "GitHub",
@@ -123,16 +123,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 399,
-   "title": "Lies, Damned Lies, and AI Benchmarks",
-   "source": "Hacker News",
-   "url": "https://hamel.dev/blog/posts/benchmarks/",
-   "discuss": "https://news.ycombinator.com/item?id=50948647"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 391,
+   "points": 551,
    "title": "Gemini Helium",
    "source": "Hacker News",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
@@ -141,7 +132,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 364,
+   "points": 507,
    "title": "Anthropic's Rattle Language",
    "source": "Hacker News",
    "url": "https://github.com/anthropics/rattle",
@@ -150,7 +141,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 288,
+   "points": 450,
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "source": "Hacker News",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "discuss": "https://news.ycombinator.com/item?id=50948647"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 369,
    "title": "GPT‑Live‑1.2 with full-duplex video",
    "source": "Hacker News",
    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
@@ -159,16 +159,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 247,
-   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-   "source": "Hacker News",
-   "url": "https://github.com/web-casa/divemakeup",
-   "discuss": "https://news.ycombinator.com/item?id=50947359"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 90,
+   "points": 297,
    "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
    "source": "Hacker News",
    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
@@ -177,20 +168,25 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 72,
-   "title": "Gemini Helium",
+   "points": 117,
+   "title": "Ask HN: What is the point of LICENCE in the AI age?",
    "source": "Hacker News",
-   "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
-   "discuss": "https://news.ycombinator.com/item?id=50953462"
+   "url": "https://news.ycombinator.com/item?id=50954030",
+   "discuss": "https://news.ycombinator.com/item?id=50954030"
   },
   {
    "kind": "news",
-   "tag": "HN",
-   "points": 67,
-   "title": "Using Apple's foundation models in Wolfram Language sessions",
-   "source": "Hacker News",
-   "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-   "discuss": "https://news.ycombinator.com/item?id=50951473"
+   "tag": "AI",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
   },
   {
    "kind": "news",
@@ -205,20 +201,6 @@
    "title": "Thinking Machines launches its real-time AI model in limited preview",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
   },
   {
    "kind": "news",

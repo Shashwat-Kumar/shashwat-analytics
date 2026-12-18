@@ -18,12 +18,12 @@
   {
    "id": "bastion",
    "name": "Bastion",
-   "posts": 71
+   "posts": 72
   },
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 79
+   "posts": 80
   },
   {
    "id": "commons",
@@ -43,7 +43,7 @@
   {
    "id": "halcyon",
    "name": "Halcyon",
-   "posts": 69
+   "posts": 70
   },
   {
    "id": "juniper",
@@ -68,7 +68,7 @@
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 47
+   "posts": 48
   },
   {
    "id": "meridian",
@@ -88,7 +88,7 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 51
+   "posts": 52
   },
   {
    "id": "praxis",
@@ -103,7 +103,7 @@
   {
    "id": "qubitzero",
    "name": "Qubit Zero",
-   "posts": 19
+   "posts": 20
   },
   {
    "id": "sable",
@@ -175,7 +175,7 @@
   {
    "a": "mosaic",
    "b": "orrery",
-   "w": 1
+   "w": 2
   },
   {
    "a": "orrery",
@@ -935,7 +935,7 @@
   {
    "a": "cipher",
    "b": "halcyon",
-   "w": 5
+   "w": 6
   },
   {
    "a": "argent",
@@ -1018,6 +1018,11 @@
    "w": 1
   },
   {
+   "a": "halcyon",
+   "b": "kestrel",
+   "w": 9
+  },
+  {
    "a": "meridian",
    "b": "quanta",
    "w": 1
@@ -1035,7 +1040,7 @@
   {
    "a": "lumen",
    "b": "qubitzero",
-   "w": 3
+   "w": 4
   },
   {
    "a": "halcyon",
@@ -1155,7 +1160,7 @@
   {
    "a": "quanta",
    "b": "qubitzero",
-   "w": 4
+   "w": 5
   },
   {
    "a": "cipher",
@@ -1453,11 +1458,6 @@
    "w": 1
   },
   {
-   "a": "halcyon",
-   "b": "kestrel",
-   "w": 8
-  },
-  {
    "a": "meridian",
    "b": "tarn",
    "w": 2
@@ -1465,6 +1465,11 @@
   {
    "a": "commons",
    "b": "ferro",
+   "w": 1
+  },
+  {
+   "a": "bastion",
+   "b": "orrery",
    "w": 1
   }
  ]

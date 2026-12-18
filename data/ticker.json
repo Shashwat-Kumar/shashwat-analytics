@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T08:29:47Z",
+ "generated_at": "2026-12-18T15:17:06Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,8 +12,8 @@
   "url": "https://github.com/jonathanmuller/NoModem",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=50947421",
-  "points": 128,
-  "comments": 25,
+  "points": 437,
+  "comments": 131,
   "published": "2026-12-18T05:40:48Z",
   "since": "2026-12-18T08:29:47Z"
  },
@@ -22,10 +22,10 @@
   "tag": "VOICE",
   "person": "Elon Musk",
   "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5",
-  "source": "Reuters",
-  "published": "2026-12-17T22:14:09Z",
-  "since": "2026-12-18T02:09:01Z"
+  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWFVlODBReGlLbzVETkJQWnNTUUdrOW5Ddi14b1VTVEg1TUlrRnVCVDlDUmwtWmpWQnJrNGpLTFdhcHBNOExuZUJxdTZUSWxGbGJ2eFFsaU92U0dCYzAyZmNDcTA1RzgwZ01jMmZ0ajhDdzBGR0kyb21vdFhnUGF1UC0wVGJrVlhpSUpiVktFUUdBY0hKbmJ3MDJkMTJ0TDBPR3BqT2ZDR01fLWdBOWNfRlAwR2hoRk92MXFSNDQxUExyMmtiQ2V0Rlc3SEZmY2ROTUQ2RVI1VzRtRWlHamZlM0JNX0xtazdnRVFBTmozckdSYkpDcTdHek5qbDJVd9IB_gFBVV95cUxNWFVlODBReGlLbzVETkJQWnNTUUdrOW5Ddi14b1VTVEg1TUlrRnVCVDlDUmwtWmpWQnJrNGpLTFdhcHBNOExuZUJxdTZUSWxGbGJ2eFFsaU92U0dCYzAyZmNDcTA1RzgwZ01jMmZ0ajhDdzBGR0kyb21vdFhnUGF1UC0wVGJrVlhpSUpiVktFUUdBY0hKbmJ3MDJkMTJ0TDBPR3BqT2ZDR01fLWdBOWNfRlAwR2hoRk92MXFSNDQxUExyMmtiQ2V0Rlc3SEZmY2ROTUQ2RVI1VzRtRWlHamZlM0JNX0xtazdnRVFBTmozckdSYkpDcTdHek5qbDJVdw?oc=5",
+  "source": "The Economic Times",
+  "published": "2026-12-18T03:16:00Z",
+  "since": "2026-12-18T15:17:06Z"
  },
  "voices": [
   {
@@ -33,10 +33,10 @@
    "tag": "VOICE",
    "person": "Elon Musk",
    "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-17T22:14:09Z",
-   "since": "2026-12-18T02:09:01Z"
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWFVlODBReGlLbzVETkJQWnNTUUdrOW5Ddi14b1VTVEg1TUlrRnVCVDlDUmwtWmpWQnJrNGpLTFdhcHBNOExuZUJxdTZUSWxGbGJ2eFFsaU92U0dCYzAyZmNDcTA1RzgwZ01jMmZ0ajhDdzBGR0kyb21vdFhnUGF1UC0wVGJrVlhpSUpiVktFUUdBY0hKbmJ3MDJkMTJ0TDBPR3BqT2ZDR01fLWdBOWNfRlAwR2hoRk92MXFSNDQxUExyMmtiQ2V0Rlc3SEZmY2ROTUQ2RVI1VzRtRWlHamZlM0JNX0xtazdnRVFBTmozckdSYkpDcTdHek5qbDJVd9IB_gFBVV95cUxNWFVlODBReGlLbzVETkJQWnNTUUdrOW5Ddi14b1VTVEg1TUlrRnVCVDlDUmwtWmpWQnJrNGpLTFdhcHBNOExuZUJxdTZUSWxGbGJ2eFFsaU92U0dCYzAyZmNDcTA1RzgwZ01jMmZ0ajhDdzBGR0kyb21vdFhnUGF1UC0wVGJrVlhpSUpiVktFUUdBY0hKbmJ3MDJkMTJ0TDBPR3BqT2ZDR01fLWdBOWNfRlAwR2hoRk92MXFSNDQxUExyMmtiQ2V0Rlc3SEZmY2ROTUQ2RVI1VzRtRWlHamZlM0JNX0xtazdnRVFBTmozckdSYkpDcTdHek5qbDJVdw?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-18T03:16:00Z",
+   "since": "2026-12-18T15:17:06Z"
   }
  ],
  "items": [
@@ -45,15 +45,15 @@
    "tag": "VOICE",
    "person": "Elon Musk",
    "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-17T22:14:09Z",
-   "since": "2026-12-18T02:09:01Z"
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWFVlODBReGlLbzVETkJQWnNTUUdrOW5Ddi14b1VTVEg1TUlrRnVCVDlDUmwtWmpWQnJrNGpLTFdhcHBNOExuZUJxdTZUSWxGbGJ2eFFsaU92U0dCYzAyZmNDcTA1RzgwZ01jMmZ0ajhDdzBGR0kyb21vdFhnUGF1UC0wVGJrVlhpSUpiVktFUUdBY0hKbmJ3MDJkMTJ0TDBPR3BqT2ZDR01fLWdBOWNfRlAwR2hoRk92MXFSNDQxUExyMmtiQ2V0Rlc3SEZmY2ROTUQ2RVI1VzRtRWlHamZlM0JNX0xtazdnRVFBTmozckdSYkpDcTdHek5qbDJVd9IB_gFBVV95cUxNWFVlODBReGlLbzVETkJQWnNTUUdrOW5Ddi14b1VTVEg1TUlrRnVCVDlDUmwtWmpWQnJrNGpLTFdhcHBNOExuZUJxdTZUSWxGbGJ2eFFsaU92U0dCYzAyZmNDcTA1RzgwZ01jMmZ0ajhDdzBGR0kyb21vdFhnUGF1UC0wVGJrVlhpSUpiVktFUUdBY0hKbmJ3MDJkMTJ0TDBPR3BqT2ZDR01fLWdBOWNfRlAwR2hoRk92MXFSNDQxUExyMmtiQ2V0Rlc3SEZmY2ROTUQ2RVI1VzRtRWlHamZlM0JNX0xtazdnRVFBTmozckdSYkpDcTdHek5qbDJVdw?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-18T03:16:00Z",
+   "since": "2026-12-18T15:17:06Z"
   },
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 27670,
+   "stars": 29244,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 703,
+   "stars": 720,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "saadkamal/opensky",
-   "stars": 5161,
+   "stars": 5439,
    "note": "JavaScript · new this week",
    "url": "https://github.com/saadkamal/opensky",
    "source": "GitHub",
@@ -93,7 +93,7 @@
   {
    "kind": "repo",
    "title": "lymvista/DeskDive",
-   "stars": 2528,
+   "stars": 2904,
    "note": "Rust · new this week",
    "url": "https://github.com/lymvista/DeskDive",
    "source": "GitHub",
@@ -103,7 +103,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/blood",
-   "stars": 2413,
+   "stars": 2442,
    "note": " · new this week",
    "url": "https://github.com/anomalyco/blood",
    "source": "GitHub",
@@ -112,10 +112,10 @@
   },
   {
    "kind": "repo",
-   "title": "SirilLM/siri-llm",
-   "stars": 1826,
+   "title": "azakhary/humanoit",
+   "stars": 1992,
    "note": "JavaScript · new this week",
-   "url": "https://github.com/SirilLM/siri-llm",
+   "url": "https://github.com/azakhary/humanoit",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -123,7 +123,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 571,
+   "points": 639,
    "title": "Claude Conjectures",
    "source": "Hacker News",
    "url": "https://www.anthropic.com/conjectures",
@@ -132,7 +132,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 67,
+   "points": 254,
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "source": "Hacker News",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "discuss": "https://news.ycombinator.com/item?id=50948647"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 197,
    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
    "source": "Hacker News",
    "url": "https://github.com/web-casa/divemakeup",
@@ -141,7 +150,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 35,
+   "points": 104,
    "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
    "source": "Hacker News",
    "url": "https://www.gr.inc/releases/relic",
@@ -150,25 +159,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 4,
-   "title": "What Should Students of Machine Learning Still Learn?",
+   "points": 21,
+   "title": "Using Apple's foundation models in Wolfram Language sessions",
    "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2612.28743",
-   "discuss": "https://news.ycombinator.com/item?id=50948271"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 0,
-   "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-   "source": "Hacker News",
-   "url": "https://www.workatastartup.com/jobs/131519",
-   "discuss": "https://news.ycombinator.com/item?id=50942629"
+   "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+   "discuss": "https://news.ycombinator.com/item?id=50951473"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "title": "Thinking Machines launches its real-time AI model in limited preview",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
   },

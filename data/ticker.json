@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T02:09:01Z",
+ "generated_at": "2026-12-18T08:29:47Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Claude Conjectures",
-  "url": "https://www.anthropic.com/conjectures",
+  "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+  "url": "https://github.com/jonathanmuller/NoModem",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50938868",
-  "points": 494,
-  "comments": 289,
-  "published": "2026-12-17T17:05:34Z",
-  "since": "2026-12-17T23:01:40Z"
+  "discuss": "https://news.ycombinator.com/item?id=50947421",
+  "points": 128,
+  "comments": 25,
+  "published": "2026-12-18T05:40:48Z",
+  "since": "2026-12-18T08:29:47Z"
  },
  "voice": {
   "kind": "voice",
@@ -53,7 +53,7 @@
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 26212,
+   "stars": 27670,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 695,
+   "stars": 703,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -73,7 +73,7 @@
   {
    "kind": "repo",
    "title": "Linus-Ma/CryptoPerpML",
-   "stars": 281,
+   "stars": 283,
    "note": "Python · new this week",
    "url": "https://github.com/Linus-Ma/CryptoPerpML",
    "source": "GitHub",
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "saadkamal/opensky",
-   "stars": 4889,
+   "stars": 5161,
    "note": "JavaScript · new this week",
    "url": "https://github.com/saadkamal/opensky",
    "source": "GitHub",
@@ -92,18 +92,8 @@
   },
   {
    "kind": "repo",
-   "title": "anomalyco/blood",
-   "stars": 2392,
-   "note": " · new this week",
-   "url": "https://github.com/anomalyco/blood",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "lymvista/DeskDive",
-   "stars": 2329,
+   "stars": 2528,
    "note": "Rust · new this week",
    "url": "https://github.com/lymvista/DeskDive",
    "source": "GitHub",
@@ -112,10 +102,20 @@
   },
   {
    "kind": "repo",
-   "title": "azakhary/humanoit",
-   "stars": 1652,
+   "title": "anomalyco/blood",
+   "stars": 2413,
+   "note": " · new this week",
+   "url": "https://github.com/anomalyco/blood",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
+   "title": "SirilLM/siri-llm",
+   "stars": 1826,
    "note": "JavaScript · new this week",
-   "url": "https://github.com/azakhary/humanoit",
+   "url": "https://github.com/SirilLM/siri-llm",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -123,11 +123,38 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 494,
+   "points": 571,
    "title": "Claude Conjectures",
    "source": "Hacker News",
    "url": "https://www.anthropic.com/conjectures",
    "discuss": "https://news.ycombinator.com/item?id=50938868"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 67,
+   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+   "source": "Hacker News",
+   "url": "https://github.com/web-casa/divemakeup",
+   "discuss": "https://news.ycombinator.com/item?id=50947359"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 35,
+   "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+   "source": "Hacker News",
+   "url": "https://www.gr.inc/releases/relic",
+   "discuss": "https://news.ycombinator.com/item?id=50946994"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 4,
+   "title": "What Should Students of Machine Learning Still Learn?",
+   "source": "Hacker News",
+   "url": "https://arxiv.org/abs/2612.28743",
+   "discuss": "https://news.ycombinator.com/item?id=50948271"
   },
   {
    "kind": "news",

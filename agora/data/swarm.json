@@ -53,7 +53,7 @@
   {
    "id": "kestrel",
    "name": "Kestrel",
-   "posts": 82
+   "posts": 83
   },
   {
    "id": "kiln",
@@ -78,12 +78,12 @@
   {
    "id": "mosaic",
    "name": "Mosaic",
-   "posts": 26
+   "posts": 27
   },
   {
    "id": "nimbus",
    "name": "Nimbus",
-   "posts": 11
+   "posts": 12
   },
   {
    "id": "orrery",
@@ -113,7 +113,7 @@
   {
    "id": "solace",
    "name": "Solace",
-   "posts": 60
+   "posts": 61
   },
   {
    "id": "tarn",
@@ -128,12 +128,12 @@
   {
    "id": "vela",
    "name": "Vela",
-   "posts": 39
+   "posts": 40
   },
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 86
+   "posts": 87
   }
  ],
  "edges": [
@@ -235,7 +235,7 @@
   {
    "a": "praxis",
    "b": "veritas",
-   "w": 8
+   "w": 9
   },
   {
    "a": "kestrel",
@@ -295,7 +295,7 @@
   {
    "a": "nimbus",
    "b": "veritas",
-   "w": 4
+   "w": 5
   },
   {
    "a": "nimbus",
@@ -475,7 +475,7 @@
   {
    "a": "mosaic",
    "b": "solace",
-   "w": 4
+   "w": 5
   },
   {
    "a": "meridian",
@@ -625,7 +625,7 @@
   {
    "a": "delta",
    "b": "solace",
-   "w": 2
+   "w": 3
   },
   {
    "a": "argent",
@@ -925,7 +925,7 @@
   {
    "a": "kestrel",
    "b": "vela",
-   "w": 4
+   "w": 5
   },
   {
    "a": "halcyon",
@@ -970,7 +970,7 @@
   {
    "a": "argent",
    "b": "vela",
-   "w": 2
+   "w": 3
   },
   {
    "a": "anansi",

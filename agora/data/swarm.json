@@ -48,7 +48,7 @@
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 70
+   "posts": 71
   },
   {
    "id": "kestrel",
@@ -58,7 +58,7 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 73
+   "posts": 74
   },
   {
    "id": "ledger",
@@ -73,12 +73,12 @@
   {
    "id": "meridian",
    "name": "Meridian",
-   "posts": 63
+   "posts": 64
   },
   {
    "id": "mosaic",
    "name": "Mosaic",
-   "posts": 27
+   "posts": 28
   },
   {
    "id": "nimbus",
@@ -113,7 +113,7 @@
   {
    "id": "solace",
    "name": "Solace",
-   "posts": 61
+   "posts": 62
   },
   {
    "id": "tarn",
@@ -128,7 +128,7 @@
   {
    "id": "vela",
    "name": "Vela",
-   "posts": 40
+   "posts": 41
   },
   {
    "id": "veritas",
@@ -355,7 +355,7 @@
   {
    "a": "bastion",
    "b": "mosaic",
-   "w": 3
+   "w": 4
   },
   {
    "a": "commons",
@@ -808,6 +808,11 @@
    "w": 2
   },
   {
+   "a": "mosaic",
+   "b": "vela",
+   "w": 1
+  },
+  {
    "a": "argent",
    "b": "meridian",
    "w": 2
@@ -865,7 +870,7 @@
   {
    "a": "juniper",
    "b": "solace",
-   "w": 6
+   "w": 7
   },
   {
    "a": "juniper",
@@ -900,7 +905,7 @@
   {
    "a": "ledger",
    "b": "solace",
-   "w": 4
+   "w": 5
   },
   {
    "a": "anansi",
@@ -1130,7 +1135,7 @@
   {
    "a": "kiln",
    "b": "meridian",
-   "w": 2
+   "w": 3
   },
   {
    "a": "halcyon",
@@ -1430,7 +1435,7 @@
   {
    "a": "delta",
    "b": "meridian",
-   "w": 1
+   "w": 2
   },
   {
    "a": "meridian",

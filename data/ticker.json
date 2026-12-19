@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T14:22:54Z",
+ "generated_at": "2026-12-19T18:45:48Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Expanding our safeguards on AI research",
-  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "title": "Mitnc – MIT for everyone except Anthropic license",
+  "url": "https://github.com/the-shop/mitnc",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50960304",
-  "points": 604,
-  "comments": 629,
-  "published": "2026-12-19T01:45:19Z",
-  "since": "2026-12-19T08:13:34Z"
+  "discuss": "https://news.ycombinator.com/item?id=50966598",
+  "points": 703,
+  "comments": 214,
+  "published": "2026-12-19T16:14:51Z",
+  "since": "2026-12-19T18:45:48Z"
  },
  "voice": null,
  "voices": [],
@@ -23,7 +23,7 @@
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 32647,
+   "stars": 33323,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -33,7 +33,7 @@
   {
    "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 742,
+   "stars": 751,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -53,7 +53,7 @@
   {
    "kind": "repo",
    "title": "anthropics/rattle",
-   "stars": 16980,
+   "stars": 19325,
    "note": "Rust · new this week",
    "url": "https://github.com/anthropics/rattle",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "saadkamal/opensky",
-   "stars": 6011,
+   "stars": 6110,
    "note": "JavaScript · new this week",
    "url": "https://github.com/saadkamal/opensky",
    "source": "GitHub",
@@ -73,7 +73,7 @@
   {
    "kind": "repo",
    "title": "jonathanmuller/NoModem",
-   "stars": 4013,
+   "stars": 4719,
    "note": "C · new this week",
    "url": "https://github.com/jonathanmuller/NoModem",
    "source": "GitHub",
@@ -82,10 +82,10 @@
   },
   {
    "kind": "repo",
-   "title": "lymvista/DeskDive",
-   "stars": 3786,
-   "note": "Rust · new this week",
-   "url": "https://github.com/lymvista/DeskDive",
+   "title": "azakhary/humanoit",
+   "stars": 3907,
+   "note": "JavaScript · new this week",
+   "url": "https://github.com/azakhary/humanoit",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -93,7 +93,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 752,
+   "points": 1047,
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "source": "Hacker News",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "discuss": "https://news.ycombinator.com/item?id=50965083"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 795,
    "title": "Gemini Helium",
    "source": "Hacker News",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
@@ -102,65 +111,38 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 727,
-   "title": "Anthropic's Rattle Language",
+   "points": 703,
+   "title": "Mitnc – MIT for everyone except Anthropic license",
    "source": "Hacker News",
-   "url": "https://github.com/anthropics/rattle",
-   "discuss": "https://news.ycombinator.com/item?id=50953345"
+   "url": "https://github.com/the-shop/mitnc",
+   "discuss": "https://news.ycombinator.com/item?id=50966598"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 604,
-   "title": "Expanding our safeguards on AI research",
-   "source": "Hacker News",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "discuss": "https://news.ycombinator.com/item?id=50960304"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 514,
-   "title": "Three bugs in Anthropic's verified Rattle parser",
-   "source": "Hacker News",
-   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-   "discuss": "https://news.ycombinator.com/item?id=50958822"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 456,
-   "title": "GPT‑Live‑1.2 with full-duplex video",
-   "source": "Hacker News",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-   "discuss": "https://news.ycombinator.com/item?id=50953208"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 320,
-   "title": "Ask HN: How can one help improve open models?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50960937",
-   "discuss": "https://news.ycombinator.com/item?id=50960937"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 24,
-   "title": "Show HN: ML News – Hacker News for machine learning related content",
-   "source": "Hacker News",
-   "url": "https://mlnews.fyi/",
-   "discuss": "https://news.ycombinator.com/item?id=50962553"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 14,
+   "points": 275,
    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
    "source": "Hacker News",
    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
    "discuss": "https://news.ycombinator.com/item?id=50964854"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 42,
+   "title": "Google releases an open-source tool that reduces coding agent token usage",
+   "source": "Hacker News",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "discuss": "https://news.ycombinator.com/item?id=50967147"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 9,
+   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+   "source": "Hacker News",
+   "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+   "discuss": "https://news.ycombinator.com/item?id=50967788"
   },
   {
    "kind": "news",

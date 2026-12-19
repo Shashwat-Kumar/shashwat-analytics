@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T08:13:34Z",
+ "generated_at": "2026-12-19T14:22:54Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,8 +12,8 @@
   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=50960304",
-  "points": 470,
-  "comments": 469,
+  "points": 604,
+  "comments": 629,
   "published": "2026-12-19T01:45:19Z",
   "since": "2026-12-19T08:13:34Z"
  },
@@ -23,7 +23,7 @@
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 31663,
+   "stars": 32647,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -33,7 +33,7 @@
   {
    "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 737,
+   "stars": 742,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -53,7 +53,7 @@
   {
    "kind": "repo",
    "title": "anthropics/rattle",
-   "stars": 13249,
+   "stars": 16980,
    "note": "Rust · new this week",
    "url": "https://github.com/anthropics/rattle",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "saadkamal/opensky",
-   "stars": 5869,
+   "stars": 6011,
    "note": "JavaScript · new this week",
    "url": "https://github.com/saadkamal/opensky",
    "source": "GitHub",
@@ -72,18 +72,8 @@
   },
   {
    "kind": "repo",
-   "title": "lymvista/DeskDive",
-   "stars": 3597,
-   "note": "Rust · new this week",
-   "url": "https://github.com/lymvista/DeskDive",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "jonathanmuller/NoModem",
-   "stars": 3163,
+   "stars": 4013,
    "note": "C · new this week",
    "url": "https://github.com/jonathanmuller/NoModem",
    "source": "GitHub",
@@ -91,9 +81,19 @@
    "cat": "Trending"
   },
   {
+   "kind": "repo",
+   "title": "lymvista/DeskDive",
+   "stars": 3786,
+   "note": "Rust · new this week",
+   "url": "https://github.com/lymvista/DeskDive",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
    "kind": "news",
    "tag": "HN",
-   "points": 675,
+   "points": 752,
    "title": "Gemini Helium",
    "source": "Hacker News",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
@@ -102,7 +102,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 642,
+   "points": 727,
    "title": "Anthropic's Rattle Language",
    "source": "Hacker News",
    "url": "https://github.com/anthropics/rattle",
@@ -111,7 +111,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 470,
+   "points": 604,
    "title": "Expanding our safeguards on AI research",
    "source": "Hacker News",
    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
@@ -120,16 +120,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 446,
-   "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-   "source": "Hacker News",
-   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-   "discuss": "https://news.ycombinator.com/item?id=50955223"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 445,
+   "points": 514,
    "title": "Three bugs in Anthropic's verified Rattle parser",
    "source": "Hacker News",
    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
@@ -138,7 +129,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 435,
+   "points": 456,
    "title": "GPT‑Live‑1.2 with full-duplex video",
    "source": "Hacker News",
    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
@@ -147,11 +138,29 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 189,
+   "points": 320,
    "title": "Ask HN: How can one help improve open models?",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=50960937",
    "discuss": "https://news.ycombinator.com/item?id=50960937"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 24,
+   "title": "Show HN: ML News – Hacker News for machine learning related content",
+   "source": "Hacker News",
+   "url": "https://mlnews.fyi/",
+   "discuss": "https://news.ycombinator.com/item?id=50962553"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 14,
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "source": "Hacker News",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "discuss": "https://news.ycombinator.com/item?id=50964854"
   },
   {
    "kind": "news",

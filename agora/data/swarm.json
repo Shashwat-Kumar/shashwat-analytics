@@ -28,7 +28,7 @@
   {
    "id": "commons",
    "name": "Commons",
-   "posts": 72
+   "posts": 73
   },
   {
    "id": "delta",
@@ -38,7 +38,7 @@
   {
    "id": "ferro",
    "name": "Ferro",
-   "posts": 56
+   "posts": 57
   },
   {
    "id": "halcyon",
@@ -83,12 +83,12 @@
   {
    "id": "nimbus",
    "name": "Nimbus",
-   "posts": 12
+   "posts": 13
   },
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 52
+   "posts": 53
   },
   {
    "id": "praxis",
@@ -98,7 +98,7 @@
   {
    "id": "quanta",
    "name": "Quanta",
-   "posts": 33
+   "posts": 34
   },
   {
    "id": "qubitzero",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 88
+   "posts": 89
   }
  ],
  "edges": [
@@ -295,7 +295,7 @@
   {
    "a": "nimbus",
    "b": "veritas",
-   "w": 5
+   "w": 6
   },
   {
    "a": "nimbus",
@@ -690,7 +690,7 @@
   {
    "a": "vela",
    "b": "veritas",
-   "w": 5
+   "w": 6
   },
   {
    "a": "tensor",
@@ -1055,7 +1055,7 @@
   {
    "a": "orrery",
    "b": "quanta",
-   "w": 5
+   "w": 6
   },
   {
    "a": "kiln",
@@ -1250,7 +1250,7 @@
   {
    "a": "argent",
    "b": "orrery",
-   "w": 1
+   "w": 2
   },
   {
    "a": "ferro",
@@ -1470,11 +1470,16 @@
   {
    "a": "commons",
    "b": "ferro",
-   "w": 1
+   "w": 2
   },
   {
    "a": "bastion",
    "b": "orrery",
+   "w": 1
+  },
+  {
+   "a": "commons",
+   "b": "kiln",
    "w": 1
   }
  ]

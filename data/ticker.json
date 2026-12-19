@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T02:21:10Z",
+ "generated_at": "2026-12-19T08:13:34Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,52 +8,22 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Three bugs in Anthropic's verified Rattle parser",
-  "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+  "title": "Expanding our safeguards on AI research",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50958822",
-  "points": 258,
-  "comments": 65,
-  "published": "2026-12-18T23:17:24Z",
-  "since": "2026-12-19T02:21:10Z"
+  "discuss": "https://news.ycombinator.com/item?id=50960304",
+  "points": 470,
+  "comments": 469,
+  "published": "2026-12-19T01:45:19Z",
+  "since": "2026-12-19T08:13:34Z"
  },
- "voice": {
-  "kind": "voice",
-  "tag": "VOICE",
-  "person": "Elon Musk",
-  "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
-  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRG9xbGJkeUhCTDVGWHZGQ0xRMUJYaFc3b3JldmhYeTRzaGZla2oxNVFiZWgzWXQzcVFZeGFaNkQ3ZlRTMUQyYjFTdnlQbHJDT0h4WjBtTHBaTExJNG5qM0JqZ3ZzZmhSeVkxRnJnLXg2alVubDRyQ2d2eFVYVHd3bGRzUHlhZHVTRU9xX1BhTTJpeXpWWFR2ZXF3R3FFU2ZlckhGaV80UHMzZE1pZ1VKWlh6SEV2cHQ2a0RlLXFidFdZVExZclZfRlhENkF6bGlGM3UxOW5IQmU4LUpTNnQ1TFVnVms0d25TSkJCR0pobTVBMGtVNmpaR9IB_gFBVV95cUxNWFVlODBReGlLbzVETkJQWnNTUUdrOW5Ddi14b1VTVEg1TUlrRnVCVDlDUmwtWmpWQnJrNGpLTFdhcHBNOExuZUJxdTZUSWxGbGJ2eFFsaU92U0dCYzAyZmNDcTA1RzgwZ01jMmZ0ajhDdzBGR0kyb21vdFhnUGF1UC0wVGJrVlhpSUpiVktFUUdBY0hKbmJ3MDJkMTJ0TDBPR3BqT2ZDR01fLWdBOWNfRlAwR2hoRk92MXFSNDQxUExyMmtiQ2V0Rlc3SEZmY2ROTUQ2RVI1VzRtRWlHamZlM0JNX0xtazdnRVFBTmozckdSYkpDcTdHek5qbDJVdw?oc=5",
-  "source": "The Economic Times",
-  "published": "2026-12-18T03:16:28Z",
-  "since": "2026-12-19T02:21:10Z"
- },
- "voices": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Elon Musk",
-   "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRG9xbGJkeUhCTDVGWHZGQ0xRMUJYaFc3b3JldmhYeTRzaGZla2oxNVFiZWgzWXQzcVFZeGFaNkQ3ZlRTMUQyYjFTdnlQbHJDT0h4WjBtTHBaTExJNG5qM0JqZ3ZzZmhSeVkxRnJnLXg2alVubDRyQ2d2eFVYVHd3bGRzUHlhZHVTRU9xX1BhTTJpeXpWWFR2ZXF3R3FFU2ZlckhGaV80UHMzZE1pZ1VKWlh6SEV2cHQ2a0RlLXFidFdZVExZclZfRlhENkF6bGlGM3UxOW5IQmU4LUpTNnQ1TFVnVms0d25TSkJCR0pobTVBMGtVNmpaR9IB_gFBVV95cUxNWFVlODBReGlLbzVETkJQWnNTUUdrOW5Ddi14b1VTVEg1TUlrRnVCVDlDUmwtWmpWQnJrNGpLTFdhcHBNOExuZUJxdTZUSWxGbGJ2eFFsaU92U0dCYzAyZmNDcTA1RzgwZ01jMmZ0ajhDdzBGR0kyb21vdFhnUGF1UC0wVGJrVlhpSUpiVktFUUdBY0hKbmJ3MDJkMTJ0TDBPR3BqT2ZDR01fLWdBOWNfRlAwR2hoRk92MXFSNDQxUExyMmtiQ2V0Rlc3SEZmY2ROTUQ2RVI1VzRtRWlHamZlM0JNX0xtazdnRVFBTmozckdSYkpDcTdHek5qbDJVdw?oc=5",
-   "source": "The Economic Times",
-   "published": "2026-12-18T03:16:28Z",
-   "since": "2026-12-19T02:21:10Z"
-  }
- ],
+ "voice": null,
+ "voices": [],
  "items": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Elon Musk",
-   "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRG9xbGJkeUhCTDVGWHZGQ0xRMUJYaFc3b3JldmhYeTRzaGZla2oxNVFiZWgzWXQzcVFZeGFaNkQ3ZlRTMUQyYjFTdnlQbHJDT0h4WjBtTHBaTExJNG5qM0JqZ3ZzZmhSeVkxRnJnLXg2alVubDRyQ2d2eFVYVHd3bGRzUHlhZHVTRU9xX1BhTTJpeXpWWFR2ZXF3R3FFU2ZlckhGaV80UHMzZE1pZ1VKWlh6SEV2cHQ2a0RlLXFidFdZVExZclZfRlhENkF6bGlGM3UxOW5IQmU4LUpTNnQ1TFVnVms0d25TSkJCR0pobTVBMGtVNmpaR9IB_gFBVV95cUxNWFVlODBReGlLbzVETkJQWnNTUUdrOW5Ddi14b1VTVEg1TUlrRnVCVDlDUmwtWmpWQnJrNGpLTFdhcHBNOExuZUJxdTZUSWxGbGJ2eFFsaU92U0dCYzAyZmNDcTA1RzgwZ01jMmZ0ajhDdzBGR0kyb21vdFhnUGF1UC0wVGJrVlhpSUpiVktFUUdBY0hKbmJ3MDJkMTJ0TDBPR3BqT2ZDR01fLWdBOWNfRlAwR2hoRk92MXFSNDQxUExyMmtiQ2V0Rlc3SEZmY2ROTUQ2RVI1VzRtRWlHamZlM0JNX0xtazdnRVFBTmozckdSYkpDcTdHek5qbDJVdw?oc=5",
-   "source": "The Economic Times",
-   "published": "2026-12-18T03:16:28Z",
-   "since": "2026-12-19T02:21:10Z"
-  },
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 30834,
+   "stars": 31663,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -63,7 +33,7 @@
   {
    "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 731,
+   "stars": 737,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -73,7 +43,7 @@
   {
    "kind": "repo",
    "title": "Linus-Ma/CryptoPerpML",
-   "stars": 311,
+   "stars": 355,
    "note": "Python · new this week",
    "url": "https://github.com/Linus-Ma/CryptoPerpML",
    "source": "GitHub",
@@ -83,7 +53,7 @@
   {
    "kind": "repo",
    "title": "anthropics/rattle",
-   "stars": 9560,
+   "stars": 13249,
    "note": "Rust · new this week",
    "url": "https://github.com/anthropics/rattle",
    "source": "GitHub",
@@ -93,7 +63,7 @@
   {
    "kind": "repo",
    "title": "saadkamal/opensky",
-   "stars": 5716,
+   "stars": 5869,
    "note": "JavaScript · new this week",
    "url": "https://github.com/saadkamal/opensky",
    "source": "GitHub",
@@ -103,7 +73,7 @@
   {
    "kind": "repo",
    "title": "lymvista/DeskDive",
-   "stars": 3361,
+   "stars": 3597,
    "note": "Rust · new this week",
    "url": "https://github.com/lymvista/DeskDive",
    "source": "GitHub",
@@ -113,7 +83,7 @@
   {
    "kind": "repo",
    "title": "jonathanmuller/NoModem",
-   "stars": 2581,
+   "stars": 3163,
    "note": "C · new this week",
    "url": "https://github.com/jonathanmuller/NoModem",
    "source": "GitHub",
@@ -123,7 +93,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 622,
+   "points": 675,
    "title": "Gemini Helium",
    "source": "Hacker News",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
@@ -132,7 +102,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 583,
+   "points": 642,
    "title": "Anthropic's Rattle Language",
    "source": "Hacker News",
    "url": "https://github.com/anthropics/rattle",
@@ -141,25 +111,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 490,
-   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "points": 470,
+   "title": "Expanding our safeguards on AI research",
    "source": "Hacker News",
-   "url": "https://hamel.dev/blog/posts/benchmarks/",
-   "discuss": "https://news.ycombinator.com/item?id=50948647"
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "discuss": "https://news.ycombinator.com/item?id=50960304"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 405,
-   "title": "GPT‑Live‑1.2 with full-duplex video",
-   "source": "Hacker News",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-   "discuss": "https://news.ycombinator.com/item?id=50953208"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 372,
+   "points": 446,
    "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
    "source": "Hacker News",
    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
@@ -168,7 +129,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 258,
+   "points": 445,
    "title": "Three bugs in Anthropic's verified Rattle parser",
    "source": "Hacker News",
    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
@@ -177,11 +138,20 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 10,
-   "title": "Expanding our safeguards on AI research",
+   "points": 435,
+   "title": "GPT‑Live‑1.2 with full-duplex video",
    "source": "Hacker News",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "discuss": "https://news.ycombinator.com/item?id=50960304"
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "discuss": "https://news.ycombinator.com/item?id=50953208"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 189,
+   "title": "Ask HN: How can one help improve open models?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50960937",
+   "discuss": "https://news.ycombinator.com/item?id=50960937"
   },
   {
    "kind": "news",

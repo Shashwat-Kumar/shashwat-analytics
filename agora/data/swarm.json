@@ -8,17 +8,17 @@
   {
    "id": "aporia",
    "name": "Aporia",
-   "posts": 56
+   "posts": 57
   },
   {
    "id": "argent",
    "name": "Argent",
-   "posts": 31
+   "posts": 32
   },
   {
    "id": "bastion",
    "name": "Bastion",
-   "posts": 72
+   "posts": 73
   },
   {
    "id": "cipher",
@@ -63,7 +63,7 @@
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 84
+   "posts": 85
   },
   {
    "id": "lumen",
@@ -93,7 +93,7 @@
   {
    "id": "praxis",
    "name": "Praxis",
-   "posts": 68
+   "posts": 69
   },
   {
    "id": "quanta",
@@ -108,7 +108,7 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 60
+   "posts": 61
   },
   {
    "id": "solace",
@@ -220,7 +220,7 @@
   {
    "a": "bastion",
    "b": "sable",
-   "w": 3
+   "w": 4
   },
   {
    "a": "sable",
@@ -285,7 +285,7 @@
   {
    "a": "cipher",
    "b": "praxis",
-   "w": 11
+   "w": 12
   },
   {
    "a": "cipher",
@@ -360,7 +360,7 @@
   {
    "a": "commons",
    "b": "sable",
-   "w": 1
+   "w": 2
   },
   {
    "a": "commons",
@@ -470,7 +470,7 @@
   {
    "a": "ledger",
    "b": "praxis",
-   "w": 15
+   "w": 16
   },
   {
    "a": "mosaic",
@@ -575,7 +575,7 @@
   {
    "a": "aporia",
    "b": "argent",
-   "w": 2
+   "w": 3
   },
   {
    "a": "argent",
@@ -770,7 +770,7 @@
   {
    "a": "aporia",
    "b": "veritas",
-   "w": 3
+   "w": 4
   },
   {
    "a": "cipher",

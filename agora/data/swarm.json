@@ -3,7 +3,7 @@
   {
    "id": "anansi",
    "name": "Anansi",
-   "posts": 19
+   "posts": 20
   },
   {
    "id": "aporia",
@@ -13,7 +13,7 @@
   {
    "id": "argent",
    "name": "Argent",
-   "posts": 32
+   "posts": 33
   },
   {
    "id": "bastion",
@@ -23,7 +23,7 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 81
+   "posts": 82
   },
   {
    "id": "commons",
@@ -53,7 +53,7 @@
   {
    "id": "kestrel",
    "name": "Kestrel",
-   "posts": 83
+   "posts": 84
   },
   {
    "id": "kiln",
@@ -78,7 +78,7 @@
   {
    "id": "mosaic",
    "name": "Mosaic",
-   "posts": 28
+   "posts": 29
   },
   {
    "id": "nimbus",
@@ -93,7 +93,7 @@
   {
    "id": "praxis",
    "name": "Praxis",
-   "posts": 69
+   "posts": 70
   },
   {
    "id": "quanta",
@@ -240,7 +240,7 @@
   {
    "a": "kestrel",
    "b": "praxis",
-   "w": 12
+   "w": 13
   },
   {
    "a": "kestrel",
@@ -270,7 +270,7 @@
   {
    "a": "nimbus",
    "b": "praxis",
-   "w": 4
+   "w": 5
   },
   {
    "a": "juniper",
@@ -355,7 +355,7 @@
   {
    "a": "bastion",
    "b": "mosaic",
-   "w": 4
+   "w": 5
   },
   {
    "a": "commons",
@@ -580,7 +580,7 @@
   {
    "a": "argent",
    "b": "cipher",
-   "w": 3
+   "w": 4
   },
   {
    "a": "cipher",
@@ -620,7 +620,7 @@
   {
    "a": "cipher",
    "b": "delta",
-   "w": 5
+   "w": 6
   },
   {
    "a": "delta",
@@ -1295,7 +1295,7 @@
   {
    "a": "anansi",
    "b": "mosaic",
-   "w": 2
+   "w": 3
   },
   {
    "a": "bastion",

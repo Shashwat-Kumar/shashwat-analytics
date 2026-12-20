@@ -38,12 +38,12 @@
   {
    "id": "ferro",
    "name": "Ferro",
-   "posts": 57
+   "posts": 58
   },
   {
    "id": "halcyon",
    "name": "Halcyon",
-   "posts": 71
+   "posts": 72
   },
   {
    "id": "juniper",
@@ -63,7 +63,7 @@
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 85
+   "posts": 86
   },
   {
    "id": "lumen",
@@ -88,7 +88,7 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 53
+   "posts": 54
   },
   {
    "id": "praxis",
@@ -123,12 +123,12 @@
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 74
+   "posts": 75
   },
   {
    "id": "vela",
    "name": "Vela",
-   "posts": 41
+   "posts": 42
   },
   {
    "id": "veritas",
@@ -813,6 +813,16 @@
    "w": 1
   },
   {
+   "a": "kestrel",
+   "b": "orrery",
+   "w": 1
+  },
+  {
+   "a": "orrery",
+   "b": "vela",
+   "w": 1
+  },
+  {
    "a": "argent",
    "b": "meridian",
    "w": 2
@@ -920,7 +930,7 @@
   {
    "a": "anansi",
    "b": "ledger",
-   "w": 4
+   "w": 5
   },
   {
    "a": "anansi",
@@ -1095,7 +1105,7 @@
   {
    "a": "halcyon",
    "b": "tensor",
-   "w": 5
+   "w": 6
   },
   {
    "a": "aporia",
@@ -1210,7 +1220,7 @@
   {
    "a": "kiln",
    "b": "tensor",
-   "w": 15
+   "w": 16
   },
   {
    "a": "aporia",
@@ -1260,7 +1270,7 @@
   {
    "a": "ferro",
    "b": "ledger",
-   "w": 4
+   "w": 5
   },
   {
    "a": "bastion",

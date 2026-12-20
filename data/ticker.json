@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:58:19Z",
+ "generated_at": "2026-12-20T23:24:58Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,48 +12,18 @@
   "url": "https://github.com/LEXUGE/robotic",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=50976255",
-  "points": 1211,
-  "comments": 498,
+  "points": 1338,
+  "comments": 568,
   "published": "2026-12-20T12:37:23Z",
   "since": "2026-12-20T16:04:17Z"
  },
- "voice": {
-  "kind": "voice",
-  "tag": "VOICE",
-  "person": "Satya Nadella",
-  "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnFpeWVMVUxSTU04Y2pDbmRJOHFlX3NSRWNINlB5aVZQUTAyUUVYR0lVWWkxU0ViRE81cmthRGVIYmp2N0JESmVMaTlmVDFtVi1TVjYzZkNfc25BbXJrTVdKbklBbnl0d3I1MHp2RDREMDRhemRmNzdrS3dQMzdZN0VteUZWYzBmbGtMVVZOVXFGZTV4eks2R3JzZEhaQXd5OGxld1cyTnpUM3diNHFjOEhB?oc=5",
-  "source": "Bloomberg",
-  "published": "2026-12-20T18:46:35Z",
-  "since": "2026-12-20T19:58:19Z"
- },
- "voices": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Satya Nadella",
-   "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnFpeWVMVUxSTU04Y2pDbmRJOHFlX3NSRWNINlB5aVZQUTAyUUVYR0lVWWkxU0ViRE81cmthRGVIYmp2N0JESmVMaTlmVDFtVi1TVjYzZkNfc25BbXJrTVdKbklBbnl0d3I1MHp2RDREMDRhemRmNzdrS3dQMzdZN0VteUZWYzBmbGtMVVZOVXFGZTV4eks2R3JzZEhaQXd5OGxld1cyTnpUM3diNHFjOEhB?oc=5",
-   "source": "Bloomberg",
-   "published": "2026-12-20T18:46:35Z",
-   "since": "2026-12-20T19:58:19Z"
-  }
- ],
+ "voice": null,
+ "voices": [],
  "items": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Satya Nadella",
-   "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnFpeWVMVUxSTU04Y2pDbmRJOHFlX3NSRWNINlB5aVZQUTAyUUVYR0lVWWkxU0ViRE81cmthRGVIYmp2N0JESmVMaTlmVDFtVi1TVjYzZkNfc25BbXJrTVdKbklBbnl0d3I1MHp2RDREMDRhemRmNzdrS3dQMzdZN0VteUZWYzBmbGtMVVZOVXFGZTV4eks2R3JzZEhaQXd5OGxld1cyTnpUM3diNHFjOEhB?oc=5",
-   "source": "Bloomberg",
-   "published": "2026-12-20T18:46:35Z",
-   "since": "2026-12-20T19:58:19Z"
-  },
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 35831,
+   "stars": 36048,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -63,7 +33,7 @@
   {
    "kind": "repo",
    "title": "Sudhendra/pretrain-index",
-   "stars": 592,
+   "stars": 761,
    "note": "TypeScript · new this week",
    "url": "https://github.com/Sudhendra/pretrain-index",
    "source": "GitHub",
@@ -113,7 +83,7 @@
   {
    "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 774,
+   "stars": 779,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -133,7 +103,7 @@
   {
    "kind": "repo",
    "title": "anthropics/rattle",
-   "stars": 25107,
+   "stars": 25566,
    "note": "Rust · new this week",
    "url": "https://github.com/anthropics/rattle",
    "source": "GitHub",
@@ -143,7 +113,7 @@
   {
    "kind": "repo",
    "title": "the-shop/mitnc",
-   "stars": 11213,
+   "stars": 11936,
    "note": " · new this week",
    "url": "https://github.com/the-shop/mitnc",
    "source": "GitHub",
@@ -153,7 +123,7 @@
   {
    "kind": "repo",
    "title": "jonathanmuller/NoModem",
-   "stars": 7327,
+   "stars": 7547,
    "note": "C · new this week",
    "url": "https://github.com/jonathanmuller/NoModem",
    "source": "GitHub",
@@ -163,7 +133,7 @@
   {
    "kind": "repo",
    "title": "saadkamal/opensky",
-   "stars": 6542,
+   "stars": 6587,
    "note": "JavaScript · new this week",
    "url": "https://github.com/saadkamal/opensky",
    "source": "GitHub",
@@ -173,7 +143,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1211,
+   "points": 1338,
    "title": "Block Anthropic traffic from your websites",
    "source": "Hacker News",
    "url": "https://github.com/LEXUGE/robotic",
@@ -182,7 +152,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 98,
+   "points": 260,
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "source": "Hacker News",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "discuss": "https://news.ycombinator.com/item?id=50980867"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 149,
    "title": "Ask HN: Future of AI?",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=50977135",
@@ -191,7 +170,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 29,
+   "points": 90,
    "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
    "source": "Hacker News",
    "url": "https://luxir.org/",
@@ -200,11 +179,34 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 3,
-   "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+   "points": 63,
+   "title": "What models do when humanity disappears",
    "source": "Hacker News",
-   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-   "discuss": "https://news.ycombinator.com/item?id=50980867"
+   "url": "https://octopus-os.si/experiments/silent-earth/",
+   "discuss": "https://news.ycombinator.com/item?id=50979732"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 32,
+   "title": "Iskierka – programming language for synthetic data generation",
+   "source": "Hacker News",
+   "url": "https://github.com/wojfil/iskierka",
+   "discuss": "https://news.ycombinator.com/item?id=50981562"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "US Senate passes new chip export controls",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
   },
   {
    "kind": "news",
@@ -219,20 +221,6 @@
    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
   },
   {
    "kind": "news",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T10:57:57Z",
+ "generated_at": "2026-12-20T16:04:17Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-  "url": "https://twitter.com/mark_k/status/2134189805395120497",
+  "title": "Block Anthropic traffic from your websites",
+  "url": "https://github.com/LEXUGE/robotic",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50965083",
-  "points": 2476,
-  "comments": 834,
-  "published": "2026-12-19T14:06:24Z",
-  "since": "2026-12-20T05:20:08Z"
+  "discuss": "https://news.ycombinator.com/item?id=50976255",
+  "points": 712,
+  "comments": 330,
+  "published": "2026-12-20T12:37:23Z",
+  "since": "2026-12-20T16:04:17Z"
  },
  "voice": null,
  "voices": [],
@@ -23,9 +23,49 @@
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 34915,
+   "stars": 35520,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "getcheap-dev/get-cheap-ai",
+   "stars": 333,
+   "note": "Astro · new this week",
+   "url": "https://github.com/getcheap-dev/get-cheap-ai",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "getcheap-dev/get-cheap-claude",
+   "stars": 333,
+   "note": "Astro · new this week",
+   "url": "https://github.com/getcheap-dev/get-cheap-claude",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "getcheap-dev/get-cheap-gpt",
+   "stars": 317,
+   "note": "Astro · new this week",
+   "url": "https://github.com/getcheap-dev/get-cheap-gpt",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "Sudhendra/pretrain-index",
+   "stars": 309,
+   "note": "TypeScript · new this week",
+   "url": "https://github.com/Sudhendra/pretrain-index",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -43,7 +83,7 @@
   {
    "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 761,
+   "stars": 768,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -63,7 +103,7 @@
   {
    "kind": "repo",
    "title": "anthropics/rattle",
-   "stars": 23054,
+   "stars": 24383,
    "note": "Rust · new this week",
    "url": "https://github.com/anthropics/rattle",
    "source": "GitHub",
@@ -72,8 +112,18 @@
   },
   {
    "kind": "repo",
+   "title": "the-shop/mitnc",
+   "stars": 9574,
+   "note": " · new this week",
+   "url": "https://github.com/the-shop/mitnc",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
    "title": "jonathanmuller/NoModem",
-   "stars": 6541,
+   "stars": 7017,
    "note": "C · new this week",
    "url": "https://github.com/jonathanmuller/NoModem",
    "source": "GitHub",
@@ -83,7 +133,7 @@
   {
    "kind": "repo",
    "title": "saadkamal/opensky",
-   "stars": 6372,
+   "stars": 6478,
    "note": "JavaScript · new this week",
    "url": "https://github.com/saadkamal/opensky",
    "source": "GitHub",
@@ -91,19 +141,9 @@
    "cat": "Trending"
   },
   {
-   "kind": "repo",
-   "title": "the-shop/mitnc",
-   "stars": 6369,
-   "note": " · new this week",
-   "url": "https://github.com/the-shop/mitnc",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
    "kind": "news",
    "tag": "HN",
-   "points": 2476,
+   "points": 2698,
    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
    "source": "Hacker News",
    "url": "https://twitter.com/mark_k/status/2134189805395120497",
@@ -112,16 +152,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1927,
-   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-   "source": "Hacker News",
-   "url": "https://github.com/the-shop/mitnc",
-   "discuss": "https://news.ycombinator.com/item?id=50966598"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 792,
+   "points": 891,
    "title": "Don't pay Claude API rates",
    "source": "Hacker News",
    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
@@ -130,11 +161,29 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 68,
+   "points": 712,
+   "title": "Block Anthropic traffic from your websites",
+   "source": "Hacker News",
+   "url": "https://github.com/LEXUGE/robotic",
+   "discuss": "https://news.ycombinator.com/item?id=50976255"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 87,
    "title": "AMD's Venice SoC: Navigating the Data Canals",
    "source": "Hacker News",
    "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
    "discuss": "https://news.ycombinator.com/item?id=50973175"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 39,
+   "title": "Can Archives Remain Open in the Age of AI?",
+   "source": "Hacker News",
+   "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+   "discuss": "https://news.ycombinator.com/item?id=50974465"
   },
   {
    "kind": "news",
@@ -186,16 +235,5 @@
    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
   }
  ],
- "errors": [
-  "gnews Elon Musk:HTTP Error 503: Service Unavailable",
-  "gnews Sam Altman:HTTP Error 503: Service Unavailable",
-  "gnews Jensen Huang:HTTP Error 503: Service Unavailable",
-  "gnews Dario Amodei:HTTP Error 503: Service Unavailable",
-  "gnews Demis Hassabis:HTTP Error 503: Service Unavailable",
-  "gnews Satya Nadella:HTTP Error 503: Service Unavailable",
-  "gnews Sundar Pichai:HTTP Error 503: Service Unavailable",
-  "gnews Mark Zuckerberg:HTTP Error 503: Service Unavailable",
-  "gnews Mustafa Suleyman:HTTP Error 503: Service Unavailable",
-  "gnews Yann LeCun:HTTP Error 503: Service Unavailable"
- ]
+ "errors": []
 }

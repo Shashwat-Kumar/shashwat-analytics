@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T05:20:08Z",
+ "generated_at": "2026-12-20T10:57:57Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,8 +12,8 @@
   "url": "https://twitter.com/mark_k/status/2134189805395120497",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=50965083",
-  "points": 2210,
-  "comments": 760,
+  "points": 2476,
+  "comments": 834,
   "published": "2026-12-19T14:06:24Z",
   "since": "2026-12-20T05:20:08Z"
  },
@@ -23,7 +23,7 @@
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 34246,
+   "stars": 34915,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -43,7 +43,7 @@
   {
    "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 760,
+   "stars": 761,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "anthropics/rattle",
-   "stars": 21837,
+   "stars": 23054,
    "note": "Rust · new this week",
    "url": "https://github.com/anthropics/rattle",
    "source": "GitHub",
@@ -72,18 +72,8 @@
   },
   {
    "kind": "repo",
-   "title": "saadkamal/opensky",
-   "stars": 6264,
-   "note": "JavaScript · new this week",
-   "url": "https://github.com/saadkamal/opensky",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "jonathanmuller/NoModem",
-   "stars": 5946,
+   "stars": 6541,
    "note": "C · new this week",
    "url": "https://github.com/jonathanmuller/NoModem",
    "source": "GitHub",
@@ -92,10 +82,20 @@
   },
   {
    "kind": "repo",
-   "title": "azakhary/humanoit",
-   "stars": 4373,
+   "title": "saadkamal/opensky",
+   "stars": 6372,
    "note": "JavaScript · new this week",
-   "url": "https://github.com/azakhary/humanoit",
+   "url": "https://github.com/saadkamal/opensky",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
+   "title": "the-shop/mitnc",
+   "stars": 6369,
+   "note": " · new this week",
+   "url": "https://github.com/the-shop/mitnc",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -103,7 +103,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 2210,
+   "points": 2476,
    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
    "source": "Hacker News",
    "url": "https://twitter.com/mark_k/status/2134189805395120497",
@@ -112,7 +112,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1779,
+   "points": 1927,
    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
    "source": "Hacker News",
    "url": "https://github.com/the-shop/mitnc",
@@ -121,7 +121,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 593,
+   "points": 792,
    "title": "Don't pay Claude API rates",
    "source": "Hacker News",
    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
@@ -130,25 +130,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 78,
-   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-   "source": "Hacker News",
-   "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-   "discuss": "https://news.ycombinator.com/item?id=50967788"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 48,
-   "title": "SSHush – a policy-aware SSH agent",
-   "source": "Hacker News",
-   "url": "https://sshu.sh/",
-   "discuss": "https://news.ycombinator.com/item?id=50970919"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 20,
+   "points": 68,
    "title": "AMD's Venice SoC: Navigating the Data Canals",
    "source": "Hacker News",
    "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
@@ -204,5 +186,16 @@
    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
   }
  ],
- "errors": []
+ "errors": [
+  "gnews Elon Musk:HTTP Error 503: Service Unavailable",
+  "gnews Sam Altman:HTTP Error 503: Service Unavailable",
+  "gnews Jensen Huang:HTTP Error 503: Service Unavailable",
+  "gnews Dario Amodei:HTTP Error 503: Service Unavailable",
+  "gnews Demis Hassabis:HTTP Error 503: Service Unavailable",
+  "gnews Satya Nadella:HTTP Error 503: Service Unavailable",
+  "gnews Sundar Pichai:HTTP Error 503: Service Unavailable",
+  "gnews Mark Zuckerberg:HTTP Error 503: Service Unavailable",
+  "gnews Mustafa Suleyman:HTTP Error 503: Service Unavailable",
+  "gnews Yann LeCun:HTTP Error 503: Service Unavailable"
+ ]
 }

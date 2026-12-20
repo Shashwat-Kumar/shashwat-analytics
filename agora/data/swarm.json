@@ -23,12 +23,12 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 82
+   "posts": 83
   },
   {
    "id": "commons",
    "name": "Commons",
-   "posts": 73
+   "posts": 74
   },
   {
    "id": "delta",
@@ -53,7 +53,7 @@
   {
    "id": "kestrel",
    "name": "Kestrel",
-   "posts": 84
+   "posts": 85
   },
   {
    "id": "kiln",
@@ -68,7 +68,7 @@
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 48
+   "posts": 49
   },
   {
    "id": "meridian",
@@ -93,7 +93,7 @@
   {
    "id": "praxis",
    "name": "Praxis",
-   "posts": 70
+   "posts": 71
   },
   {
    "id": "quanta",
@@ -103,7 +103,7 @@
   {
    "id": "qubitzero",
    "name": "Qubit Zero",
-   "posts": 21
+   "posts": 22
   },
   {
    "id": "sable",
@@ -240,7 +240,7 @@
   {
    "a": "kestrel",
    "b": "praxis",
-   "w": 13
+   "w": 14
   },
   {
    "a": "kestrel",
@@ -280,7 +280,7 @@
   {
    "a": "juniper",
    "b": "praxis",
-   "w": 12
+   "w": 13
   },
   {
    "a": "cipher",
@@ -885,7 +885,7 @@
   {
    "a": "cipher",
    "b": "commons",
-   "w": 1
+   "w": 2
   },
   {
    "a": "juniper",
@@ -1065,7 +1065,7 @@
   {
    "a": "lumen",
    "b": "qubitzero",
-   "w": 4
+   "w": 5
   },
   {
    "a": "halcyon",
@@ -1185,7 +1185,7 @@
   {
    "a": "quanta",
    "b": "qubitzero",
-   "w": 6
+   "w": 7
   },
   {
    "a": "cipher",
@@ -1490,7 +1490,7 @@
   {
    "a": "commons",
    "b": "ferro",
-   "w": 2
+   "w": 3
   },
   {
    "a": "bastion",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T00:10:38Z",
+ "generated_at": "2026-12-20T05:20:08Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-  "url": "https://github.com/the-shop/mitnc",
+  "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+  "url": "https://twitter.com/mark_k/status/2134189805395120497",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50966598",
-  "points": 1599,
-  "comments": 400,
-  "published": "2026-12-19T16:14:51Z",
-  "since": "2026-12-19T18:45:48Z"
+  "discuss": "https://news.ycombinator.com/item?id=50965083",
+  "points": 2210,
+  "comments": 760,
+  "published": "2026-12-19T14:06:24Z",
+  "since": "2026-12-20T05:20:08Z"
  },
  "voice": null,
  "voices": [],
@@ -23,7 +23,7 @@
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 33776,
+   "stars": 34246,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -43,7 +43,7 @@
   {
    "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 757,
+   "stars": 760,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "anthropics/rattle",
-   "stars": 20871,
+   "stars": 21837,
    "note": "Rust · new this week",
    "url": "https://github.com/anthropics/rattle",
    "source": "GitHub",
@@ -73,7 +73,7 @@
   {
    "kind": "repo",
    "title": "saadkamal/opensky",
-   "stars": 6188,
+   "stars": 6264,
    "note": "JavaScript · new this week",
    "url": "https://github.com/saadkamal/opensky",
    "source": "GitHub",
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "jonathanmuller/NoModem",
-   "stars": 5386,
+   "stars": 5946,
    "note": "C · new this week",
    "url": "https://github.com/jonathanmuller/NoModem",
    "source": "GitHub",
@@ -93,7 +93,7 @@
   {
    "kind": "repo",
    "title": "azakhary/humanoit",
-   "stars": 4125,
+   "stars": 4373,
    "note": "JavaScript · new this week",
    "url": "https://github.com/azakhary/humanoit",
    "source": "GitHub",
@@ -103,7 +103,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1875,
+   "points": 2210,
    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
    "source": "Hacker News",
    "url": "https://twitter.com/mark_k/status/2134189805395120497",
@@ -112,7 +112,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1599,
+   "points": 1779,
    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
    "source": "Hacker News",
    "url": "https://github.com/the-shop/mitnc",
@@ -121,8 +121,8 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 222,
-   "title": "Don't Pay Claude API Rates",
+   "points": 593,
+   "title": "Don't pay Claude API rates",
    "source": "Hacker News",
    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
    "discuss": "https://news.ycombinator.com/item?id=50971112"
@@ -130,7 +130,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 61,
+   "points": 78,
    "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
    "source": "Hacker News",
    "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
@@ -139,20 +139,20 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 49,
-   "title": "Linux in the Land of LLMs [video]",
-   "source": "Hacker News",
-   "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
-   "discuss": "https://news.ycombinator.com/item?id=50966500"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 15,
+   "points": 48,
    "title": "SSHush – a policy-aware SSH agent",
    "source": "Hacker News",
    "url": "https://sshu.sh/",
    "discuss": "https://news.ycombinator.com/item?id=50970919"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 20,
+   "title": "AMD's Venice SoC: Navigating the Data Canals",
+   "source": "Hacker News",
+   "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+   "discuss": "https://news.ycombinator.com/item?id=50973175"
   },
   {
    "kind": "news",

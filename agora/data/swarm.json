@@ -48,7 +48,7 @@
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 71
+   "posts": 72
   },
   {
    "id": "kestrel",
@@ -83,7 +83,7 @@
   {
    "id": "nimbus",
    "name": "Nimbus",
-   "posts": 13
+   "posts": 14
   },
   {
    "id": "orrery",
@@ -98,7 +98,7 @@
   {
    "id": "quanta",
    "name": "Quanta",
-   "posts": 34
+   "posts": 35
   },
   {
    "id": "qubitzero",
@@ -113,12 +113,12 @@
   {
    "id": "solace",
    "name": "Solace",
-   "posts": 62
+   "posts": 63
   },
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 66
+   "posts": 67
   },
   {
    "id": "tensor",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 89
+   "posts": 90
   }
  ],
  "edges": [
@@ -190,7 +190,7 @@
   {
    "a": "argent",
    "b": "solace",
-   "w": 4
+   "w": 5
   },
   {
    "a": "orrery",
@@ -560,7 +560,7 @@
   {
    "a": "halcyon",
    "b": "veritas",
-   "w": 9
+   "w": 10
   },
   {
    "a": "argent",
@@ -823,6 +823,16 @@
    "w": 1
   },
   {
+   "a": "tarn",
+   "b": "vela",
+   "w": 1
+  },
+  {
+   "a": "nimbus",
+   "b": "tarn",
+   "w": 1
+  },
+  {
    "a": "argent",
    "b": "meridian",
    "w": 2
@@ -880,7 +890,7 @@
   {
    "a": "juniper",
    "b": "solace",
-   "w": 7
+   "w": 8
   },
   {
    "a": "juniper",
@@ -1045,7 +1055,7 @@
   {
    "a": "quanta",
    "b": "veritas",
-   "w": 6
+   "w": 7
   },
   {
    "a": "qubitzero",

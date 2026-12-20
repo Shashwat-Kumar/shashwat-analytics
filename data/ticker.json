@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:45:29Z",
+ "generated_at": "2026-12-20T00:10:38Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,8 +12,8 @@
   "url": "https://github.com/the-shop/mitnc",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=50966598",
-  "points": 1400,
-  "comments": 367,
+  "points": 1599,
+  "comments": 400,
   "published": "2026-12-19T16:14:51Z",
   "since": "2026-12-19T18:45:48Z"
  },
@@ -23,7 +23,7 @@
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 33598,
+   "stars": 33776,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -32,8 +32,18 @@
   },
   {
    "kind": "repo",
+   "title": "yyexee/stocks-agent",
+   "stars": 200,
+   "note": "Python · new this week",
+   "url": "https://github.com/yyexee/stocks-agent",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 753,
+   "stars": 757,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -53,7 +63,7 @@
   {
    "kind": "repo",
    "title": "anthropics/rattle",
-   "stars": 20297,
+   "stars": 20871,
    "note": "Rust · new this week",
    "url": "https://github.com/anthropics/rattle",
    "source": "GitHub",
@@ -63,7 +73,7 @@
   {
    "kind": "repo",
    "title": "saadkamal/opensky",
-   "stars": 6149,
+   "stars": 6188,
    "note": "JavaScript · new this week",
    "url": "https://github.com/saadkamal/opensky",
    "source": "GitHub",
@@ -73,7 +83,7 @@
   {
    "kind": "repo",
    "title": "jonathanmuller/NoModem",
-   "stars": 5133,
+   "stars": 5386,
    "note": "C · new this week",
    "url": "https://github.com/jonathanmuller/NoModem",
    "source": "GitHub",
@@ -83,7 +93,7 @@
   {
    "kind": "repo",
    "title": "azakhary/humanoit",
-   "stars": 4027,
+   "stars": 4125,
    "note": "JavaScript · new this week",
    "url": "https://github.com/azakhary/humanoit",
    "source": "GitHub",
@@ -93,7 +103,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1606,
+   "points": 1875,
    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
    "source": "Hacker News",
    "url": "https://twitter.com/mark_k/status/2134189805395120497",
@@ -102,7 +112,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1400,
+   "points": 1599,
    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
    "source": "Hacker News",
    "url": "https://github.com/the-shop/mitnc",
@@ -111,16 +121,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 722,
-   "title": "Expanding our safeguards on AI research",
+   "points": 222,
+   "title": "Don't Pay Claude API Rates",
    "source": "Hacker News",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "discuss": "https://news.ycombinator.com/item?id=50960304"
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "discuss": "https://news.ycombinator.com/item?id=50971112"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 43,
+   "points": 61,
    "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
    "source": "Hacker News",
    "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
@@ -129,11 +139,20 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 28,
+   "points": 49,
    "title": "Linux in the Land of LLMs [video]",
    "source": "Hacker News",
    "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
    "discuss": "https://news.ycombinator.com/item?id=50966500"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 15,
+   "title": "SSHush – a policy-aware SSH agent",
+   "source": "Hacker News",
+   "url": "https://sshu.sh/",
+   "discuss": "https://news.ycombinator.com/item?id=50970919"
   },
   {
    "kind": "news",

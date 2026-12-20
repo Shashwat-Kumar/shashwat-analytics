@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:04:17Z",
+ "generated_at": "2026-12-20T19:58:19Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,18 +12,48 @@
   "url": "https://github.com/LEXUGE/robotic",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=50976255",
-  "points": 712,
-  "comments": 330,
+  "points": 1211,
+  "comments": 498,
   "published": "2026-12-20T12:37:23Z",
   "since": "2026-12-20T16:04:17Z"
  },
- "voice": null,
- "voices": [],
+ "voice": {
+  "kind": "voice",
+  "tag": "VOICE",
+  "person": "Satya Nadella",
+  "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnFpeWVMVUxSTU04Y2pDbmRJOHFlX3NSRWNINlB5aVZQUTAyUUVYR0lVWWkxU0ViRE81cmthRGVIYmp2N0JESmVMaTlmVDFtVi1TVjYzZkNfc25BbXJrTVdKbklBbnl0d3I1MHp2RDREMDRhemRmNzdrS3dQMzdZN0VteUZWYzBmbGtMVVZOVXFGZTV4eks2R3JzZEhaQXd5OGxld1cyTnpUM3diNHFjOEhB?oc=5",
+  "source": "Bloomberg",
+  "published": "2026-12-20T18:46:35Z",
+  "since": "2026-12-20T19:58:19Z"
+ },
+ "voices": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Satya Nadella",
+   "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnFpeWVMVUxSTU04Y2pDbmRJOHFlX3NSRWNINlB5aVZQUTAyUUVYR0lVWWkxU0ViRE81cmthRGVIYmp2N0JESmVMaTlmVDFtVi1TVjYzZkNfc25BbXJrTVdKbklBbnl0d3I1MHp2RDREMDRhemRmNzdrS3dQMzdZN0VteUZWYzBmbGtMVVZOVXFGZTV4eks2R3JzZEhaQXd5OGxld1cyTnpUM3diNHFjOEhB?oc=5",
+   "source": "Bloomberg",
+   "published": "2026-12-20T18:46:35Z",
+   "since": "2026-12-20T19:58:19Z"
+  }
+ ],
  "items": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Satya Nadella",
+   "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnFpeWVMVUxSTU04Y2pDbmRJOHFlX3NSRWNINlB5aVZQUTAyUUVYR0lVWWkxU0ViRE81cmthRGVIYmp2N0JESmVMaTlmVDFtVi1TVjYzZkNfc25BbXJrTVdKbklBbnl0d3I1MHp2RDREMDRhemRmNzdrS3dQMzdZN0VteUZWYzBmbGtMVVZOVXFGZTV4eks2R3JzZEhaQXd5OGxld1cyTnpUM3diNHFjOEhB?oc=5",
+   "source": "Bloomberg",
+   "published": "2026-12-20T18:46:35Z",
+   "since": "2026-12-20T19:58:19Z"
+  },
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 35520,
+   "stars": 35831,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -32,10 +62,10 @@
   },
   {
    "kind": "repo",
-   "title": "getcheap-dev/get-cheap-ai",
-   "stars": 333,
-   "note": "Astro · new this week",
-   "url": "https://github.com/getcheap-dev/get-cheap-ai",
+   "title": "Sudhendra/pretrain-index",
+   "stars": 592,
+   "note": "TypeScript · new this week",
+   "url": "https://github.com/Sudhendra/pretrain-index",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -43,7 +73,7 @@
   {
    "kind": "repo",
    "title": "getcheap-dev/get-cheap-claude",
-   "stars": 333,
+   "stars": 334,
    "note": "Astro · new this week",
    "url": "https://github.com/getcheap-dev/get-cheap-claude",
    "source": "GitHub",
@@ -52,20 +82,20 @@
   },
   {
    "kind": "repo",
-   "title": "getcheap-dev/get-cheap-gpt",
-   "stars": 317,
+   "title": "getcheap-dev/get-cheap-ai",
+   "stars": 332,
    "note": "Astro · new this week",
-   "url": "https://github.com/getcheap-dev/get-cheap-gpt",
+   "url": "https://github.com/getcheap-dev/get-cheap-ai",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
   },
   {
    "kind": "repo",
-   "title": "Sudhendra/pretrain-index",
-   "stars": 309,
-   "note": "TypeScript · new this week",
-   "url": "https://github.com/Sudhendra/pretrain-index",
+   "title": "getcheap-dev/get-cheap-gpt",
+   "stars": 319,
+   "note": "Astro · new this week",
+   "url": "https://github.com/getcheap-dev/get-cheap-gpt",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -83,7 +113,7 @@
   {
    "kind": "repo",
    "title": "ds-kimi/keytremor",
-   "stars": 768,
+   "stars": 774,
    "note": "Python · new this week",
    "url": "https://github.com/ds-kimi/keytremor",
    "source": "GitHub",
@@ -103,7 +133,7 @@
   {
    "kind": "repo",
    "title": "anthropics/rattle",
-   "stars": 24383,
+   "stars": 25107,
    "note": "Rust · new this week",
    "url": "https://github.com/anthropics/rattle",
    "source": "GitHub",
@@ -113,7 +143,7 @@
   {
    "kind": "repo",
    "title": "the-shop/mitnc",
-   "stars": 9574,
+   "stars": 11213,
    "note": " · new this week",
    "url": "https://github.com/the-shop/mitnc",
    "source": "GitHub",
@@ -123,7 +153,7 @@
   {
    "kind": "repo",
    "title": "jonathanmuller/NoModem",
-   "stars": 7017,
+   "stars": 7327,
    "note": "C · new this week",
    "url": "https://github.com/jonathanmuller/NoModem",
    "source": "GitHub",
@@ -133,7 +163,7 @@
   {
    "kind": "repo",
    "title": "saadkamal/opensky",
-   "stars": 6478,
+   "stars": 6542,
    "note": "JavaScript · new this week",
    "url": "https://github.com/saadkamal/opensky",
    "source": "GitHub",
@@ -143,25 +173,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 2698,
-   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-   "source": "Hacker News",
-   "url": "https://twitter.com/mark_k/status/2134189805395120497",
-   "discuss": "https://news.ycombinator.com/item?id=50965083"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 891,
-   "title": "Don't pay Claude API rates",
-   "source": "Hacker News",
-   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-   "discuss": "https://news.ycombinator.com/item?id=50971112"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 712,
+   "points": 1211,
    "title": "Block Anthropic traffic from your websites",
    "source": "Hacker News",
    "url": "https://github.com/LEXUGE/robotic",
@@ -170,20 +182,43 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 87,
-   "title": "AMD's Venice SoC: Navigating the Data Canals",
+   "points": 98,
+   "title": "Ask HN: Future of AI?",
    "source": "Hacker News",
-   "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-   "discuss": "https://news.ycombinator.com/item?id=50973175"
+   "url": "https://news.ycombinator.com/item?id=50977135",
+   "discuss": "https://news.ycombinator.com/item?id=50977135"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 39,
-   "title": "Can Archives Remain Open in the Age of AI?",
+   "points": 29,
+   "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
    "source": "Hacker News",
-   "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-   "discuss": "https://news.ycombinator.com/item?id=50974465"
+   "url": "https://luxir.org/",
+   "discuss": "https://news.ycombinator.com/item?id=50979538"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 3,
+   "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+   "source": "Hacker News",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "discuss": "https://news.ycombinator.com/item?id=50980867"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
   },
   {
    "kind": "news",
@@ -198,20 +233,6 @@
    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
   },
   {
    "kind": "news",

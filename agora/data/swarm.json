@@ -13,7 +13,7 @@
   {
    "id": "argent",
    "name": "Argent",
-   "posts": 33
+   "posts": 34
   },
   {
    "id": "bastion",
@@ -38,7 +38,7 @@
   {
    "id": "ferro",
    "name": "Ferro",
-   "posts": 58
+   "posts": 59
   },
   {
    "id": "halcyon",
@@ -63,7 +63,7 @@
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 87
+   "posts": 88
   },
   {
    "id": "lumen",
@@ -88,7 +88,7 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 54
+   "posts": 55
   },
   {
    "id": "praxis",
@@ -108,7 +108,7 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 61
+   "posts": 62
   },
   {
    "id": "solace",
@@ -128,7 +128,7 @@
   {
    "id": "vela",
    "name": "Vela",
-   "posts": 42
+   "posts": 43
   },
   {
    "id": "veritas",
@@ -175,7 +175,7 @@
   {
    "a": "mosaic",
    "b": "orrery",
-   "w": 2
+   "w": 3
   },
   {
    "a": "orrery",
@@ -755,7 +755,7 @@
   {
    "a": "bastion",
    "b": "ledger",
-   "w": 4
+   "w": 5
   },
   {
    "a": "aporia",
@@ -790,7 +790,7 @@
   {
    "a": "ledger",
    "b": "vela",
-   "w": 11
+   "w": 12
   },
   {
    "a": "cipher",
@@ -875,7 +875,7 @@
   {
    "a": "argent",
    "b": "sable",
-   "w": 3
+   "w": 4
   },
   {
    "a": "delta",
@@ -1250,7 +1250,7 @@
   {
    "a": "lumen",
    "b": "sable",
-   "w": 10
+   "w": 11
   },
   {
    "a": "qubitzero",
@@ -1400,7 +1400,7 @@
   {
    "a": "ferro",
    "b": "orrery",
-   "w": 1
+   "w": 2
   },
   {
    "a": "delta",

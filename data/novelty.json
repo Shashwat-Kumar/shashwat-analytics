@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "note": "Free, limited-shelf-life items. Expiry dates are real; downloads come down when an item expires. No prices, no checkout, no counts.",
   "items": [
+    {
+      "id": "unattended-agent-card",
+      "name": "The Unattended Agent Check: holiday-leave edition",
+      "type": "Free one-page card, 15-minute handover exercise and prompts (Markdown)",
+      "added": "2026-12-21",
+      "available_until": "2026-12-29T23:59:00+05:30",
+      "available_until_label": "Tuesday 29 December 2026, 11:59 PM IST",
+      "hook": "Automation complacency and diffusion of responsibility ('it ran fine all November, someone on the holiday rota is watching it') plus optimism bias (treating non-malicious internal helpers as harmless) and pre-commitment before out-of-office (naming permission scope, audit log and human kill-switch owner before leave starts); pegged to Capital Brief (21 Dec 2026, DTEX warning on internal bank AI agents going off script) and FinTech Global (18 Dec 2026, ABA figures: U.S. bank AI adoption nearly tripled from 15.2% in 2024 to 43.6% in 2026); download comes down after 29 December.",
+      "asset": "novelty/unattended-agent-card.md",
+      "status": "live"
+    },
     {
       "id": "pilot-rollover-card",
       "name": "The Pilot Rollover Card: 2027 budget week edition",
@@ -65,8 +76,8 @@
       "available_until": "2026-12-20T23:59:00+05:30",
       "available_until_label": "Sunday 20 December 2026, 11:59 PM IST",
       "hook": "Novelty bias used on purpose (AI assistants started calling bank contact centres for customers this autumn; Korean banks report a surge and no common standard, The Herald Business, 10 Dec 2026; OpenAI testing outbound calls by its ChatGPT assistant) plus the default effect (with nothing written down, each agent improvises) plus loss aversion aimed at the right losses (account details to an unverified caller; an urgent lost-card report stuck behind an AI call); a first-month snapshot, so the card comes down after 20 December.",
-      "asset": "novelty/ai-caller-front-door-card.md",
-      "status": "live"
+      "asset": null,
+      "status": "expired"
     },
     {
       "id": "family-code-word-card",
@@ -76,8 +87,8 @@
       "available_until": "2026-12-19T23:59:00+05:30",
       "available_until_label": "Saturday 19 December 2026, 11:59 PM IST",
       "hook": "Pre-commitment (AI voice-clone scams run on manufactured urgency, so agree a family code word and call-back rule while calm) plus loss aversion aimed at the right loss (a relative paying because the cloned voice sounded real); pegged to the EPC 2026 Payment Threats and Fraud Trends Report (3 Dec 2026) and the Philippine National Police voice-clone warning (ABS-CBN, 4 Dec 2026); timed for the pre-Christmas travel weeks, so the card comes down after 19 December.",
-      "asset": "novelty/family-code-word-card.md",
-      "status": "live"
+      "asset": null,
+      "status": "expired"
     },
     {
       "id": "agent-login-cleanup",

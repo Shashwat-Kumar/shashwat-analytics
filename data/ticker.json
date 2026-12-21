@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:24:58Z",
+ "generated_at": "2026-12-21T02:36:09Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,22 +8,52 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Block Anthropic traffic from your websites",
-  "url": "https://github.com/LEXUGE/robotic",
+  "title": "Anthropic's developer backlash has officially broken a GitHub record",
+  "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50976255",
-  "points": 1338,
-  "comments": 568,
-  "published": "2026-12-20T12:37:23Z",
-  "since": "2026-12-20T16:04:17Z"
+  "discuss": "https://news.ycombinator.com/item?id=50983734",
+  "points": 141,
+  "comments": 87,
+  "published": "2026-12-21T00:50:08Z",
+  "since": "2026-12-21T02:36:09Z"
  },
- "voice": null,
- "voices": [],
+ "voice": {
+  "kind": "voice",
+  "tag": "VOICE",
+  "person": "Satya Nadella",
+  "title": "‘Give defenders a head start’: Amid spike in cyberattacks, Nadella calls for experts to get priority access to AI models",
+  "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQa0tSQkhtS3FvenU3MFpuMU1HenpRQ1ZHSkhMaklQSXNyeVgzak5nWDJUS2Vzam1KTE5aSkFTM21GWjY2ZFFuZjJlRGItN05kT0M5Q2NwQjBjaE90MzVTSXlMZE9ySHo3dTh3OGtMMTk1SUl1ckNFZnRSd1BfSmU1djB1LWpMeUIzWEp6akxCdTBYZ1B3NmRTWHZDZGY5Wk1Zb1l5Ql9hUXZwanpyUjQ4Zy1NTnpiUEw4YzhMT2Nvb3pQTHBQNEJqQTZRVDg2U0Q4TVY4TTVUbFBuM2pIbWN6a0NQWjNOZFVuV2M1enpGRWpiRmlQd3Ytb3VFclpfYXB2TG4weXhfUFczaEcwb0RJNTlQZFdQeG_SAZwCQVVfeXFMTTVmM2l1ZHg4cS0zSm9BWmxGa3pCVm9ZWUJtQ2VObWo2cTV1d0tkVXd2S3VkQlN2eFdFQnA2NVE1RERQTnIyRTlNVTY1azYwU0NocWpoME91aUplMXFjMDZYTkcyWFMza2MybEhsOGdqZ1QwLUhRXzYzeDE0NVgxeUVVZlRmemhUYTk3UUhWRHdacjJTRUp0bHBBTVlpbU1JRVRPY2xXUVU5enlxZlFmUkFleUFSR1RqNmhlbTFWb3RyRk00SWt4cVdYSHZxQTBfOWNTUzdQNjJLOGpDVnJXNUY3WGE2RnNEZWhoM0RteEJQSFlpbnQ3NVFxR2NsVXNvdGY0WEVWS0ZXaGJvUTRKQ1I0aUtIMTBhWjBMSmM?oc=5",
+  "source": "Livemint",
+  "published": "2026-12-21T02:14:57Z",
+  "since": "2026-12-21T02:36:09Z"
+ },
+ "voices": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Satya Nadella",
+   "title": "‘Give defenders a head start’: Amid spike in cyberattacks, Nadella calls for experts to get priority access to AI models",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQa0tSQkhtS3FvenU3MFpuMU1HenpRQ1ZHSkhMaklQSXNyeVgzak5nWDJUS2Vzam1KTE5aSkFTM21GWjY2ZFFuZjJlRGItN05kT0M5Q2NwQjBjaE90MzVTSXlMZE9ySHo3dTh3OGtMMTk1SUl1ckNFZnRSd1BfSmU1djB1LWpMeUIzWEp6akxCdTBYZ1B3NmRTWHZDZGY5Wk1Zb1l5Ql9hUXZwanpyUjQ4Zy1NTnpiUEw4YzhMT2Nvb3pQTHBQNEJqQTZRVDg2U0Q4TVY4TTVUbFBuM2pIbWN6a0NQWjNOZFVuV2M1enpGRWpiRmlQd3Ytb3VFclpfYXB2TG4weXhfUFczaEcwb0RJNTlQZFdQeG_SAZwCQVVfeXFMTTVmM2l1ZHg4cS0zSm9BWmxGa3pCVm9ZWUJtQ2VObWo2cTV1d0tkVXd2S3VkQlN2eFdFQnA2NVE1RERQTnIyRTlNVTY1azYwU0NocWpoME91aUplMXFjMDZYTkcyWFMza2MybEhsOGdqZ1QwLUhRXzYzeDE0NVgxeUVVZlRmemhUYTk3UUhWRHdacjJTRUp0bHBBTVlpbU1JRVRPY2xXUVU5enlxZlFmUkFleUFSR1RqNmhlbTFWb3RyRk00SWt4cVdYSHZxQTBfOWNTUzdQNjJLOGpDVnJXNUY3WGE2RnNEZWhoM0RteEJQSFlpbnQ3NVFxR2NsVXNvdGY0WEVWS0ZXaGJvUTRKQ1I0aUtIMTBhWjBMSmM?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-21T02:14:57Z",
+   "since": "2026-12-21T02:36:09Z"
+  }
+ ],
  "items": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Satya Nadella",
+   "title": "‘Give defenders a head start’: Amid spike in cyberattacks, Nadella calls for experts to get priority access to AI models",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQa0tSQkhtS3FvenU3MFpuMU1HenpRQ1ZHSkhMaklQSXNyeVgzak5nWDJUS2Vzam1KTE5aSkFTM21GWjY2ZFFuZjJlRGItN05kT0M5Q2NwQjBjaE90MzVTSXlMZE9ySHo3dTh3OGtMMTk1SUl1ckNFZnRSd1BfSmU1djB1LWpMeUIzWEp6akxCdTBYZ1B3NmRTWHZDZGY5Wk1Zb1l5Ql9hUXZwanpyUjQ4Zy1NTnpiUEw4YzhMT2Nvb3pQTHBQNEJqQTZRVDg2U0Q4TVY4TTVUbFBuM2pIbWN6a0NQWjNOZFVuV2M1enpGRWpiRmlQd3Ytb3VFclpfYXB2TG4weXhfUFczaEcwb0RJNTlQZFdQeG_SAZwCQVVfeXFMTTVmM2l1ZHg4cS0zSm9BWmxGa3pCVm9ZWUJtQ2VObWo2cTV1d0tkVXd2S3VkQlN2eFdFQnA2NVE1RERQTnIyRTlNVTY1azYwU0NocWpoME91aUplMXFjMDZYTkcyWFMza2MybEhsOGdqZ1QwLUhRXzYzeDE0NVgxeUVVZlRmemhUYTk3UUhWRHdacjJTRUp0bHBBTVlpbU1JRVRPY2xXUVU5enlxZlFmUkFleUFSR1RqNmhlbTFWb3RyRk00SWt4cVdYSHZxQTBfOWNTUzdQNjJLOGpDVnJXNUY3WGE2RnNEZWhoM0RteEJQSFlpbnQ3NVFxR2NsVXNvdGY0WEVWS0ZXaGJvUTRKQ1I0aUtIMTBhWjBMSmM?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-21T02:14:57Z",
+   "since": "2026-12-21T02:36:09Z"
+  },
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 36048,
+   "stars": 36360,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -33,39 +63,9 @@
   {
    "kind": "repo",
    "title": "Sudhendra/pretrain-index",
-   "stars": 761,
+   "stars": 956,
    "note": "TypeScript · new this week",
    "url": "https://github.com/Sudhendra/pretrain-index",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "getcheap-dev/get-cheap-claude",
-   "stars": 334,
-   "note": "Astro · new this week",
-   "url": "https://github.com/getcheap-dev/get-cheap-claude",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "getcheap-dev/get-cheap-ai",
-   "stars": 332,
-   "note": "Astro · new this week",
-   "url": "https://github.com/getcheap-dev/get-cheap-ai",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "getcheap-dev/get-cheap-gpt",
-   "stars": 319,
-   "note": "Astro · new this week",
-   "url": "https://github.com/getcheap-dev/get-cheap-gpt",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -82,28 +82,8 @@
   },
   {
    "kind": "repo",
-   "title": "ds-kimi/keytremor",
-   "stars": 779,
-   "note": "Python · new this week",
-   "url": "https://github.com/ds-kimi/keytremor",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "Linus-Ma/CryptoPerpML",
-   "stars": 355,
-   "note": "Python · new this week",
-   "url": "https://github.com/Linus-Ma/CryptoPerpML",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "anthropics/rattle",
-   "stars": 25566,
+   "stars": 26109,
    "note": "Rust · new this week",
    "url": "https://github.com/anthropics/rattle",
    "source": "GitHub",
@@ -113,7 +93,7 @@
   {
    "kind": "repo",
    "title": "the-shop/mitnc",
-   "stars": 11936,
+   "stars": 13294,
    "note": " · new this week",
    "url": "https://github.com/the-shop/mitnc",
    "source": "GitHub",
@@ -123,7 +103,7 @@
   {
    "kind": "repo",
    "title": "jonathanmuller/NoModem",
-   "stars": 7547,
+   "stars": 7755,
    "note": "C · new this week",
    "url": "https://github.com/jonathanmuller/NoModem",
    "source": "GitHub",
@@ -132,10 +112,10 @@
   },
   {
    "kind": "repo",
-   "title": "saadkamal/opensky",
-   "stars": 6587,
+   "title": "azakhary/humanoit",
+   "stars": 5501,
    "note": "JavaScript · new this week",
-   "url": "https://github.com/saadkamal/opensky",
+   "url": "https://github.com/azakhary/humanoit",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -143,7 +123,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1338,
+   "points": 1410,
    "title": "Block Anthropic traffic from your websites",
    "source": "Hacker News",
    "url": "https://github.com/LEXUGE/robotic",
@@ -152,7 +132,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 260,
+   "points": 512,
    "title": "I got a live feed of everyone's Gemini chat titles",
    "source": "Hacker News",
    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
@@ -161,16 +141,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 149,
-   "title": "Ask HN: Future of AI?",
+   "points": 141,
+   "title": "Anthropic's developer backlash has officially broken a GitHub record",
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50977135",
-   "discuss": "https://news.ycombinator.com/item?id=50977135"
+   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+   "discuss": "https://news.ycombinator.com/item?id=50983734"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 90,
+   "points": 116,
    "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
    "source": "Hacker News",
    "url": "https://luxir.org/",
@@ -179,20 +159,45 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 63,
-   "title": "What models do when humanity disappears",
+   "points": 111,
+   "title": "Goodbye, Anthropic",
    "source": "Hacker News",
-   "url": "https://octopus-os.si/experiments/silent-earth/",
-   "discuss": "https://news.ycombinator.com/item?id=50979732"
+   "url": "https://verne.sh/goodbye-anthropic/",
+   "discuss": "https://news.ycombinator.com/item?id=50983207"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 32,
+   "points": 58,
    "title": "Iskierka – programming language for synthetic data generation",
    "source": "Hacker News",
    "url": "https://github.com/wojfil/iskierka",
    "discuss": "https://news.ycombinator.com/item?id=50981562"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 57,
+   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "source": "Hacker News",
+   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "discuss": "https://news.ycombinator.com/item?id=50983657"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 50,
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "source": "Hacker News",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "discuss": "https://news.ycombinator.com/item?id=50984048"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
   },
   {
    "kind": "news",
@@ -214,13 +219,6 @@
    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
   },
   {
    "kind": "news",

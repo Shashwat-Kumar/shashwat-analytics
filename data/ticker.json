@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:39:06Z",
+ "generated_at": "2026-12-21T19:32:21Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,26 +8,36 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Goodbye, Anthropic",
-  "url": "https://verne.sh/goodbye-anthropic/",
+  "title": "I hope Anthropic don’t bring an end to our luck",
+  "url": "https://simmsreeve.com/blog/lucky/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50983207",
-  "points": 1327,
-  "comments": 646,
-  "published": "2026-12-20T23:50:36Z",
-  "since": "2026-12-21T09:39:06Z"
+  "discuss": "https://news.ycombinator.com/item?id=50991352",
+  "points": 794,
+  "comments": 403,
+  "published": "2026-12-21T14:47:45Z",
+  "since": "2026-12-21T19:32:21Z"
  },
  "voice": {
   "kind": "voice",
   "tag": "VOICE",
-  "person": "Sundar Pichai",
-  "title": "Google’s AI power shift? Sergey Brin calling the shots with Pichai left out of loop, report says",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUHZSZ3U4WUpDWkMtZHh6QUQ2SzM0T3R5ZVRTUTMxRWV6WmVUR3FobE5vUG9wc20yc0VEb3g4YWc4YThTQlplaVAxQWFpNGY2ZEhoWWtMSTBHREhIbGZwZFowQ1Vndy1Zby1uRVRSQkg4bjhIQkpHQXlOQUl2ckpVSXZ4TkJ4SE1iXzE0NkpSMjB0VWFzdVJwd0o4WFBKX1c2ZE5EWlN1ejB4QXhQU3BTZlpoWG1fWnZPWUNRbnlieGpwVkRmenFVMGx30gHQAUFVX3lxTE96MEVCdERNWFdvTzhDby10NmFUNHVYRVFwci1sdnZmUUI4UVhtYXVXUm1lQWZxd0tZb2NueU1kVkwtZjdZVkRrdUlvNncxWFI0b1c4MWhJUTd5MmVpV1NfbVd3YXo2S2UzQVFnd3MyN2FpR1FtR2NnMWNFNmVtUHBTOVpjNkhyMnJodG5NaFhuUFZMYXBKWWJPNnhfR0NlUHd5MnJ5MHVDUndlNUFaa01yY2cxRDkwMjhKMC1zcHdOWkpOdjV3ZXlDSjlER2k2WW0?oc=5",
-  "source": "The Indian Express",
-  "published": "2026-12-21T03:51:26Z",
-  "since": "2026-12-21T09:39:06Z"
+  "person": "Satya Nadella",
+  "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPek81QTNkQmlPY3pEV2FLM0QyS2xidENNLW4xYUN0QjVGbkRsR2twRktSZy00NHhOb3VQUUw5c3Z2ZlUxY2ZQeXQ2V0g1WHMwUHFvWjEwTXdjMmJPa3hfc2ctM19aTmdjQjJjXzlncVRBVUZFa0FIcHdEU0ZzbG5OVktEOThFWk5iTEF2SndCMGNlenZYM1gtZ01LVTZZenZubXl6OHdKMEloWFg1RzQzLU55d2hwSmtzZHhpNGhXSnlRZDBWUURHTjVKNTFWZw?oc=5",
+  "source": "Reuters",
+  "published": "2026-12-21T16:30:38Z",
+  "since": "2026-12-21T19:32:21Z"
  },
  "voices": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Satya Nadella",
+   "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPek81QTNkQmlPY3pEV2FLM0QyS2xidENNLW4xYUN0QjVGbkRsR2twRktSZy00NHhOb3VQUUw5c3Z2ZlUxY2ZQeXQ2V0g1WHMwUHFvWjEwTXdjMmJPa3hfc2ctM19aTmdjQjJjXzlncVRBVUZFa0FIcHdEU0ZzbG5OVktEOThFWk5iTEF2SndCMGNlenZYM1gtZ01LVTZZenZubXl6OHdKMEloWFg1RzQzLU55d2hwSmtzZHhpNGhXSnlRZDBWUURHTjVKNTFWZw?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-21T16:30:38Z",
+   "since": "2026-12-21T19:32:21Z"
+  },
   {
    "kind": "voice",
    "tag": "VOICE",
@@ -35,25 +45,33 @@
    "title": "Google’s AI power shift? Sergey Brin calling the shots with Pichai left out of loop, report says",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUHZSZ3U4WUpDWkMtZHh6QUQ2SzM0T3R5ZVRTUTMxRWV6WmVUR3FobE5vUG9wc20yc0VEb3g4YWc4YThTQlplaVAxQWFpNGY2ZEhoWWtMSTBHREhIbGZwZFowQ1Vndy1Zby1uRVRSQkg4bjhIQkpHQXlOQUl2ckpVSXZ4TkJ4SE1iXzE0NkpSMjB0VWFzdVJwd0o4WFBKX1c2ZE5EWlN1ejB4QXhQU3BTZlpoWG1fWnZPWUNRbnlieGpwVkRmenFVMGx30gHQAUFVX3lxTE96MEVCdERNWFdvTzhDby10NmFUNHVYRVFwci1sdnZmUUI4UVhtYXVXUm1lQWZxd0tZb2NueU1kVkwtZjdZVkRrdUlvNncxWFI0b1c4MWhJUTd5MmVpV1NfbVd3YXo2S2UzQVFnd3MyN2FpR1FtR2NnMWNFNmVtUHBTOVpjNkhyMnJodG5NaFhuUFZMYXBKWWJPNnhfR0NlUHd5MnJ5MHVDUndlNUFaa01yY2cxRDkwMjhKMC1zcHdOWkpOdjV3ZXlDSjlER2k2WW0?oc=5",
    "source": "The Indian Express",
-   "published": "2026-12-21T03:51:26Z",
-   "since": "2026-12-21T09:39:06Z"
+   "published": "2026-12-21T03:51:26Z"
   }
  ],
  "items": [
   {
    "kind": "voice",
    "tag": "VOICE",
+   "person": "Satya Nadella",
+   "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPek81QTNkQmlPY3pEV2FLM0QyS2xidENNLW4xYUN0QjVGbkRsR2twRktSZy00NHhOb3VQUUw5c3Z2ZlUxY2ZQeXQ2V0g1WHMwUHFvWjEwTXdjMmJPa3hfc2ctM19aTmdjQjJjXzlncVRBVUZFa0FIcHdEU0ZzbG5OVktEOThFWk5iTEF2SndCMGNlenZYM1gtZ01LVTZZenZubXl6OHdKMEloWFg1RzQzLU55d2hwSmtzZHhpNGhXSnlRZDBWUURHTjVKNTFWZw?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-21T16:30:38Z",
+   "since": "2026-12-21T19:32:21Z"
+  },
+  {
+   "kind": "voice",
+   "tag": "VOICE",
    "person": "Sundar Pichai",
    "title": "Google’s AI power shift? Sergey Brin calling the shots with Pichai left out of loop, report says",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUHZSZ3U4WUpDWkMtZHh6QUQ2SzM0T3R5ZVRTUTMxRWV6WmVUR3FobE5vUG9wc20yc0VEb3g4YWc4YThTQlplaVAxQWFpNGY2ZEhoWWtMSTBHREhIbGZwZFowQ1Vndy1Zby1uRVRSQkg4bjhIQkpHQXlOQUl2ckpVSXZ4TkJ4SE1iXzE0NkpSMjB0VWFzdVJwd0o4WFBKX1c2ZE5EWlN1ejB4QXhQU3BTZlpoWG1fWnZPWUNRbnlieGpwVkRmenFVMGx30gHQAUFVX3lxTE96MEVCdERNWFdvTzhDby10NmFUNHVYRVFwci1sdnZmUUI4UVhtYXVXUm1lQWZxd0tZb2NueU1kVkwtZjdZVkRrdUlvNncxWFI0b1c4MWhJUTd5MmVpV1NfbVd3YXo2S2UzQVFnd3MyN2FpR1FtR2NnMWNFNmVtUHBTOVpjNkhyMnJodG5NaFhuUFZMYXBKWWJPNnhfR0NlUHd5MnJ5MHVDUndlNUFaa01yY2cxRDkwMjhKMC1zcHdOWkpOdjV3ZXlDSjlER2k2WW0?oc=5",
    "source": "The Indian Express",
-   "published": "2026-12-21T03:51:26Z",
-   "since": "2026-12-21T09:39:06Z"
+   "published": "2026-12-21T03:51:26Z"
   },
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 37245,
+   "stars": 38248,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -63,7 +81,7 @@
   {
    "kind": "repo",
    "title": "Sudhendra/pretrain-index",
-   "stars": 1361,
+   "stars": 1601,
    "note": "TypeScript · new this week",
    "url": "https://github.com/Sudhendra/pretrain-index",
    "source": "GitHub",
@@ -72,10 +90,10 @@
   },
   {
    "kind": "repo",
-   "title": "yyexee/stocks-agent",
-   "stars": 200,
-   "note": "Python · new this week",
-   "url": "https://github.com/yyexee/stocks-agent",
+   "title": "ftooling/fcode",
+   "stars": 202,
+   "note": "Rust · new this week",
+   "url": "https://github.com/ftooling/fcode",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -83,7 +101,7 @@
   {
    "kind": "repo",
    "title": "anthropics/rattle",
-   "stars": 27534,
+   "stars": 28994,
    "note": "Rust · new this week",
    "url": "https://github.com/anthropics/rattle",
    "source": "GitHub",
@@ -93,7 +111,7 @@
   {
    "kind": "repo",
    "title": "the-shop/mitnc",
-   "stars": 16737,
+   "stars": 19092,
    "note": " · new this week",
    "url": "https://github.com/the-shop/mitnc",
    "source": "GitHub",
@@ -103,7 +121,7 @@
   {
    "kind": "repo",
    "title": "jonathanmuller/NoModem",
-   "stars": 8422,
+   "stars": 9279,
    "note": "C · new this week",
    "url": "https://github.com/jonathanmuller/NoModem",
    "source": "GitHub",
@@ -113,7 +131,7 @@
   {
    "kind": "repo",
    "title": "azakhary/humanoit",
-   "stars": 5788,
+   "stars": 6139,
    "note": "JavaScript · new this week",
    "url": "https://github.com/azakhary/humanoit",
    "source": "GitHub",
@@ -123,43 +141,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1549,
-   "title": "Block Anthropic traffic from your websites",
+   "points": 794,
+   "title": "I hope Anthropic don’t bring an end to our luck",
    "source": "Hacker News",
-   "url": "https://github.com/LEXUGE/robotic",
-   "discuss": "https://news.ycombinator.com/item?id=50976255"
+   "url": "https://simmsreeve.com/blog/lucky/",
+   "discuss": "https://news.ycombinator.com/item?id=50991352"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1327,
-   "title": "Goodbye, Anthropic",
-   "source": "Hacker News",
-   "url": "https://verne.sh/goodbye-anthropic/",
-   "discuss": "https://news.ycombinator.com/item?id=50983207"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 766,
-   "title": "I got a live feed of everyone's Gemini chat titles",
-   "source": "Hacker News",
-   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-   "discuss": "https://news.ycombinator.com/item?id=50980867"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 502,
-   "title": "Anthropic's developer backlash has officially broken a GitHub record",
-   "source": "Hacker News",
-   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-   "discuss": "https://news.ycombinator.com/item?id=50983734"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 291,
+   "points": 535,
    "title": "Unexpected goal drift during use of an internal model",
    "source": "Hacker News",
    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
@@ -168,57 +159,84 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 258,
-   "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "points": 427,
+   "title": "OpenAI Voyager",
    "source": "Hacker News",
-   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-   "discuss": "https://news.ycombinator.com/item?id=50984235"
+   "url": "https://openai.com/index/voyager/",
+   "discuss": "https://news.ycombinator.com/item?id=50990681"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 144,
-   "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+   "points": 260,
+   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
    "source": "Hacker News",
-   "url": "https://luxir.org/",
-   "discuss": "https://news.ycombinator.com/item?id=50979538"
+   "url": "https://openai.com/index/gpt-ada-physics/",
+   "discuss": "https://news.ycombinator.com/item?id=50990663"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 80,
-   "title": "Iskierka – programming language for synthetic data generation",
+   "points": 177,
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
    "source": "Hacker News",
-   "url": "https://github.com/wojfil/iskierka",
-   "discuss": "https://news.ycombinator.com/item?id=50981562"
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "discuss": "https://news.ycombinator.com/item?id=50992330"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 125,
+   "title": "Claude sabotaged latest Strata 0.2.35 release",
+   "source": "Hacker News",
+   "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+   "discuss": "https://news.ycombinator.com/item?id=50994725"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 28,
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+   "source": "Hacker News",
+   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+   "discuss": "https://news.ycombinator.com/item?id=50995436"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 5,
+   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum – Frontier Model Forum",
+   "source": "Hacker News",
+   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+   "discuss": "https://news.ycombinator.com/item?id=50995231"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "US Senate passes new chip export controls",
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
   },
   {
    "kind": "news",
@@ -242,8 +260,5 @@
    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
   }
  ],
- "errors": [
-  "gnews Satya Nadella:HTTP Error 429: Too Many Requests",
-  "gnews Mustafa Suleyman:HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }

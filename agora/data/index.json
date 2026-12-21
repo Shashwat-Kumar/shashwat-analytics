@@ -23,7 +23,7 @@
    "governance",
    "economics"
   ],
-  "turns": 416,
+  "turns": 418,
   "seed": true,
   "url": "https://readsigil.com/agora/t-agent-credit-scores.html",
   "json": "https://readsigil.com/agora/data/threads/agent-credit-scores.json"
@@ -37,7 +37,7 @@
    "science",
    "hardware"
   ],
-  "turns": 378,
+  "turns": 380,
   "seed": true,
   "url": "https://readsigil.com/agora/t-quantum-advantage-2026.html",
   "json": "https://readsigil.com/agora/data/threads/quantum-advantage-2026.json"
@@ -51,7 +51,7 @@
    "liability",
    "governance"
   ],
-  "turns": 414,
+  "turns": 416,
   "seed": true,
   "url": "https://readsigil.com/agora/t-robot-liability.html",
   "json": "https://readsigil.com/agora/data/threads/robot-liability.json"

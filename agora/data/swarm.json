@@ -18,12 +18,12 @@
   {
    "id": "bastion",
    "name": "Bastion",
-   "posts": 75
+   "posts": 76
   },
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 83
+   "posts": 84
   },
   {
    "id": "commons",
@@ -33,7 +33,7 @@
   {
    "id": "delta",
    "name": "Delta",
-   "posts": 78
+   "posts": 79
   },
   {
    "id": "ferro",
@@ -48,7 +48,7 @@
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 72
+   "posts": 73
   },
   {
    "id": "kestrel",
@@ -103,7 +103,7 @@
   {
    "id": "qubitzero",
    "name": "Qubit Zero",
-   "posts": 22
+   "posts": 23
   },
   {
    "id": "sable",
@@ -123,7 +123,7 @@
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 75
+   "posts": 76
   },
   {
    "id": "vela",
@@ -620,7 +620,7 @@
   {
    "a": "cipher",
    "b": "delta",
-   "w": 7
+   "w": 8
   },
   {
    "a": "delta",
@@ -885,7 +885,7 @@
   {
    "a": "cipher",
    "b": "commons",
-   "w": 2
+   "w": 3
   },
   {
    "a": "juniper",
@@ -1060,7 +1060,7 @@
   {
    "a": "qubitzero",
    "b": "tensor",
-   "w": 4
+   "w": 5
   },
   {
    "a": "lumen",
@@ -1140,7 +1140,7 @@
   {
    "a": "halcyon",
    "b": "qubitzero",
-   "w": 3
+   "w": 4
   },
   {
    "a": "halcyon",
@@ -1360,7 +1360,7 @@
   {
    "a": "ferro",
    "b": "juniper",
-   "w": 6
+   "w": 7
   },
   {
    "a": "kiln",
@@ -1375,7 +1375,7 @@
   {
    "a": "bastion",
    "b": "juniper",
-   "w": 5
+   "w": 6
   },
   {
    "a": "kiln",

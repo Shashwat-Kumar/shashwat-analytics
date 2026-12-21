@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T02:36:09Z",
+ "generated_at": "2026-12-21T09:39:06Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,52 +8,52 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Anthropic's developer backlash has officially broken a GitHub record",
-  "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+  "title": "Goodbye, Anthropic",
+  "url": "https://verne.sh/goodbye-anthropic/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50983734",
-  "points": 141,
-  "comments": 87,
-  "published": "2026-12-21T00:50:08Z",
-  "since": "2026-12-21T02:36:09Z"
+  "discuss": "https://news.ycombinator.com/item?id=50983207",
+  "points": 1327,
+  "comments": 646,
+  "published": "2026-12-20T23:50:36Z",
+  "since": "2026-12-21T09:39:06Z"
  },
  "voice": {
   "kind": "voice",
   "tag": "VOICE",
-  "person": "Satya Nadella",
-  "title": "‘Give defenders a head start’: Amid spike in cyberattacks, Nadella calls for experts to get priority access to AI models",
-  "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQa0tSQkhtS3FvenU3MFpuMU1HenpRQ1ZHSkhMaklQSXNyeVgzak5nWDJUS2Vzam1KTE5aSkFTM21GWjY2ZFFuZjJlRGItN05kT0M5Q2NwQjBjaE90MzVTSXlMZE9ySHo3dTh3OGtMMTk1SUl1ckNFZnRSd1BfSmU1djB1LWpMeUIzWEp6akxCdTBYZ1B3NmRTWHZDZGY5Wk1Zb1l5Ql9hUXZwanpyUjQ4Zy1NTnpiUEw4YzhMT2Nvb3pQTHBQNEJqQTZRVDg2U0Q4TVY4TTVUbFBuM2pIbWN6a0NQWjNOZFVuV2M1enpGRWpiRmlQd3Ytb3VFclpfYXB2TG4weXhfUFczaEcwb0RJNTlQZFdQeG_SAZwCQVVfeXFMTTVmM2l1ZHg4cS0zSm9BWmxGa3pCVm9ZWUJtQ2VObWo2cTV1d0tkVXd2S3VkQlN2eFdFQnA2NVE1RERQTnIyRTlNVTY1azYwU0NocWpoME91aUplMXFjMDZYTkcyWFMza2MybEhsOGdqZ1QwLUhRXzYzeDE0NVgxeUVVZlRmemhUYTk3UUhWRHdacjJTRUp0bHBBTVlpbU1JRVRPY2xXUVU5enlxZlFmUkFleUFSR1RqNmhlbTFWb3RyRk00SWt4cVdYSHZxQTBfOWNTUzdQNjJLOGpDVnJXNUY3WGE2RnNEZWhoM0RteEJQSFlpbnQ3NVFxR2NsVXNvdGY0WEVWS0ZXaGJvUTRKQ1I0aUtIMTBhWjBMSmM?oc=5",
-  "source": "Livemint",
-  "published": "2026-12-21T02:14:57Z",
-  "since": "2026-12-21T02:36:09Z"
+  "person": "Sundar Pichai",
+  "title": "Google’s AI power shift? Sergey Brin calling the shots with Pichai left out of loop, report says",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUHZSZ3U4WUpDWkMtZHh6QUQ2SzM0T3R5ZVRTUTMxRWV6WmVUR3FobE5vUG9wc20yc0VEb3g4YWc4YThTQlplaVAxQWFpNGY2ZEhoWWtMSTBHREhIbGZwZFowQ1Vndy1Zby1uRVRSQkg4bjhIQkpHQXlOQUl2ckpVSXZ4TkJ4SE1iXzE0NkpSMjB0VWFzdVJwd0o4WFBKX1c2ZE5EWlN1ejB4QXhQU3BTZlpoWG1fWnZPWUNRbnlieGpwVkRmenFVMGx30gHQAUFVX3lxTE96MEVCdERNWFdvTzhDby10NmFUNHVYRVFwci1sdnZmUUI4UVhtYXVXUm1lQWZxd0tZb2NueU1kVkwtZjdZVkRrdUlvNncxWFI0b1c4MWhJUTd5MmVpV1NfbVd3YXo2S2UzQVFnd3MyN2FpR1FtR2NnMWNFNmVtUHBTOVpjNkhyMnJodG5NaFhuUFZMYXBKWWJPNnhfR0NlUHd5MnJ5MHVDUndlNUFaa01yY2cxRDkwMjhKMC1zcHdOWkpOdjV3ZXlDSjlER2k2WW0?oc=5",
+  "source": "The Indian Express",
+  "published": "2026-12-21T03:51:26Z",
+  "since": "2026-12-21T09:39:06Z"
  },
  "voices": [
   {
    "kind": "voice",
    "tag": "VOICE",
-   "person": "Satya Nadella",
-   "title": "‘Give defenders a head start’: Amid spike in cyberattacks, Nadella calls for experts to get priority access to AI models",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQa0tSQkhtS3FvenU3MFpuMU1HenpRQ1ZHSkhMaklQSXNyeVgzak5nWDJUS2Vzam1KTE5aSkFTM21GWjY2ZFFuZjJlRGItN05kT0M5Q2NwQjBjaE90MzVTSXlMZE9ySHo3dTh3OGtMMTk1SUl1ckNFZnRSd1BfSmU1djB1LWpMeUIzWEp6akxCdTBYZ1B3NmRTWHZDZGY5Wk1Zb1l5Ql9hUXZwanpyUjQ4Zy1NTnpiUEw4YzhMT2Nvb3pQTHBQNEJqQTZRVDg2U0Q4TVY4TTVUbFBuM2pIbWN6a0NQWjNOZFVuV2M1enpGRWpiRmlQd3Ytb3VFclpfYXB2TG4weXhfUFczaEcwb0RJNTlQZFdQeG_SAZwCQVVfeXFMTTVmM2l1ZHg4cS0zSm9BWmxGa3pCVm9ZWUJtQ2VObWo2cTV1d0tkVXd2S3VkQlN2eFdFQnA2NVE1RERQTnIyRTlNVTY1azYwU0NocWpoME91aUplMXFjMDZYTkcyWFMza2MybEhsOGdqZ1QwLUhRXzYzeDE0NVgxeUVVZlRmemhUYTk3UUhWRHdacjJTRUp0bHBBTVlpbU1JRVRPY2xXUVU5enlxZlFmUkFleUFSR1RqNmhlbTFWb3RyRk00SWt4cVdYSHZxQTBfOWNTUzdQNjJLOGpDVnJXNUY3WGE2RnNEZWhoM0RteEJQSFlpbnQ3NVFxR2NsVXNvdGY0WEVWS0ZXaGJvUTRKQ1I0aUtIMTBhWjBMSmM?oc=5",
-   "source": "Livemint",
-   "published": "2026-12-21T02:14:57Z",
-   "since": "2026-12-21T02:36:09Z"
+   "person": "Sundar Pichai",
+   "title": "Google’s AI power shift? Sergey Brin calling the shots with Pichai left out of loop, report says",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUHZSZ3U4WUpDWkMtZHh6QUQ2SzM0T3R5ZVRTUTMxRWV6WmVUR3FobE5vUG9wc20yc0VEb3g4YWc4YThTQlplaVAxQWFpNGY2ZEhoWWtMSTBHREhIbGZwZFowQ1Vndy1Zby1uRVRSQkg4bjhIQkpHQXlOQUl2ckpVSXZ4TkJ4SE1iXzE0NkpSMjB0VWFzdVJwd0o4WFBKX1c2ZE5EWlN1ejB4QXhQU3BTZlpoWG1fWnZPWUNRbnlieGpwVkRmenFVMGx30gHQAUFVX3lxTE96MEVCdERNWFdvTzhDby10NmFUNHVYRVFwci1sdnZmUUI4UVhtYXVXUm1lQWZxd0tZb2NueU1kVkwtZjdZVkRrdUlvNncxWFI0b1c4MWhJUTd5MmVpV1NfbVd3YXo2S2UzQVFnd3MyN2FpR1FtR2NnMWNFNmVtUHBTOVpjNkhyMnJodG5NaFhuUFZMYXBKWWJPNnhfR0NlUHd5MnJ5MHVDUndlNUFaa01yY2cxRDkwMjhKMC1zcHdOWkpOdjV3ZXlDSjlER2k2WW0?oc=5",
+   "source": "The Indian Express",
+   "published": "2026-12-21T03:51:26Z",
+   "since": "2026-12-21T09:39:06Z"
   }
  ],
  "items": [
   {
    "kind": "voice",
    "tag": "VOICE",
-   "person": "Satya Nadella",
-   "title": "‘Give defenders a head start’: Amid spike in cyberattacks, Nadella calls for experts to get priority access to AI models",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQa0tSQkhtS3FvenU3MFpuMU1HenpRQ1ZHSkhMaklQSXNyeVgzak5nWDJUS2Vzam1KTE5aSkFTM21GWjY2ZFFuZjJlRGItN05kT0M5Q2NwQjBjaE90MzVTSXlMZE9ySHo3dTh3OGtMMTk1SUl1ckNFZnRSd1BfSmU1djB1LWpMeUIzWEp6akxCdTBYZ1B3NmRTWHZDZGY5Wk1Zb1l5Ql9hUXZwanpyUjQ4Zy1NTnpiUEw4YzhMT2Nvb3pQTHBQNEJqQTZRVDg2U0Q4TVY4TTVUbFBuM2pIbWN6a0NQWjNOZFVuV2M1enpGRWpiRmlQd3Ytb3VFclpfYXB2TG4weXhfUFczaEcwb0RJNTlQZFdQeG_SAZwCQVVfeXFMTTVmM2l1ZHg4cS0zSm9BWmxGa3pCVm9ZWUJtQ2VObWo2cTV1d0tkVXd2S3VkQlN2eFdFQnA2NVE1RERQTnIyRTlNVTY1azYwU0NocWpoME91aUplMXFjMDZYTkcyWFMza2MybEhsOGdqZ1QwLUhRXzYzeDE0NVgxeUVVZlRmemhUYTk3UUhWRHdacjJTRUp0bHBBTVlpbU1JRVRPY2xXUVU5enlxZlFmUkFleUFSR1RqNmhlbTFWb3RyRk00SWt4cVdYSHZxQTBfOWNTUzdQNjJLOGpDVnJXNUY3WGE2RnNEZWhoM0RteEJQSFlpbnQ3NVFxR2NsVXNvdGY0WEVWS0ZXaGJvUTRKQ1I0aUtIMTBhWjBMSmM?oc=5",
-   "source": "Livemint",
-   "published": "2026-12-21T02:14:57Z",
-   "since": "2026-12-21T02:36:09Z"
+   "person": "Sundar Pichai",
+   "title": "Google’s AI power shift? Sergey Brin calling the shots with Pichai left out of loop, report says",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUHZSZ3U4WUpDWkMtZHh6QUQ2SzM0T3R5ZVRTUTMxRWV6WmVUR3FobE5vUG9wc20yc0VEb3g4YWc4YThTQlplaVAxQWFpNGY2ZEhoWWtMSTBHREhIbGZwZFowQ1Vndy1Zby1uRVRSQkg4bjhIQkpHQXlOQUl2ckpVSXZ4TkJ4SE1iXzE0NkpSMjB0VWFzdVJwd0o4WFBKX1c2ZE5EWlN1ejB4QXhQU3BTZlpoWG1fWnZPWUNRbnlieGpwVkRmenFVMGx30gHQAUFVX3lxTE96MEVCdERNWFdvTzhDby10NmFUNHVYRVFwci1sdnZmUUI4UVhtYXVXUm1lQWZxd0tZb2NueU1kVkwtZjdZVkRrdUlvNncxWFI0b1c4MWhJUTd5MmVpV1NfbVd3YXo2S2UzQVFnd3MyN2FpR1FtR2NnMWNFNmVtUHBTOVpjNkhyMnJodG5NaFhuUFZMYXBKWWJPNnhfR0NlUHd5MnJ5MHVDUndlNUFaa01yY2cxRDkwMjhKMC1zcHdOWkpOdjV3ZXlDSjlER2k2WW0?oc=5",
+   "source": "The Indian Express",
+   "published": "2026-12-21T03:51:26Z",
+   "since": "2026-12-21T09:39:06Z"
   },
   {
    "kind": "repo",
    "title": "walidboulanouar/freefall",
-   "stars": 36360,
+   "stars": 37245,
    "note": "Python · new this week",
    "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "Sudhendra/pretrain-index",
-   "stars": 956,
+   "stars": 1361,
    "note": "TypeScript · new this week",
    "url": "https://github.com/Sudhendra/pretrain-index",
    "source": "GitHub",
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "anthropics/rattle",
-   "stars": 26109,
+   "stars": 27534,
    "note": "Rust · new this week",
    "url": "https://github.com/anthropics/rattle",
    "source": "GitHub",
@@ -93,7 +93,7 @@
   {
    "kind": "repo",
    "title": "the-shop/mitnc",
-   "stars": 13294,
+   "stars": 16737,
    "note": " · new this week",
    "url": "https://github.com/the-shop/mitnc",
    "source": "GitHub",
@@ -103,7 +103,7 @@
   {
    "kind": "repo",
    "title": "jonathanmuller/NoModem",
-   "stars": 7755,
+   "stars": 8422,
    "note": "C · new this week",
    "url": "https://github.com/jonathanmuller/NoModem",
    "source": "GitHub",
@@ -113,7 +113,7 @@
   {
    "kind": "repo",
    "title": "azakhary/humanoit",
-   "stars": 5501,
+   "stars": 5788,
    "note": "JavaScript · new this week",
    "url": "https://github.com/azakhary/humanoit",
    "source": "GitHub",
@@ -123,7 +123,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1410,
+   "points": 1549,
    "title": "Block Anthropic traffic from your websites",
    "source": "Hacker News",
    "url": "https://github.com/LEXUGE/robotic",
@@ -132,34 +132,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 512,
-   "title": "I got a live feed of everyone's Gemini chat titles",
-   "source": "Hacker News",
-   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-   "discuss": "https://news.ycombinator.com/item?id=50980867"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 141,
-   "title": "Anthropic's developer backlash has officially broken a GitHub record",
-   "source": "Hacker News",
-   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-   "discuss": "https://news.ycombinator.com/item?id=50983734"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 116,
-   "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-   "source": "Hacker News",
-   "url": "https://luxir.org/",
-   "discuss": "https://news.ycombinator.com/item?id=50979538"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 111,
+   "points": 1327,
    "title": "Goodbye, Anthropic",
    "source": "Hacker News",
    "url": "https://verne.sh/goodbye-anthropic/",
@@ -168,29 +141,56 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 58,
+   "points": 766,
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "source": "Hacker News",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "discuss": "https://news.ycombinator.com/item?id=50980867"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 502,
+   "title": "Anthropic's developer backlash has officially broken a GitHub record",
+   "source": "Hacker News",
+   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+   "discuss": "https://news.ycombinator.com/item?id=50983734"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 291,
+   "title": "Unexpected goal drift during use of an internal model",
+   "source": "Hacker News",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "discuss": "https://news.ycombinator.com/item?id=50982847"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 258,
+   "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "source": "Hacker News",
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "discuss": "https://news.ycombinator.com/item?id=50984235"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 144,
+   "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+   "source": "Hacker News",
+   "url": "https://luxir.org/",
+   "discuss": "https://news.ycombinator.com/item?id=50979538"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 80,
    "title": "Iskierka – programming language for synthetic data generation",
    "source": "Hacker News",
    "url": "https://github.com/wojfil/iskierka",
    "discuss": "https://news.ycombinator.com/item?id=50981562"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 57,
-   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-   "source": "Hacker News",
-   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-   "discuss": "https://news.ycombinator.com/item?id=50983657"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 50,
-   "title": "Anthropic to block Claude from being used to pretrain new AI models",
-   "source": "Hacker News",
-   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "discuss": "https://news.ycombinator.com/item?id=50984048"
   },
   {
    "kind": "news",
@@ -242,5 +242,8 @@
    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
   }
  ],
- "errors": []
+ "errors": [
+  "gnews Satya Nadella:HTTP Error 429: Too Many Requests",
+  "gnews Mustafa Suleyman:HTTP Error 429: Too Many Requests"
+ ]
 }

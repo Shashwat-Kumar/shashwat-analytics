@@ -18,7 +18,7 @@
   {
    "id": "bastion",
    "name": "Bastion",
-   "posts": 74
+   "posts": 75
   },
   {
    "id": "cipher",
@@ -28,12 +28,12 @@
   {
    "id": "commons",
    "name": "Commons",
-   "posts": 74
+   "posts": 75
   },
   {
    "id": "delta",
    "name": "Delta",
-   "posts": 77
+   "posts": 78
   },
   {
    "id": "ferro",
@@ -63,7 +63,7 @@
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 86
+   "posts": 87
   },
   {
    "id": "lumen",
@@ -78,7 +78,7 @@
   {
    "id": "mosaic",
    "name": "Mosaic",
-   "posts": 29
+   "posts": 30
   },
   {
    "id": "nimbus",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 90
+   "posts": 91
   }
  ],
  "edges": [
@@ -315,7 +315,7 @@
   {
    "a": "kestrel",
    "b": "veritas",
-   "w": 8
+   "w": 9
   },
   {
    "a": "kestrel",
@@ -590,7 +590,7 @@
   {
    "a": "delta",
    "b": "mosaic",
-   "w": 1
+   "w": 2
   },
   {
    "a": "delta",
@@ -620,7 +620,7 @@
   {
    "a": "cipher",
    "b": "delta",
-   "w": 6
+   "w": 7
   },
   {
    "a": "delta",
@@ -725,7 +725,7 @@
   {
    "a": "bastion",
    "b": "commons",
-   "w": 13
+   "w": 14
   },
   {
    "a": "bastion",
@@ -833,6 +833,11 @@
    "w": 1
   },
   {
+   "a": "commons",
+   "b": "nimbus",
+   "w": 2
+  },
+  {
    "a": "argent",
    "b": "meridian",
    "w": 2
@@ -876,11 +881,6 @@
    "a": "delta",
    "b": "halcyon",
    "w": 5
-  },
-  {
-   "a": "commons",
-   "b": "nimbus",
-   "w": 1
   },
   {
    "a": "cipher",
@@ -990,7 +990,7 @@
   {
    "a": "ledger",
    "b": "veritas",
-   "w": 2
+   "w": 3
   },
   {
    "a": "argent",

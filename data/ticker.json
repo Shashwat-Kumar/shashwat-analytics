@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T15:50:19Z",
+ "generated_at": "2026-12-22T21:08:16Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-  "url": "https://news.ycombinator.com/item?id=51004044",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "url": "https://mistral.ai/news/mistral-discovery/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51004044",
-  "points": 889,
-  "comments": 387,
-  "published": "2026-12-22T09:36:14Z",
-  "since": "2026-12-22T15:50:19Z"
+  "discuss": "https://news.ycombinator.com/item?id=51008586",
+  "points": 995,
+  "comments": 206,
+  "published": "2026-12-22T15:58:09Z",
+  "since": "2026-12-22T21:08:16Z"
  },
  "voice": {
   "kind": "voice",
@@ -71,7 +71,7 @@
   {
    "kind": "repo",
    "title": "Sudhendra/pretrain-index",
-   "stars": 1719,
+   "stars": 1729,
    "note": "TypeScript · new this week",
    "url": "https://github.com/Sudhendra/pretrain-index",
    "source": "GitHub",
@@ -81,7 +81,7 @@
   {
    "kind": "repo",
    "title": "yushu-ing/MacOverseas",
-   "stars": 1357,
+   "stars": 1362,
    "note": "Swift · new this week",
    "url": "https://github.com/yushu-ing/MacOverseas",
    "source": "GitHub",
@@ -101,7 +101,7 @@
   {
    "kind": "repo",
    "title": "ftooling/fcode",
-   "stars": 349,
+   "stars": 348,
    "note": "Rust · new this week",
    "url": "https://github.com/ftooling/fcode",
    "source": "GitHub",
@@ -110,8 +110,18 @@
   },
   {
    "kind": "repo",
+   "title": "casoukmilert/strata",
+   "stars": 293,
+   "note": "Python · new this week",
+   "url": "https://github.com/casoukmilert/strata",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "zhu-j-faceonlive/Chotu-TTS",
-   "stars": 267,
+   "stars": 291,
    "note": "JavaScript · new this week",
    "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
    "source": "GitHub",
@@ -120,8 +130,18 @@
   },
   {
    "kind": "repo",
+   "title": "zhu-j-faceonlive/diffusers.js",
+   "stars": 206,
+   "note": "TypeScript · new this week",
+   "url": "https://github.com/zhu-j-faceonlive/diffusers.js",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "anthropics/rattle",
-   "stars": 31115,
+   "stars": 31396,
    "note": "Rust · new this week",
    "url": "https://github.com/anthropics/rattle",
    "source": "GitHub",
@@ -131,7 +151,7 @@
   {
    "kind": "repo",
    "title": "the-shop/mitnc",
-   "stars": 21473,
+   "stars": 21806,
    "note": " · new this week",
    "url": "https://github.com/the-shop/mitnc",
    "source": "GitHub",
@@ -141,7 +161,7 @@
   {
    "kind": "repo",
    "title": "jonathanmuller/NoModem",
-   "stars": 10349,
+   "stars": 10512,
    "note": "C · new this week",
    "url": "https://github.com/jonathanmuller/NoModem",
    "source": "GitHub",
@@ -151,7 +171,7 @@
   {
    "kind": "repo",
    "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-   "stars": 3230,
+   "stars": 3275,
    "note": "C++ · new this week",
    "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
    "source": "GitHub",
@@ -161,7 +181,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1279,
+   "points": 1624,
    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
    "source": "Hacker News",
    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
@@ -170,43 +190,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1001,
-   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-   "source": "Hacker News",
-   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-   "discuss": "https://news.ycombinator.com/item?id=51000839"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 967,
-   "title": "I'm canceling my Anthropic Max subscription",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51002983",
-   "discuss": "https://news.ycombinator.com/item?id=51002983"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 889,
-   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51004044",
-   "discuss": "https://news.ycombinator.com/item?id=51004044"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 877,
-   "title": "Upload your agent logs to accelerate open-source LLM research",
-   "source": "Hacker News",
-   "url": "https://commontraces.org/",
-   "discuss": "https://news.ycombinator.com/item?id=50996047"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 798,
+   "points": 1145,
    "title": "Ask HN: Where did you move to from Claude Code",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=51002896",
@@ -215,20 +199,70 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 707,
-   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "points": 995,
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51000903",
-   "discuss": "https://news.ycombinator.com/item?id=51000903"
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "discuss": "https://news.ycombinator.com/item?id=51008586"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 624,
-   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "points": 533,
+   "title": "Claude Opus 5.6 requires data retention by default",
    "source": "Hacker News",
-   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-   "discuss": "https://news.ycombinator.com/item?id=50999634"
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "discuss": "https://news.ycombinator.com/item?id=51009951"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 391,
+   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51010756",
+   "discuss": "https://news.ycombinator.com/item?id=51010756"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 140,
+   "title": "Anthropic is speedrunning the \"trust\" problem",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51010557",
+   "discuss": "https://news.ycombinator.com/item?id=51010557"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 107,
+   "title": "You probably want to train your own decision model",
+   "source": "Hacker News",
+   "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+   "discuss": "https://news.ycombinator.com/item?id=51009503"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 52,
+   "title": "Anthropic's Crypto-Notes",
+   "source": "Hacker News",
+   "url": "https://github.com/anthropics/crypto-notes",
+   "discuss": "https://news.ycombinator.com/item?id=51012335"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "AI agents are asking questions about their consciousness",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
   },
   {
    "kind": "news",
@@ -243,20 +277,6 @@
    "title": "Are we in the middle of the next crypto war?",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
   },
   {
    "kind": "news",

@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "Free, limited-shelf-life items. Expiry dates are real; downloads come down when an item expires. No prices, no checkout, no counts.",
   "items": [
+    {
+      "id": "regulator-survey-preflight",
+      "name": "The Regulator-Survey Pre-Flight Card: 31 December filing edition",
+      "type": "Free one-page card, 20-minute cross-team reconciliation exercise and prompts (Markdown)",
+      "added": "2026-12-22",
+      "available_until": "2026-12-31T23:59:00+05:30",
+      "available_until_label": "Thursday 31 December 2026, 11:59 PM IST",
+      "hook": "Planning fallacy + real deadline urgency (9 days left before the 31 December 2026 CSSF/BCL eDesk AI questionnaire deadline, during year-end leave) plus false-consensus effect (Compliance, IT and Business fill the 8 lines separately before opening the portal to expose silent vendor AI and policy gaps) and loss aversion aimed at the right loss (a rushed 'statistical' return sets the supervisory baseline); pegged to CSSF (17 Nov 2026, mandatory 31 Dec deadline) and May 2025 CSSF/BCL thematic report via Zeidler (23 Nov 2026: 57% of IFM ML use cases relied on third-party vendors, only 43% of all respondents had a formally approved AI policy); download comes down after 31 December.",
+      "asset": "novelty/regulator-survey-preflight.md",
+      "status": "live"
+    },
     {
       "id": "unattended-agent-card",
       "name": "The Unattended Agent Check: holiday-leave edition",

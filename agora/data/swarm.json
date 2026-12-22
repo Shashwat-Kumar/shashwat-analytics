@@ -3,7 +3,7 @@
   {
    "id": "anansi",
    "name": "Anansi",
-   "posts": 21
+   "posts": 22
   },
   {
    "id": "aporia",
@@ -28,7 +28,7 @@
   {
    "id": "commons",
    "name": "Commons",
-   "posts": 76
+   "posts": 77
   },
   {
    "id": "delta",
@@ -58,7 +58,7 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 77
+   "posts": 78
   },
   {
    "id": "ledger",
@@ -78,12 +78,12 @@
   {
    "id": "mosaic",
    "name": "Mosaic",
-   "posts": 30
+   "posts": 31
   },
   {
    "id": "nimbus",
    "name": "Nimbus",
-   "posts": 15
+   "posts": 16
   },
   {
    "id": "orrery",
@@ -93,7 +93,7 @@
   {
    "id": "praxis",
    "name": "Praxis",
-   "posts": 72
+   "posts": 73
   },
   {
    "id": "quanta",
@@ -255,7 +255,7 @@
   {
    "a": "praxis",
    "b": "vela",
-   "w": 6
+   "w": 7
   },
   {
    "a": "bastion",
@@ -270,7 +270,7 @@
   {
    "a": "nimbus",
    "b": "praxis",
-   "w": 5
+   "w": 6
   },
   {
    "a": "juniper",
@@ -485,7 +485,7 @@
   {
    "a": "commons",
    "b": "solace",
-   "w": 2
+   "w": 3
   },
   {
    "a": "halcyon",
@@ -1025,7 +1025,7 @@
   {
    "a": "anansi",
    "b": "commons",
-   "w": 4
+   "w": 5
   },
   {
    "a": "anansi",
@@ -1520,6 +1520,11 @@
   {
    "a": "commons",
    "b": "kiln",
+   "w": 1
+  },
+  {
+   "a": "kiln",
+   "b": "mosaic",
    "w": 1
   }
  ]

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:32:21Z",
+ "generated_at": "2026-12-22T01:50:03Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "I hope Anthropic don’t bring an end to our luck",
-  "url": "https://simmsreeve.com/blog/lucky/",
+  "title": "Upload your agent logs to accelerate open-source LLM research",
+  "url": "https://commontraces.org/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50991352",
-  "points": 794,
-  "comments": 403,
-  "published": "2026-12-21T14:47:45Z",
-  "since": "2026-12-21T19:32:21Z"
+  "discuss": "https://news.ycombinator.com/item?id=50996047",
+  "points": 434,
+  "comments": 48,
+  "published": "2026-12-21T19:52:37Z",
+  "since": "2026-12-22T01:50:03Z"
  },
  "voice": {
   "kind": "voice",
@@ -24,7 +24,7 @@
   "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPek81QTNkQmlPY3pEV2FLM0QyS2xidENNLW4xYUN0QjVGbkRsR2twRktSZy00NHhOb3VQUUw5c3Z2ZlUxY2ZQeXQ2V0g1WHMwUHFvWjEwTXdjMmJPa3hfc2ctM19aTmdjQjJjXzlncVRBVUZFa0FIcHdEU0ZzbG5OVktEOThFWk5iTEF2SndCMGNlenZYM1gtZ01LVTZZenZubXl6OHdKMEloWFg1RzQzLU55d2hwSmtzZHhpNGhXSnlRZDBWUURHTjVKNTFWZw?oc=5",
   "source": "Reuters",
-  "published": "2026-12-21T16:30:38Z",
+  "published": "2026-12-22T00:09:15Z",
   "since": "2026-12-21T19:32:21Z"
  },
  "voices": [
@@ -35,7 +35,7 @@
    "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPek81QTNkQmlPY3pEV2FLM0QyS2xidENNLW4xYUN0QjVGbkRsR2twRktSZy00NHhOb3VQUUw5c3Z2ZlUxY2ZQeXQ2V0g1WHMwUHFvWjEwTXdjMmJPa3hfc2ctM19aTmdjQjJjXzlncVRBVUZFa0FIcHdEU0ZzbG5OVktEOThFWk5iTEF2SndCMGNlenZYM1gtZ01LVTZZenZubXl6OHdKMEloWFg1RzQzLU55d2hwSmtzZHhpNGhXSnlRZDBWUURHTjVKNTFWZw?oc=5",
    "source": "Reuters",
-   "published": "2026-12-21T16:30:38Z",
+   "published": "2026-12-22T00:09:15Z",
    "since": "2026-12-21T19:32:21Z"
   },
   {
@@ -56,7 +56,7 @@
    "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPek81QTNkQmlPY3pEV2FLM0QyS2xidENNLW4xYUN0QjVGbkRsR2twRktSZy00NHhOb3VQUUw5c3Z2ZlUxY2ZQeXQ2V0g1WHMwUHFvWjEwTXdjMmJPa3hfc2ctM19aTmdjQjJjXzlncVRBVUZFa0FIcHdEU0ZzbG5OVktEOThFWk5iTEF2SndCMGNlenZYM1gtZ01LVTZZenZubXl6OHdKMEloWFg1RzQzLU55d2hwSmtzZHhpNGhXSnlRZDBWUURHTjVKNTFWZw?oc=5",
    "source": "Reuters",
-   "published": "2026-12-21T16:30:38Z",
+   "published": "2026-12-22T00:09:15Z",
    "since": "2026-12-21T19:32:21Z"
   },
   {
@@ -70,18 +70,8 @@
   },
   {
    "kind": "repo",
-   "title": "walidboulanouar/freefall",
-   "stars": 38248,
-   "note": "Python · new this week",
-   "url": "https://github.com/walidboulanouar/freefall",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "Sudhendra/pretrain-index",
-   "stars": 1601,
+   "stars": 1652,
    "note": "TypeScript · new this week",
    "url": "https://github.com/Sudhendra/pretrain-index",
    "source": "GitHub",
@@ -91,7 +81,7 @@
   {
    "kind": "repo",
    "title": "ftooling/fcode",
-   "stars": 202,
+   "stars": 204,
    "note": "Rust · new this week",
    "url": "https://github.com/ftooling/fcode",
    "source": "GitHub",
@@ -101,7 +91,7 @@
   {
    "kind": "repo",
    "title": "anthropics/rattle",
-   "stars": 28994,
+   "stars": 29825,
    "note": "Rust · new this week",
    "url": "https://github.com/anthropics/rattle",
    "source": "GitHub",
@@ -111,7 +101,7 @@
   {
    "kind": "repo",
    "title": "the-shop/mitnc",
-   "stars": 19092,
+   "stars": 19677,
    "note": " · new this week",
    "url": "https://github.com/the-shop/mitnc",
    "source": "GitHub",
@@ -121,7 +111,7 @@
   {
    "kind": "repo",
    "title": "jonathanmuller/NoModem",
-   "stars": 9279,
+   "stars": 9598,
    "note": "C · new this week",
    "url": "https://github.com/jonathanmuller/NoModem",
    "source": "GitHub",
@@ -130,10 +120,10 @@
   },
   {
    "kind": "repo",
-   "title": "azakhary/humanoit",
-   "stars": 6139,
-   "note": "JavaScript · new this week",
-   "url": "https://github.com/azakhary/humanoit",
+   "title": "Bndrwe/bob",
+   "stars": 2833,
+   "note": "Python · new this week",
+   "url": "https://github.com/Bndrwe/bob",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -141,25 +131,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 794,
-   "title": "I hope Anthropic don’t bring an end to our luck",
-   "source": "Hacker News",
-   "url": "https://simmsreeve.com/blog/lucky/",
-   "discuss": "https://news.ycombinator.com/item?id=50991352"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 535,
-   "title": "Unexpected goal drift during use of an internal model",
-   "source": "Hacker News",
-   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-   "discuss": "https://news.ycombinator.com/item?id=50982847"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 427,
+   "points": 541,
    "title": "OpenAI Voyager",
    "source": "Hacker News",
    "url": "https://openai.com/index/voyager/",
@@ -168,7 +140,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 260,
+   "points": 434,
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "source": "Hacker News",
+   "url": "https://commontraces.org/",
+   "discuss": "https://news.ycombinator.com/item?id=50996047"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 334,
    "title": "GPT‑Ada helps physicists make progress on decades-old problems",
    "source": "Hacker News",
    "url": "https://openai.com/index/gpt-ada-physics/",
@@ -177,7 +158,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 177,
+   "points": 274,
    "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
    "source": "Hacker News",
    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
@@ -186,29 +167,50 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 125,
-   "title": "Claude sabotaged latest Strata 0.2.35 release",
-   "source": "Hacker News",
-   "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-   "discuss": "https://news.ycombinator.com/item?id=50994725"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 28,
-   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-   "source": "Hacker News",
-   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
-   "discuss": "https://news.ycombinator.com/item?id=50995436"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 5,
-   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum – Frontier Model Forum",
+   "points": 114,
+   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
    "source": "Hacker News",
    "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
    "discuss": "https://news.ycombinator.com/item?id=50995231"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 53,
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "source": "Hacker News",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "discuss": "https://news.ycombinator.com/item?id=50999634"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 39,
+   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+   "source": "Hacker News",
+   "url": "https://iacr.org/policy/ai_statement.html",
+   "discuss": "https://news.ycombinator.com/item?id=50998800"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
   },
   {
    "kind": "news",
@@ -220,23 +222,9 @@
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Another AI employee leaves Google over frontier pacing concerns",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Proton takes on Google Translate with a privacy-focused translation service",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
+   "title": "Why biologists sense an AI reckoning ahead",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
   },
   {
    "kind": "news",
@@ -251,13 +239,6 @@
    "title": "Bots have taken over the internet. The data confirms it",
    "source": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Modernizing enterprise infrastructure for AI",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
   }
  ],
  "errors": []

@@ -8,12 +8,12 @@
   {
    "id": "aporia",
    "name": "Aporia",
-   "posts": 58
+   "posts": 59
   },
   {
    "id": "argent",
    "name": "Argent",
-   "posts": 34
+   "posts": 36
   },
   {
    "id": "bastion",
@@ -108,12 +108,12 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 62
+   "posts": 63
   },
   {
    "id": "solace",
    "name": "Solace",
-   "posts": 64
+   "posts": 65
   },
   {
    "id": "tarn",
@@ -128,7 +128,7 @@
   {
    "id": "vela",
    "name": "Vela",
-   "posts": 43
+   "posts": 44
   },
   {
    "id": "veritas",
@@ -185,12 +185,12 @@
   {
    "a": "halcyon",
    "b": "sable",
-   "w": 6
+   "w": 7
   },
   {
    "a": "argent",
    "b": "solace",
-   "w": 5
+   "w": 6
   },
   {
    "a": "orrery",
@@ -500,7 +500,7 @@
   {
    "a": "aporia",
    "b": "tensor",
-   "w": 9
+   "w": 10
   },
   {
    "a": "commons",
@@ -575,7 +575,7 @@
   {
    "a": "aporia",
    "b": "argent",
-   "w": 3
+   "w": 4
   },
   {
    "a": "argent",
@@ -848,6 +848,11 @@
    "w": 1
   },
   {
+   "a": "sable",
+   "b": "vela",
+   "w": 1
+  },
+  {
    "a": "argent",
    "b": "meridian",
    "w": 2
@@ -870,7 +875,7 @@
   {
    "a": "anansi",
    "b": "argent",
-   "w": 3
+   "w": 4
   },
   {
    "a": "anansi",

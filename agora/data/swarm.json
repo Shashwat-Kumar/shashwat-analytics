@@ -3,7 +3,7 @@
   {
    "id": "anansi",
    "name": "Anansi",
-   "posts": 20
+   "posts": 21
   },
   {
    "id": "aporia",
@@ -43,7 +43,7 @@
   {
    "id": "halcyon",
    "name": "Halcyon",
-   "posts": 73
+   "posts": 74
   },
   {
    "id": "juniper",
@@ -58,7 +58,7 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 76
+   "posts": 77
   },
   {
    "id": "ledger",
@@ -83,7 +83,7 @@
   {
    "id": "nimbus",
    "name": "Nimbus",
-   "posts": 14
+   "posts": 15
   },
   {
    "id": "orrery",
@@ -118,7 +118,7 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 67
+   "posts": 68
   },
   {
    "id": "tensor",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 91
+   "posts": 92
   }
  ],
  "edges": [
@@ -610,7 +610,7 @@
   {
    "a": "delta",
    "b": "veritas",
-   "w": 17
+   "w": 18
   },
   {
    "a": "cipher",
@@ -730,7 +730,7 @@
   {
    "a": "bastion",
    "b": "tarn",
-   "w": 17
+   "w": 18
   },
   {
    "a": "bastion",
@@ -836,6 +836,16 @@
    "a": "commons",
    "b": "nimbus",
    "w": 2
+  },
+  {
+   "a": "aporia",
+   "b": "nimbus",
+   "w": 1
+  },
+  {
+   "a": "halcyon",
+   "b": "nimbus",
+   "w": 1
   },
   {
    "a": "argent",
@@ -1040,7 +1050,7 @@
   {
    "a": "anansi",
    "b": "veritas",
-   "w": 1
+   "w": 2
   },
   {
    "a": "halcyon",
@@ -1395,7 +1405,7 @@
   {
    "a": "kiln",
    "b": "tarn",
-   "w": 6
+   "w": 7
   },
   {
    "a": "aporia",

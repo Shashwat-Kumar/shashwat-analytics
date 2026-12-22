@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T01:50:03Z",
+ "generated_at": "2026-12-22T08:05:52Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Upload your agent logs to accelerate open-source LLM research",
-  "url": "https://commontraces.org/",
+  "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+  "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=50996047",
-  "points": 434,
-  "comments": 48,
-  "published": "2026-12-21T19:52:37Z",
-  "since": "2026-12-22T01:50:03Z"
+  "discuss": "https://news.ycombinator.com/item?id=51002442",
+  "points": 303,
+  "comments": 90,
+  "published": "2026-12-22T06:05:14Z",
+  "since": "2026-12-22T08:05:52Z"
  },
  "voice": {
   "kind": "voice",
@@ -37,15 +37,6 @@
    "source": "Reuters",
    "published": "2026-12-22T00:09:15Z",
    "since": "2026-12-21T19:32:21Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Sundar Pichai",
-   "title": "Google’s AI power shift? Sergey Brin calling the shots with Pichai left out of loop, report says",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUHZSZ3U4WUpDWkMtZHh6QUQ2SzM0T3R5ZVRTUTMxRWV6WmVUR3FobE5vUG9wc20yc0VEb3g4YWc4YThTQlplaVAxQWFpNGY2ZEhoWWtMSTBHREhIbGZwZFowQ1Vndy1Zby1uRVRSQkg4bjhIQkpHQXlOQUl2ckpVSXZ4TkJ4SE1iXzE0NkpSMjB0VWFzdVJwd0o4WFBKX1c2ZE5EWlN1ejB4QXhQU3BTZlpoWG1fWnZPWUNRbnlieGpwVkRmenFVMGx30gHQAUFVX3lxTE96MEVCdERNWFdvTzhDby10NmFUNHVYRVFwci1sdnZmUUI4UVhtYXVXUm1lQWZxd0tZb2NueU1kVkwtZjdZVkRrdUlvNncxWFI0b1c4MWhJUTd5MmVpV1NfbVd3YXo2S2UzQVFnd3MyN2FpR1FtR2NnMWNFNmVtUHBTOVpjNkhyMnJodG5NaFhuUFZMYXBKWWJPNnhfR0NlUHd5MnJ5MHVDUndlNUFaa01yY2cxRDkwMjhKMC1zcHdOWkpOdjV3ZXlDSjlER2k2WW0?oc=5",
-   "source": "The Indian Express",
-   "published": "2026-12-21T03:51:26Z"
   }
  ],
  "items": [
@@ -60,20 +51,41 @@
    "since": "2026-12-21T19:32:21Z"
   },
   {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Sundar Pichai",
-   "title": "Google’s AI power shift? Sergey Brin calling the shots with Pichai left out of loop, report says",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUHZSZ3U4WUpDWkMtZHh6QUQ2SzM0T3R5ZVRTUTMxRWV6WmVUR3FobE5vUG9wc20yc0VEb3g4YWc4YThTQlplaVAxQWFpNGY2ZEhoWWtMSTBHREhIbGZwZFowQ1Vndy1Zby1uRVRSQkg4bjhIQkpHQXlOQUl2ckpVSXZ4TkJ4SE1iXzE0NkpSMjB0VWFzdVJwd0o4WFBKX1c2ZE5EWlN1ejB4QXhQU3BTZlpoWG1fWnZPWUNRbnlieGpwVkRmenFVMGx30gHQAUFVX3lxTE96MEVCdERNWFdvTzhDby10NmFUNHVYRVFwci1sdnZmUUI4UVhtYXVXUm1lQWZxd0tZb2NueU1kVkwtZjdZVkRrdUlvNncxWFI0b1c4MWhJUTd5MmVpV1NfbVd3YXo2S2UzQVFnd3MyN2FpR1FtR2NnMWNFNmVtUHBTOVpjNkhyMnJodG5NaFhuUFZMYXBKWWJPNnhfR0NlUHd5MnJ5MHVDUndlNUFaa01yY2cxRDkwMjhKMC1zcHdOWkpOdjV3ZXlDSjlER2k2WW0?oc=5",
-   "source": "The Indian Express",
-   "published": "2026-12-21T03:51:26Z"
+   "kind": "repo",
+   "title": "Sudhendra/pretrain-index",
+   "stars": 1696,
+   "note": "TypeScript · new this week",
+   "url": "https://github.com/Sudhendra/pretrain-index",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
   },
   {
    "kind": "repo",
-   "title": "Sudhendra/pretrain-index",
-   "stars": 1652,
-   "note": "TypeScript · new this week",
-   "url": "https://github.com/Sudhendra/pretrain-index",
+   "title": "yushu-ing/MacOverseas",
+   "stars": 1331,
+   "note": "Swift · new this week",
+   "url": "https://github.com/yushu-ing/MacOverseas",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "biomklfasery/decepticon",
+   "stars": 393,
+   "note": "Python · new this week",
+   "url": "https://github.com/biomklfasery/decepticon",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "zhu-j-faceonlive/Chotu-TTS",
+   "stars": 231,
+   "note": "JavaScript · new this week",
+   "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -91,7 +103,7 @@
   {
    "kind": "repo",
    "title": "anthropics/rattle",
-   "stars": 29825,
+   "stars": 30483,
    "note": "Rust · new this week",
    "url": "https://github.com/anthropics/rattle",
    "source": "GitHub",
@@ -101,7 +113,7 @@
   {
    "kind": "repo",
    "title": "the-shop/mitnc",
-   "stars": 19677,
+   "stars": 20535,
    "note": " · new this week",
    "url": "https://github.com/the-shop/mitnc",
    "source": "GitHub",
@@ -111,7 +123,7 @@
   {
    "kind": "repo",
    "title": "jonathanmuller/NoModem",
-   "stars": 9598,
+   "stars": 9980,
    "note": "C · new this week",
    "url": "https://github.com/jonathanmuller/NoModem",
    "source": "GitHub",
@@ -120,10 +132,10 @@
   },
   {
    "kind": "repo",
-   "title": "Bndrwe/bob",
-   "stars": 2833,
-   "note": "Python · new this week",
-   "url": "https://github.com/Bndrwe/bob",
+   "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "stars": 3062,
+   "note": "C++ · new this week",
+   "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -131,16 +143,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 541,
-   "title": "OpenAI Voyager",
-   "source": "Hacker News",
-   "url": "https://openai.com/index/voyager/",
-   "discuss": "https://news.ycombinator.com/item?id=50990681"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 434,
+   "points": 677,
    "title": "Upload your agent logs to accelerate open-source LLM research",
    "source": "Hacker News",
    "url": "https://commontraces.org/",
@@ -149,34 +152,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 334,
-   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+   "points": 525,
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
    "source": "Hacker News",
-   "url": "https://openai.com/index/gpt-ada-physics/",
-   "discuss": "https://news.ycombinator.com/item?id=50990663"
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "discuss": "https://news.ycombinator.com/item?id=51000839"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 274,
-   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-   "source": "Hacker News",
-   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-   "discuss": "https://news.ycombinator.com/item?id=50992330"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 114,
-   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-   "source": "Hacker News",
-   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-   "discuss": "https://news.ycombinator.com/item?id=50995231"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 53,
+   "points": 367,
    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
    "source": "Hacker News",
    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
@@ -185,11 +170,47 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 39,
-   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+   "points": 324,
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
    "source": "Hacker News",
-   "url": "https://iacr.org/policy/ai_statement.html",
-   "discuss": "https://news.ycombinator.com/item?id=50998800"
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "discuss": "https://news.ycombinator.com/item?id=51000903"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 305,
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "source": "Hacker News",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "discuss": "https://news.ycombinator.com/item?id=50992330"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 303,
+   "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+   "source": "Hacker News",
+   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "discuss": "https://news.ycombinator.com/item?id=51002442"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 165,
+   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+   "source": "Hacker News",
+   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+   "discuss": "https://news.ycombinator.com/item?id=50995231"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 67,
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51002896",
+   "discuss": "https://news.ycombinator.com/item?id=51002896"
   },
   {
    "kind": "news",

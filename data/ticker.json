@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T15:15:38Z",
+ "generated_at": "2026-12-23T20:46:56Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,22 +8,52 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Tell HN: Claude Is Stopping My Everything",
-  "url": "https://news.ycombinator.com/item?id=51019938",
+  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51019938",
-  "points": 987,
-  "comments": 383,
-  "published": "2026-12-23T08:07:08Z",
-  "since": "2026-12-23T15:15:38Z"
+  "discuss": "https://news.ycombinator.com/item?id=51026332",
+  "points": 179,
+  "comments": 82,
+  "published": "2026-12-23T17:46:50Z",
+  "since": "2026-12-23T20:46:56Z"
  },
- "voice": null,
- "voices": [],
+ "voice": {
+  "kind": "voice",
+  "tag": "VOICE",
+  "person": "Jensen Huang",
+  "title": "Nvidia to rent AI chips instead of selling them where export concerns arise: What Jensen Huang said",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOUU4RW1mZV9BeHdQMGpFdkQ1VUZGMzJEWVc4UTc5ZkRUM3EtU3BQVlBXTXFIRmUtYWZacjdYUVBCZzJ5YlRPZWdnYVhjS2ktQkVnWkEwWWNfVFR3cTA4enZCaUNnM24tSWNBVG9xdGVETVNvdGhuMFV6UmZPd1dNUEFaYVl0VWlfNW1aU3ZqMkJQMVY2eVhoVHVUMmlfdlBXZENUeDh0LUFRcmRJbzJsbEYyNVRRZ0F6MVVEb0dXU0lVQVFKVVE1ejB5cjhIVzRCaDZOMTVlSW5kWWRhUXFleUptcGpfa2ducEJFVHBjZkhMUdIB9wFBVV95cUxPelRwdlNxaVpvd3NWUzFMZXVkUWVkUV9NaHpJbUZzYVpIOFFtdEhyZkNjWExkVkwxMVg5WTRZd3A1VC1VTW9FTDczS09TRGRfSVRMS3RuUEU0THA0cUN0SmVkZkEyOGIwN3cydlMwSEpUdW56WXlWYWNKNHlSckN3ZTZKRnJaYWhIN3IzSGw1dzdTc2lWZzJYWXNuUGo5Mk5ub3NHR1B4cVhIZ2I0aWUxWFhwalFNQkFZRUMwVVRyWHktZHpvbnNtTVBZMUhNM1FVa0p2a05RTWV1dzV5UU1PXzJMY2VwUEdLR0FQYjFTRmVCS2JLeE9r?oc=5",
+  "source": "Livemint",
+  "published": "2026-12-23T06:40:33Z",
+  "since": "2026-12-23T20:46:56Z"
+ },
+ "voices": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Jensen Huang",
+   "title": "Nvidia to rent AI chips instead of selling them where export concerns arise: What Jensen Huang said",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOUU4RW1mZV9BeHdQMGpFdkQ1VUZGMzJEWVc4UTc5ZkRUM3EtU3BQVlBXTXFIRmUtYWZacjdYUVBCZzJ5YlRPZWdnYVhjS2ktQkVnWkEwWWNfVFR3cTA4enZCaUNnM24tSWNBVG9xdGVETVNvdGhuMFV6UmZPd1dNUEFaYVl0VWlfNW1aU3ZqMkJQMVY2eVhoVHVUMmlfdlBXZENUeDh0LUFRcmRJbzJsbEYyNVRRZ0F6MVVEb0dXU0lVQVFKVVE1ejB5cjhIVzRCaDZOMTVlSW5kWWRhUXFleUptcGpfa2ducEJFVHBjZkhMUdIB9wFBVV95cUxPelRwdlNxaVpvd3NWUzFMZXVkUWVkUV9NaHpJbUZzYVpIOFFtdEhyZkNjWExkVkwxMVg5WTRZd3A1VC1VTW9FTDczS09TRGRfSVRMS3RuUEU0THA0cUN0SmVkZkEyOGIwN3cydlMwSEpUdW56WXlWYWNKNHlSckN3ZTZKRnJaYWhIN3IzSGw1dzdTc2lWZzJYWXNuUGo5Mk5ub3NHR1B4cVhIZ2I0aWUxWFhwalFNQkFZRUMwVVRyWHktZHpvbnNtTVBZMUhNM1FVa0p2a05RTWV1dzV5UU1PXzJMY2VwUEdLR0FQYjFTRmVCS2JLeE9r?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-23T06:40:33Z",
+   "since": "2026-12-23T20:46:56Z"
+  }
+ ],
  "items": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Jensen Huang",
+   "title": "Nvidia to rent AI chips instead of selling them where export concerns arise: What Jensen Huang said",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOUU4RW1mZV9BeHdQMGpFdkQ1VUZGMzJEWVc4UTc5ZkRUM3EtU3BQVlBXTXFIRmUtYWZacjdYUVBCZzJ5YlRPZWdnYVhjS2ktQkVnWkEwWWNfVFR3cTA4enZCaUNnM24tSWNBVG9xdGVETVNvdGhuMFV6UmZPd1dNUEFaYVl0VWlfNW1aU3ZqMkJQMVY2eVhoVHVUMmlfdlBXZENUeDh0LUFRcmRJbzJsbEYyNVRRZ0F6MVVEb0dXU0lVQVFKVVE1ejB5cjhIVzRCaDZOMTVlSW5kWWRhUXFleUptcGpfa2ducEJFVHBjZkhMUdIB9wFBVV95cUxPelRwdlNxaVpvd3NWUzFMZXVkUWVkUV9NaHpJbUZzYVpIOFFtdEhyZkNjWExkVkwxMVg5WTRZd3A1VC1VTW9FTDczS09TRGRfSVRMS3RuUEU0THA0cUN0SmVkZkEyOGIwN3cydlMwSEpUdW56WXlWYWNKNHlSckN3ZTZKRnJaYWhIN3IzSGw1dzdTc2lWZzJYWXNuUGo5Mk5ub3NHR1B4cVhIZ2I0aWUxWFhwalFNQkFZRUMwVVRyWHktZHpvbnNtTVBZMUhNM1FVa0p2a05RTWV1dzV5UU1PXzJMY2VwUEdLR0FQYjFTRmVCS2JLeE9r?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-23T06:40:33Z",
+   "since": "2026-12-23T20:46:56Z"
+  },
   {
    "kind": "repo",
    "title": "Sudhendra/pretrain-index",
-   "stars": 1756,
+   "stars": 1767,
    "note": "TypeScript · new this week",
    "url": "https://github.com/Sudhendra/pretrain-index",
    "source": "GitHub",
@@ -32,8 +62,18 @@
   },
   {
    "kind": "repo",
+   "title": "thom-heinrich/piratecontextprotocol",
+   "stars": 476,
+   "note": "Python · new this week",
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "zhu-j-faceonlive/Chotu-TTS",
-   "stars": 404,
+   "stars": 411,
    "note": "JavaScript · new this week",
    "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
    "source": "GitHub",
@@ -46,16 +86,6 @@
    "stars": 398,
    "note": "Python · new this week",
    "url": "https://github.com/biomklfasery/decepticon",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "thom-heinrich/piratecontextprotocol",
-   "stars": 385,
-   "note": "Python · new this week",
-   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -83,7 +113,7 @@
   {
    "kind": "repo",
    "title": "zhu-j-faceonlive/diffusers.js",
-   "stars": 284,
+   "stars": 282,
    "note": "TypeScript · new this week",
    "url": "https://github.com/zhu-j-faceonlive/diffusers.js",
    "source": "GitHub",
@@ -93,7 +123,7 @@
   {
    "kind": "repo",
    "title": "anthropics/rattle",
-   "stars": 32115,
+   "stars": 32328,
    "note": "Rust · new this week",
    "url": "https://github.com/anthropics/rattle",
    "source": "GitHub",
@@ -103,7 +133,7 @@
   {
    "kind": "repo",
    "title": "the-shop/mitnc",
-   "stars": 23167,
+   "stars": 23370,
    "note": " · new this week",
    "url": "https://github.com/the-shop/mitnc",
    "source": "GitHub",
@@ -113,7 +143,7 @@
   {
    "kind": "repo",
    "title": "jonathanmuller/NoModem",
-   "stars": 10892,
+   "stars": 10992,
    "note": "C · new this week",
    "url": "https://github.com/jonathanmuller/NoModem",
    "source": "GitHub",
@@ -122,10 +152,10 @@
   },
   {
    "kind": "repo",
-   "title": "Bndrwe/bob",
-   "stars": 3367,
+   "title": "21ar/open-ui",
+   "stars": 3510,
    "note": "Python · new this week",
-   "url": "https://github.com/Bndrwe/bob",
+   "url": "https://github.com/21ar/open-ui",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -133,52 +163,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 987,
-   "title": "Tell HN: Claude Is Stopping My Everything",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51019938",
-   "discuss": "https://news.ycombinator.com/item?id=51019938"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 686,
-   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51016411",
-   "discuss": "https://news.ycombinator.com/item?id=51016411"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 305,
-   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51020354",
-   "discuss": "https://news.ycombinator.com/item?id=51020354"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 120,
-   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-   "source": "Hacker News",
-   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-   "discuss": "https://news.ycombinator.com/item?id=51022703"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 91,
-   "title": "Targeted model compression leads to compute multipliers",
-   "source": "Hacker News",
-   "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
-   "discuss": "https://news.ycombinator.com/item?id=51019239"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 65,
+   "points": 267,
    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
    "source": "Hacker News",
    "url": "https://github.com/erfanzar/inferrex",
@@ -187,20 +172,61 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 46,
-   "title": "Making sense of Anthropic's crypto dump",
+   "points": 179,
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
    "source": "Hacker News",
-   "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
-   "discuss": "https://news.ycombinator.com/item?id=51022452"
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "discuss": "https://news.ycombinator.com/item?id=51026332"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 12,
-   "title": "What Claude 3D Builds produces",
+   "points": 109,
+   "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
    "source": "Hacker News",
-   "url": "https://compilecad.com/claude-3d-builds",
-   "discuss": "https://news.ycombinator.com/item?id=51023248"
+   "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+   "discuss": "https://news.ycombinator.com/item?id=51027369"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 68,
+   "title": "Inference engineering for decision models",
+   "source": "Hacker News",
+   "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+   "discuss": "https://news.ycombinator.com/item?id=51025904"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 41,
+   "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+   "source": "Hacker News",
+   "url": "https://gpumart.com/listings",
+   "discuss": "https://news.ycombinator.com/item?id=51027798"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 10,
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "source": "Hacker News",
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "discuss": "https://news.ycombinator.com/item?id=51028083"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
   },
   {
    "kind": "news",
@@ -219,16 +245,16 @@
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+   "title": "See the data behind our investigation of deaths at the border",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
   },
   {
    "kind": "news",
@@ -236,32 +262,10 @@
    "title": "AI in science: 5 existential questions, answered",
    "source": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Why biologists sense an AI reckoning ahead",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "These 10 charts show what changed in AI in 2026",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
   }
  ],
  "errors": [
-  "gnews Elon Musk:HTTP Error 503: Service Unavailable",
-  "gnews Sam Altman:HTTP Error 503: Service Unavailable",
-  "gnews Jensen Huang:HTTP Error 429: Too Many Requests",
-  "gnews Dario Amodei:HTTP Error 503: Service Unavailable",
   "gnews Demis Hassabis:HTTP Error 429: Too Many Requests",
-  "gnews Satya Nadella:HTTP Error 503: Service Unavailable",
-  "gnews Sundar Pichai:HTTP Error 503: Service Unavailable",
-  "gnews Mark Zuckerberg:HTTP Error 503: Service Unavailable",
-  "gnews Mustafa Suleyman:HTTP Error 503: Service Unavailable",
-  "gnews Yann LeCun:HTTP Error 503: Service Unavailable"
+  "gnews Mark Zuckerberg:HTTP Error 429: Too Many Requests"
  ]
 }

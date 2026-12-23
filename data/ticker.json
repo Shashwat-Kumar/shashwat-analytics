@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:28:58Z",
+ "generated_at": "2026-12-23T07:48:00Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,48 +12,48 @@
   "url": "https://mistral.ai/news/mistral-discovery/",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=51008586",
-  "points": 1285,
-  "comments": 260,
+  "points": 1460,
+  "comments": 299,
   "published": "2026-12-22T15:58:09Z",
   "since": "2026-12-22T21:08:16Z"
  },
  "voice": {
   "kind": "voice",
   "tag": "VOICE",
-  "person": "Sundar Pichai",
-  "title": "Google’s AI power shift? Sergey Brin calling the shots with Pichai left out of loop, report says",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUHZSZ3U4WUpDWkMtZHh6QUQ2SzM0T3R5ZVRTUTMxRWV6WmVUR3FobE5vUG9wc20yc0VEb3g4YWc4YThTQlplaVAxQWFpNGY2ZEhoWWtMSTBHREhIbGZwZFowQ1Vndy1Zby1uRVRSQkg4bjhIQkpHQXlOQUl2ckpVSXZ4TkJ4SE1iXzE0NkpSMjB0VWFzdVJwd0o4WFBKX1c2ZE5EWlN1ejB4QXhQU3BTZlpoWG1fWnZPWUNRbnlieGpwVkRmenFVMGx30gHQAUFVX3lxTE96MEVCdERNWFdvTzhDby10NmFUNHVYRVFwci1sdnZmUUI4UVhtYXVXUm1lQWZxd0tZb2NueU1kVkwtZjdZVkRrdUlvNncxWFI0b1c4MWhJUTd5MmVpV1NfbVd3YXo2S2UzQVFnd3MyN2FpR1FtR2NnMWNFNmVtUHBTOVpjNkhyMnJodG5NaFhuUFZMYXBKWWJPNnhfR0NlUHd5MnJ5MHVDUndlNUFaa01yY2cxRDkwMjhKMC1zcHdOWkpOdjV3ZXlDSjlER2k2WW0?oc=5",
-  "source": "The Indian Express",
-  "published": "2026-12-22T03:13:00Z",
-  "since": "2026-12-22T15:50:19Z"
+  "person": "Jensen Huang",
+  "title": "Nvidia to rent AI chips instead of selling them where export concerns arise: What Jensen Huang said",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOUU4RW1mZV9BeHdQMGpFdkQ1VUZGMzJEWVc4UTc5ZkRUM3EtU3BQVlBXTXFIRmUtYWZacjdYUVBCZzJ5YlRPZWdnYVhjS2ktQkVnWkEwWWNfVFR3cTA4enZCaUNnM24tSWNBVG9xdGVETVNvdGhuMFV6UmZPd1dNUEFaYVl0VWlfNW1aU3ZqMkJQMVY2eVhoVHVUMmlfdlBXZENUeDh0LUFRcmRJbzJsbEYyNVRRZ0F6MVVEb0dXU0lVQVFKVVE1ejB5cjhIVzRCaDZOMTVlSW5kWWRhUXFleUptcGpfa2ducEJFVHBjZkhMUdIB9wFBVV95cUxPelRwdlNxaVpvd3NWUzFMZXVkUWVkUV9NaHpJbUZzYVpIOFFtdEhyZkNjWExkVkwxMVg5WTRZd3A1VC1VTW9FTDczS09TRGRfSVRMS3RuUEU0THA0cUN0SmVkZkEyOGIwN3cydlMwSEpUdW56WXlWYWNKNHlSckN3ZTZKRnJaYWhIN3IzSGw1dzdTc2lWZzJYWXNuUGo5Mk5ub3NHR1B4cVhIZ2I0aWUxWFhwalFNQkFZRUMwVVRyWHktZHpvbnNtTVBZMUhNM1FVa0p2a05RTWV1dzV5UU1PXzJMY2VwUEdLR0FQYjFTRmVCS2JLeE9r?oc=5",
+  "source": "Livemint",
+  "published": "2026-12-23T06:40:33Z",
+  "since": "2026-12-23T07:48:00Z"
  },
  "voices": [
   {
    "kind": "voice",
    "tag": "VOICE",
-   "person": "Sundar Pichai",
-   "title": "Google’s AI power shift? Sergey Brin calling the shots with Pichai left out of loop, report says",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUHZSZ3U4WUpDWkMtZHh6QUQ2SzM0T3R5ZVRTUTMxRWV6WmVUR3FobE5vUG9wc20yc0VEb3g4YWc4YThTQlplaVAxQWFpNGY2ZEhoWWtMSTBHREhIbGZwZFowQ1Vndy1Zby1uRVRSQkg4bjhIQkpHQXlOQUl2ckpVSXZ4TkJ4SE1iXzE0NkpSMjB0VWFzdVJwd0o4WFBKX1c2ZE5EWlN1ejB4QXhQU3BTZlpoWG1fWnZPWUNRbnlieGpwVkRmenFVMGx30gHQAUFVX3lxTE96MEVCdERNWFdvTzhDby10NmFUNHVYRVFwci1sdnZmUUI4UVhtYXVXUm1lQWZxd0tZb2NueU1kVkwtZjdZVkRrdUlvNncxWFI0b1c4MWhJUTd5MmVpV1NfbVd3YXo2S2UzQVFnd3MyN2FpR1FtR2NnMWNFNmVtUHBTOVpjNkhyMnJodG5NaFhuUFZMYXBKWWJPNnhfR0NlUHd5MnJ5MHVDUndlNUFaa01yY2cxRDkwMjhKMC1zcHdOWkpOdjV3ZXlDSjlER2k2WW0?oc=5",
-   "source": "The Indian Express",
-   "published": "2026-12-22T03:13:00Z",
-   "since": "2026-12-22T15:50:19Z"
+   "person": "Jensen Huang",
+   "title": "Nvidia to rent AI chips instead of selling them where export concerns arise: What Jensen Huang said",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOUU4RW1mZV9BeHdQMGpFdkQ1VUZGMzJEWVc4UTc5ZkRUM3EtU3BQVlBXTXFIRmUtYWZacjdYUVBCZzJ5YlRPZWdnYVhjS2ktQkVnWkEwWWNfVFR3cTA4enZCaUNnM24tSWNBVG9xdGVETVNvdGhuMFV6UmZPd1dNUEFaYVl0VWlfNW1aU3ZqMkJQMVY2eVhoVHVUMmlfdlBXZENUeDh0LUFRcmRJbzJsbEYyNVRRZ0F6MVVEb0dXU0lVQVFKVVE1ejB5cjhIVzRCaDZOMTVlSW5kWWRhUXFleUptcGpfa2ducEJFVHBjZkhMUdIB9wFBVV95cUxPelRwdlNxaVpvd3NWUzFMZXVkUWVkUV9NaHpJbUZzYVpIOFFtdEhyZkNjWExkVkwxMVg5WTRZd3A1VC1VTW9FTDczS09TRGRfSVRMS3RuUEU0THA0cUN0SmVkZkEyOGIwN3cydlMwSEpUdW56WXlWYWNKNHlSckN3ZTZKRnJaYWhIN3IzSGw1dzdTc2lWZzJYWXNuUGo5Mk5ub3NHR1B4cVhIZ2I0aWUxWFhwalFNQkFZRUMwVVRyWHktZHpvbnNtTVBZMUhNM1FVa0p2a05RTWV1dzV5UU1PXzJMY2VwUEdLR0FQYjFTRmVCS2JLeE9r?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-23T06:40:33Z",
+   "since": "2026-12-23T07:48:00Z"
   }
  ],
  "items": [
   {
    "kind": "voice",
    "tag": "VOICE",
-   "person": "Sundar Pichai",
-   "title": "Google’s AI power shift? Sergey Brin calling the shots with Pichai left out of loop, report says",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUHZSZ3U4WUpDWkMtZHh6QUQ2SzM0T3R5ZVRTUTMxRWV6WmVUR3FobE5vUG9wc20yc0VEb3g4YWc4YThTQlplaVAxQWFpNGY2ZEhoWWtMSTBHREhIbGZwZFowQ1Vndy1Zby1uRVRSQkg4bjhIQkpHQXlOQUl2ckpVSXZ4TkJ4SE1iXzE0NkpSMjB0VWFzdVJwd0o4WFBKX1c2ZE5EWlN1ejB4QXhQU3BTZlpoWG1fWnZPWUNRbnlieGpwVkRmenFVMGx30gHQAUFVX3lxTE96MEVCdERNWFdvTzhDby10NmFUNHVYRVFwci1sdnZmUUI4UVhtYXVXUm1lQWZxd0tZb2NueU1kVkwtZjdZVkRrdUlvNncxWFI0b1c4MWhJUTd5MmVpV1NfbVd3YXo2S2UzQVFnd3MyN2FpR1FtR2NnMWNFNmVtUHBTOVpjNkhyMnJodG5NaFhuUFZMYXBKWWJPNnhfR0NlUHd5MnJ5MHVDUndlNUFaa01yY2cxRDkwMjhKMC1zcHdOWkpOdjV3ZXlDSjlER2k2WW0?oc=5",
-   "source": "The Indian Express",
-   "published": "2026-12-22T03:13:00Z",
-   "since": "2026-12-22T15:50:19Z"
+   "person": "Jensen Huang",
+   "title": "Nvidia to rent AI chips instead of selling them where export concerns arise: What Jensen Huang said",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOUU4RW1mZV9BeHdQMGpFdkQ1VUZGMzJEWVc4UTc5ZkRUM3EtU3BQVlBXTXFIRmUtYWZacjdYUVBCZzJ5YlRPZWdnYVhjS2ktQkVnWkEwWWNfVFR3cTA4enZCaUNnM24tSWNBVG9xdGVETVNvdGhuMFV6UmZPd1dNUEFaYVl0VWlfNW1aU3ZqMkJQMVY2eVhoVHVUMmlfdlBXZENUeDh0LUFRcmRJbzJsbEYyNVRRZ0F6MVVEb0dXU0lVQVFKVVE1ejB5cjhIVzRCaDZOMTVlSW5kWWRhUXFleUptcGpfa2ducEJFVHBjZkhMUdIB9wFBVV95cUxPelRwdlNxaVpvd3NWUzFMZXVkUWVkUV9NaHpJbUZzYVpIOFFtdEhyZkNjWExkVkwxMVg5WTRZd3A1VC1VTW9FTDczS09TRGRfSVRMS3RuUEU0THA0cUN0SmVkZkEyOGIwN3cydlMwSEpUdW56WXlWYWNKNHlSckN3ZTZKRnJaYWhIN3IzSGw1dzdTc2lWZzJYWXNuUGo5Mk5ub3NHR1B4cVhIZ2I0aWUxWFhwalFNQkFZRUMwVVRyWHktZHpvbnNtTVBZMUhNM1FVa0p2a05RTWV1dzV5UU1PXzJMY2VwUEdLR0FQYjFTRmVCS2JLeE9r?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-23T06:40:33Z",
+   "since": "2026-12-23T07:48:00Z"
   },
   {
    "kind": "repo",
    "title": "Sudhendra/pretrain-index",
-   "stars": 1733,
+   "stars": 1743,
    "note": "TypeScript · new this week",
    "url": "https://github.com/Sudhendra/pretrain-index",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "biomklfasery/decepticon",
-   "stars": 394,
+   "stars": 395,
    "note": "Python · new this week",
    "url": "https://github.com/biomklfasery/decepticon",
    "source": "GitHub",
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "zhu-j-faceonlive/Chotu-TTS",
-   "stars": 306,
+   "stars": 330,
    "note": "JavaScript · new this week",
    "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
    "source": "GitHub",
@@ -102,8 +102,18 @@
   },
   {
    "kind": "repo",
+   "title": "thom-heinrich/piratecontextprotocol",
+   "stars": 273,
+   "note": "Python · new this week",
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "zhu-j-faceonlive/diffusers.js",
-   "stars": 223,
+   "stars": 235,
    "note": "TypeScript · new this week",
    "url": "https://github.com/zhu-j-faceonlive/diffusers.js",
    "source": "GitHub",
@@ -113,7 +123,7 @@
   {
    "kind": "repo",
    "title": "anthropics/rattle",
-   "stars": 31544,
+   "stars": 31825,
    "note": "Rust · new this week",
    "url": "https://github.com/anthropics/rattle",
    "source": "GitHub",
@@ -123,7 +133,7 @@
   {
    "kind": "repo",
    "title": "the-shop/mitnc",
-   "stars": 22060,
+   "stars": 22587,
    "note": " · new this week",
    "url": "https://github.com/the-shop/mitnc",
    "source": "GitHub",
@@ -133,7 +143,7 @@
   {
    "kind": "repo",
    "title": "jonathanmuller/NoModem",
-   "stars": 10607,
+   "stars": 10737,
    "note": "C · new this week",
    "url": "https://github.com/jonathanmuller/NoModem",
    "source": "GitHub",
@@ -143,7 +153,7 @@
   {
    "kind": "repo",
    "title": "Bndrwe/bob",
-   "stars": 3062,
+   "stars": 3232,
    "note": "Python · new this week",
    "url": "https://github.com/Bndrwe/bob",
    "source": "GitHub",
@@ -153,7 +163,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1285,
+   "points": 1460,
    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
    "source": "Hacker News",
    "url": "https://mistral.ai/news/mistral-discovery/",
@@ -162,34 +172,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 237,
-   "title": "Google got Gemini back to the frontier",
-   "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-   "discuss": "https://news.ycombinator.com/item?id=51012173"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 147,
-   "title": "Anthropic's Crypto-Notes",
-   "source": "Hacker News",
-   "url": "https://github.com/anthropics/crypto-notes",
-   "discuss": "https://news.ycombinator.com/item?id=51012335"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 81,
-   "title": "My challenge to everyone making TLA+ model checkers",
-   "source": "Hacker News",
-   "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
-   "discuss": "https://news.ycombinator.com/item?id=51012902"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 69,
+   "points": 424,
    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=51016411",
@@ -198,20 +181,38 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 55,
-   "title": "Making AI represent knowledge more accurately using less space",
+   "points": 387,
+   "title": "Google got Gemini back to the frontier",
    "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2612.32595",
-   "discuss": "https://news.ycombinator.com/item?id=51013783"
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "discuss": "https://news.ycombinator.com/item?id=51012173"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 44,
-   "title": "An update on OpenAI's approach to safety cases",
+   "points": 51,
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
    "source": "Hacker News",
-   "url": "https://openai.com/index/openai-safety-cases-update/",
-   "discuss": "https://news.ycombinator.com/item?id=51015090"
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "discuss": "https://news.ycombinator.com/item?id=51019266"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 24,
+   "title": "JP Morgan AI Tracker report [pdf]",
+   "source": "Hacker News",
+   "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+   "discuss": "https://news.ycombinator.com/item?id=51018567"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 9,
+   "title": "Targeted model compression leads to compute multipliers",
+   "source": "Hacker News",
+   "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+   "discuss": "https://news.ycombinator.com/item?id=51019239"
   },
   {
    "kind": "news",

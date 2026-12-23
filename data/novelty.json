@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "note": "Free, limited-shelf-life items. Expiry dates are real; downloads come down when an item expires. No prices, no checkout, no counts.",
   "items": [
     {
@@ -76,8 +76,8 @@
       "available_until": "2026-12-22T23:59:00+05:30",
       "available_until_label": "Tuesday 22 December 2026, 11:59 PM IST",
       "hook": "Automation bias and habituation (after a few correct proposals, confirming an AI-prepared payment becomes a reflex) plus loss aversion aimed at the right loss (a payment you confirmed yourself, to an account taken from a fake or altered invoice, may be hard to get back) plus novelty bias used on purpose; pegged to LHV letting customers' AI assistants prepare payments they confirm in the bank's app (13 Dec 2026) and the ABM/AIBIM credentials-and-AI-apps reminder (11 Dec 2026); a first-week snapshot, so it comes down after 22 December.",
-      "asset": "novelty/confirm-screen-check.md",
-      "status": "live"
+      "asset": null,
+      "status": "expired"
     },
     {
       "id": "ai-caller-front-door-card",

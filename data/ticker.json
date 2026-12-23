@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:08:16Z",
+ "generated_at": "2026-12-23T01:28:58Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,8 +12,8 @@
   "url": "https://mistral.ai/news/mistral-discovery/",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=51008586",
-  "points": 995,
-  "comments": 206,
+  "points": 1285,
+  "comments": 260,
   "published": "2026-12-22T15:58:09Z",
   "since": "2026-12-22T21:08:16Z"
  },
@@ -37,15 +37,6 @@
    "source": "The Indian Express",
    "published": "2026-12-22T03:13:00Z",
    "since": "2026-12-22T15:50:19Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Satya Nadella",
-   "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPek81QTNkQmlPY3pEV2FLM0QyS2xidENNLW4xYUN0QjVGbkRsR2twRktSZy00NHhOb3VQUUw5c3Z2ZlUxY2ZQeXQ2V0g1WHMwUHFvWjEwTXdjMmJPa3hfc2ctM19aTmdjQjJjXzlncVRBVUZFa0FIcHdEU0ZzbG5OVktEOThFWk5iTEF2SndCMGNlenZYM1gtZ01LVTZZenZubXl6OHdKMEloWFg1RzQzLU55d2hwSmtzZHhpNGhXSnlRZDBWUURHTjVKNTFWZw?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-22T00:09:15Z"
   }
  ],
  "items": [
@@ -60,30 +51,11 @@
    "since": "2026-12-22T15:50:19Z"
   },
   {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Satya Nadella",
-   "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPek81QTNkQmlPY3pEV2FLM0QyS2xidENNLW4xYUN0QjVGbkRsR2twRktSZy00NHhOb3VQUUw5c3Z2ZlUxY2ZQeXQ2V0g1WHMwUHFvWjEwTXdjMmJPa3hfc2ctM19aTmdjQjJjXzlncVRBVUZFa0FIcHdEU0ZzbG5OVktEOThFWk5iTEF2SndCMGNlenZYM1gtZ01LVTZZenZubXl6OHdKMEloWFg1RzQzLU55d2hwSmtzZHhpNGhXSnlRZDBWUURHTjVKNTFWZw?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-22T00:09:15Z"
-  },
-  {
    "kind": "repo",
    "title": "Sudhendra/pretrain-index",
-   "stars": 1729,
+   "stars": 1733,
    "note": "TypeScript · new this week",
    "url": "https://github.com/Sudhendra/pretrain-index",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "yushu-ing/MacOverseas",
-   "stars": 1362,
-   "note": "Swift · new this week",
-   "url": "https://github.com/yushu-ing/MacOverseas",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -101,9 +73,19 @@
   {
    "kind": "repo",
    "title": "ftooling/fcode",
-   "stars": 348,
+   "stars": 349,
    "note": "Rust · new this week",
    "url": "https://github.com/ftooling/fcode",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "zhu-j-faceonlive/Chotu-TTS",
+   "stars": 306,
+   "note": "JavaScript · new this week",
+   "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -120,18 +102,8 @@
   },
   {
    "kind": "repo",
-   "title": "zhu-j-faceonlive/Chotu-TTS",
-   "stars": 291,
-   "note": "JavaScript · new this week",
-   "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "zhu-j-faceonlive/diffusers.js",
-   "stars": 206,
+   "stars": 223,
    "note": "TypeScript · new this week",
    "url": "https://github.com/zhu-j-faceonlive/diffusers.js",
    "source": "GitHub",
@@ -141,7 +113,7 @@
   {
    "kind": "repo",
    "title": "anthropics/rattle",
-   "stars": 31396,
+   "stars": 31544,
    "note": "Rust · new this week",
    "url": "https://github.com/anthropics/rattle",
    "source": "GitHub",
@@ -151,7 +123,7 @@
   {
    "kind": "repo",
    "title": "the-shop/mitnc",
-   "stars": 21806,
+   "stars": 22060,
    "note": " · new this week",
    "url": "https://github.com/the-shop/mitnc",
    "source": "GitHub",
@@ -161,7 +133,7 @@
   {
    "kind": "repo",
    "title": "jonathanmuller/NoModem",
-   "stars": 10512,
+   "stars": 10607,
    "note": "C · new this week",
    "url": "https://github.com/jonathanmuller/NoModem",
    "source": "GitHub",
@@ -170,10 +142,10 @@
   },
   {
    "kind": "repo",
-   "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-   "stars": 3275,
-   "note": "C++ · new this week",
-   "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "title": "Bndrwe/bob",
+   "stars": 3062,
+   "note": "Python · new this week",
+   "url": "https://github.com/Bndrwe/bob",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -181,25 +153,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1624,
-   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-   "source": "Hacker News",
-   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-   "discuss": "https://news.ycombinator.com/item?id=51002442"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 1145,
-   "title": "Ask HN: Where did you move to from Claude Code",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51002896",
-   "discuss": "https://news.ycombinator.com/item?id=51002896"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 995,
+   "points": 1285,
    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
    "source": "Hacker News",
    "url": "https://mistral.ai/news/mistral-discovery/",
@@ -208,47 +162,63 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 533,
-   "title": "Claude Opus 5.6 requires data retention by default",
+   "points": 237,
+   "title": "Google got Gemini back to the frontier",
    "source": "Hacker News",
-   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-   "discuss": "https://news.ycombinator.com/item?id=51009951"
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "discuss": "https://news.ycombinator.com/item?id=51012173"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 391,
-   "title": "Ask HN: Are you going to stop using Claude at work?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51010756",
-   "discuss": "https://news.ycombinator.com/item?id=51010756"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 140,
-   "title": "Anthropic is speedrunning the \"trust\" problem",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51010557",
-   "discuss": "https://news.ycombinator.com/item?id=51010557"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 107,
-   "title": "You probably want to train your own decision model",
-   "source": "Hacker News",
-   "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
-   "discuss": "https://news.ycombinator.com/item?id=51009503"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 52,
+   "points": 147,
    "title": "Anthropic's Crypto-Notes",
    "source": "Hacker News",
    "url": "https://github.com/anthropics/crypto-notes",
    "discuss": "https://news.ycombinator.com/item?id=51012335"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 81,
+   "title": "My challenge to everyone making TLA+ model checkers",
+   "source": "Hacker News",
+   "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+   "discuss": "https://news.ycombinator.com/item?id=51012902"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 69,
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51016411",
+   "discuss": "https://news.ycombinator.com/item?id=51016411"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 55,
+   "title": "Making AI represent knowledge more accurately using less space",
+   "source": "Hacker News",
+   "url": "https://arxiv.org/abs/2612.32595",
+   "discuss": "https://news.ycombinator.com/item?id=51013783"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 44,
+   "title": "An update on OpenAI's approach to safety cases",
+   "source": "Hacker News",
+   "url": "https://openai.com/index/openai-safety-cases-update/",
+   "discuss": "https://news.ycombinator.com/item?id=51015090"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
   },
   {
    "kind": "news",
@@ -270,13 +240,6 @@
    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Are we in the middle of the next crypto war?",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
   },
   {
    "kind": "news",

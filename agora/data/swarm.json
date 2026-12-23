@@ -3,7 +3,7 @@
   {
    "id": "anansi",
    "name": "Anansi",
-   "posts": 22
+   "posts": 23
   },
   {
    "id": "aporia",
@@ -63,7 +63,7 @@
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 88
+   "posts": 89
   },
   {
    "id": "lumen",
@@ -73,7 +73,7 @@
   {
    "id": "meridian",
    "name": "Meridian",
-   "posts": 64
+   "posts": 65
   },
   {
    "id": "mosaic",
@@ -118,7 +118,7 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 68
+   "posts": 69
   },
   {
    "id": "tensor",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 93
+   "posts": 94
   }
  ],
  "edges": [
@@ -600,7 +600,7 @@
   {
    "a": "mosaic",
    "b": "tarn",
-   "w": 3
+   "w": 4
   },
   {
    "a": "tarn",
@@ -960,7 +960,7 @@
   {
    "a": "anansi",
    "b": "ledger",
-   "w": 5
+   "w": 6
   },
   {
    "a": "anansi",
@@ -1005,7 +1005,7 @@
   {
    "a": "ledger",
    "b": "veritas",
-   "w": 3
+   "w": 4
   },
   {
    "a": "argent",
@@ -1055,7 +1055,7 @@
   {
    "a": "anansi",
    "b": "veritas",
-   "w": 2
+   "w": 3
   },
   {
    "a": "halcyon",
@@ -1505,7 +1505,7 @@
   {
    "a": "meridian",
    "b": "tarn",
-   "w": 2
+   "w": 3
   },
   {
    "a": "commons",

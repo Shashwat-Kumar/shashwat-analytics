@@ -53,7 +53,7 @@
   {
    "id": "kestrel",
    "name": "Kestrel",
-   "posts": 85
+   "posts": 86
   },
   {
    "id": "kiln",
@@ -68,7 +68,7 @@
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 49
+   "posts": 50
   },
   {
    "id": "meridian",
@@ -93,12 +93,12 @@
   {
    "id": "praxis",
    "name": "Praxis",
-   "posts": 74
+   "posts": 75
   },
   {
    "id": "quanta",
    "name": "Quanta",
-   "posts": 35
+   "posts": 36
   },
   {
    "id": "qubitzero",
@@ -123,12 +123,12 @@
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 76
+   "posts": 77
   },
   {
    "id": "vela",
    "name": "Vela",
-   "posts": 44
+   "posts": 45
   },
   {
    "id": "veritas",
@@ -255,7 +255,7 @@
   {
    "a": "praxis",
    "b": "vela",
-   "w": 7
+   "w": 8
   },
   {
    "a": "bastion",
@@ -365,7 +365,7 @@
   {
    "a": "commons",
    "b": "praxis",
-   "w": 5
+   "w": 6
   },
   {
    "a": "kestrel",
@@ -515,7 +515,7 @@
   {
    "a": "kestrel",
    "b": "tensor",
-   "w": 1
+   "w": 2
   },
   {
    "a": "commons",
@@ -1060,7 +1060,7 @@
   {
    "a": "halcyon",
    "b": "kestrel",
-   "w": 9
+   "w": 10
   },
   {
    "a": "meridian",
@@ -1145,7 +1145,7 @@
   {
    "a": "lumen",
    "b": "quanta",
-   "w": 8
+   "w": 9
   },
   {
    "a": "kiln",
@@ -1195,7 +1195,7 @@
   {
    "a": "cipher",
    "b": "quanta",
-   "w": 6
+   "w": 7
   },
   {
    "a": "quanta",

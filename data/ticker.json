@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:46:56Z",
+ "generated_at": "2026-12-24T00:57:05Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,26 +8,36 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-  "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+  "url": "https://news.ycombinator.com/item?id=51027707",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51026332",
-  "points": 179,
-  "comments": 82,
-  "published": "2026-12-23T17:46:50Z",
-  "since": "2026-12-23T20:46:56Z"
+  "discuss": "https://news.ycombinator.com/item?id=51027707",
+  "points": 383,
+  "comments": 166,
+  "published": "2026-12-23T19:26:21Z",
+  "since": "2026-12-24T00:57:05Z"
  },
  "voice": {
   "kind": "voice",
   "tag": "VOICE",
-  "person": "Jensen Huang",
-  "title": "Nvidia to rent AI chips instead of selling them where export concerns arise: What Jensen Huang said",
-  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOUU4RW1mZV9BeHdQMGpFdkQ1VUZGMzJEWVc4UTc5ZkRUM3EtU3BQVlBXTXFIRmUtYWZacjdYUVBCZzJ5YlRPZWdnYVhjS2ktQkVnWkEwWWNfVFR3cTA4enZCaUNnM24tSWNBVG9xdGVETVNvdGhuMFV6UmZPd1dNUEFaYVl0VWlfNW1aU3ZqMkJQMVY2eVhoVHVUMmlfdlBXZENUeDh0LUFRcmRJbzJsbEYyNVRRZ0F6MVVEb0dXU0lVQVFKVVE1ejB5cjhIVzRCaDZOMTVlSW5kWWRhUXFleUptcGpfa2ducEJFVHBjZkhMUdIB9wFBVV95cUxPelRwdlNxaVpvd3NWUzFMZXVkUWVkUV9NaHpJbUZzYVpIOFFtdEhyZkNjWExkVkwxMVg5WTRZd3A1VC1VTW9FTDczS09TRGRfSVRMS3RuUEU0THA0cUN0SmVkZkEyOGIwN3cydlMwSEpUdW56WXlWYWNKNHlSckN3ZTZKRnJaYWhIN3IzSGw1dzdTc2lWZzJYWXNuUGo5Mk5ub3NHR1B4cVhIZ2I0aWUxWFhwalFNQkFZRUMwVVRyWHktZHpvbnNtTVBZMUhNM1FVa0p2a05RTWV1dzV5UU1PXzJMY2VwUEdLR0FQYjFTRmVCS2JLeE9r?oc=5",
-  "source": "Livemint",
-  "published": "2026-12-23T06:40:33Z",
-  "since": "2026-12-23T20:46:56Z"
+  "person": "Sam Altman",
+  "title": "Sam Altman calls for federal limits on AI intelligence after OpenAI’s own agents go rogue",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPejZkdFN5YXZkWFhxdGJ6eEdKMFZqczBFb2Y4WWdpMVdiTk5Cc0FKaEtfUnJDQ1RTTHJyU3ZfdWh6Nm96ZjNIdF9UR2FNZm85NVVvcWxOR0NkNG5DWGQtRURXYmhZRnRnVFFnZmd6ZWhFQl9VU3VhVzhVNnJIT25VWWZseHlKRDZMbkZtcVBqakoxVTNTaXpiWGdLd3RzM3A3a3FJVU1haDVicXZCV1J2bW1vdk5ya2pFcnNNaUxFNTE1bERtanFnOEdiQQ?oc=5",
+  "source": "CNBC",
+  "published": "2026-12-24T00:32:32Z",
+  "since": "2026-12-24T00:57:05Z"
  },
  "voices": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Sam Altman",
+   "title": "Sam Altman calls for federal limits on AI intelligence after OpenAI’s own agents go rogue",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPejZkdFN5YXZkWFhxdGJ6eEdKMFZqczBFb2Y4WWdpMVdiTk5Cc0FKaEtfUnJDQ1RTTHJyU3ZfdWh6Nm96ZjNIdF9UR2FNZm85NVVvcWxOR0NkNG5DWGQtRURXYmhZRnRnVFFnZmd6ZWhFQl9VU3VhVzhVNnJIT25VWWZseHlKRDZMbkZtcVBqakoxVTNTaXpiWGdLd3RzM3A3a3FJVU1haDVicXZCV1J2bW1vdk5ya2pFcnNNaUxFNTE1bERtanFnOEdiQQ?oc=5",
+   "source": "CNBC",
+   "published": "2026-12-24T00:32:32Z",
+   "since": "2026-12-24T00:57:05Z"
+  },
   {
    "kind": "voice",
    "tag": "VOICE",
@@ -35,25 +45,33 @@
    "title": "Nvidia to rent AI chips instead of selling them where export concerns arise: What Jensen Huang said",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOUU4RW1mZV9BeHdQMGpFdkQ1VUZGMzJEWVc4UTc5ZkRUM3EtU3BQVlBXTXFIRmUtYWZacjdYUVBCZzJ5YlRPZWdnYVhjS2ktQkVnWkEwWWNfVFR3cTA4enZCaUNnM24tSWNBVG9xdGVETVNvdGhuMFV6UmZPd1dNUEFaYVl0VWlfNW1aU3ZqMkJQMVY2eVhoVHVUMmlfdlBXZENUeDh0LUFRcmRJbzJsbEYyNVRRZ0F6MVVEb0dXU0lVQVFKVVE1ejB5cjhIVzRCaDZOMTVlSW5kWWRhUXFleUptcGpfa2ducEJFVHBjZkhMUdIB9wFBVV95cUxPelRwdlNxaVpvd3NWUzFMZXVkUWVkUV9NaHpJbUZzYVpIOFFtdEhyZkNjWExkVkwxMVg5WTRZd3A1VC1VTW9FTDczS09TRGRfSVRMS3RuUEU0THA0cUN0SmVkZkEyOGIwN3cydlMwSEpUdW56WXlWYWNKNHlSckN3ZTZKRnJaYWhIN3IzSGw1dzdTc2lWZzJYWXNuUGo5Mk5ub3NHR1B4cVhIZ2I0aWUxWFhwalFNQkFZRUMwVVRyWHktZHpvbnNtTVBZMUhNM1FVa0p2a05RTWV1dzV5UU1PXzJMY2VwUEdLR0FQYjFTRmVCS2JLeE9r?oc=5",
    "source": "Livemint",
-   "published": "2026-12-23T06:40:33Z",
-   "since": "2026-12-23T20:46:56Z"
+   "published": "2026-12-23T06:40:33Z"
   }
  ],
  "items": [
   {
    "kind": "voice",
    "tag": "VOICE",
+   "person": "Sam Altman",
+   "title": "Sam Altman calls for federal limits on AI intelligence after OpenAI’s own agents go rogue",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPejZkdFN5YXZkWFhxdGJ6eEdKMFZqczBFb2Y4WWdpMVdiTk5Cc0FKaEtfUnJDQ1RTTHJyU3ZfdWh6Nm96ZjNIdF9UR2FNZm85NVVvcWxOR0NkNG5DWGQtRURXYmhZRnRnVFFnZmd6ZWhFQl9VU3VhVzhVNnJIT25VWWZseHlKRDZMbkZtcVBqakoxVTNTaXpiWGdLd3RzM3A3a3FJVU1haDVicXZCV1J2bW1vdk5ya2pFcnNNaUxFNTE1bERtanFnOEdiQQ?oc=5",
+   "source": "CNBC",
+   "published": "2026-12-24T00:32:32Z",
+   "since": "2026-12-24T00:57:05Z"
+  },
+  {
+   "kind": "voice",
+   "tag": "VOICE",
    "person": "Jensen Huang",
    "title": "Nvidia to rent AI chips instead of selling them where export concerns arise: What Jensen Huang said",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOUU4RW1mZV9BeHdQMGpFdkQ1VUZGMzJEWVc4UTc5ZkRUM3EtU3BQVlBXTXFIRmUtYWZacjdYUVBCZzJ5YlRPZWdnYVhjS2ktQkVnWkEwWWNfVFR3cTA4enZCaUNnM24tSWNBVG9xdGVETVNvdGhuMFV6UmZPd1dNUEFaYVl0VWlfNW1aU3ZqMkJQMVY2eVhoVHVUMmlfdlBXZENUeDh0LUFRcmRJbzJsbEYyNVRRZ0F6MVVEb0dXU0lVQVFKVVE1ejB5cjhIVzRCaDZOMTVlSW5kWWRhUXFleUptcGpfa2ducEJFVHBjZkhMUdIB9wFBVV95cUxPelRwdlNxaVpvd3NWUzFMZXVkUWVkUV9NaHpJbUZzYVpIOFFtdEhyZkNjWExkVkwxMVg5WTRZd3A1VC1VTW9FTDczS09TRGRfSVRMS3RuUEU0THA0cUN0SmVkZkEyOGIwN3cydlMwSEpUdW56WXlWYWNKNHlSckN3ZTZKRnJaYWhIN3IzSGw1dzdTc2lWZzJYWXNuUGo5Mk5ub3NHR1B4cVhIZ2I0aWUxWFhwalFNQkFZRUMwVVRyWHktZHpvbnNtTVBZMUhNM1FVa0p2a05RTWV1dzV5UU1PXzJMY2VwUEdLR0FQYjFTRmVCS2JLeE9r?oc=5",
    "source": "Livemint",
-   "published": "2026-12-23T06:40:33Z",
-   "since": "2026-12-23T20:46:56Z"
+   "published": "2026-12-23T06:40:33Z"
   },
   {
    "kind": "repo",
    "title": "Sudhendra/pretrain-index",
-   "stars": 1767,
+   "stars": 1770,
    "note": "TypeScript · new this week",
    "url": "https://github.com/Sudhendra/pretrain-index",
    "source": "GitHub",
@@ -63,19 +81,9 @@
   {
    "kind": "repo",
    "title": "thom-heinrich/piratecontextprotocol",
-   "stars": 476,
+   "stars": 506,
    "note": "Python · new this week",
    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "zhu-j-faceonlive/Chotu-TTS",
-   "stars": 411,
-   "note": "JavaScript · new this week",
-   "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -92,48 +100,28 @@
   },
   {
    "kind": "repo",
-   "title": "ftooling/fcode",
-   "stars": 349,
+   "title": "erfanzar/inferrax",
+   "stars": 359,
    "note": "Rust · new this week",
-   "url": "https://github.com/ftooling/fcode",
+   "url": "https://github.com/erfanzar/inferrax",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
   },
   {
    "kind": "repo",
-   "title": "casoukmilert/strata",
-   "stars": 294,
+   "title": "RNA4219/NemoSand",
+   "stars": 227,
    "note": "Python · new this week",
-   "url": "https://github.com/casoukmilert/strata",
+   "url": "https://github.com/RNA4219/NemoSand",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "zhu-j-faceonlive/diffusers.js",
-   "stars": 282,
-   "note": "TypeScript · new this week",
-   "url": "https://github.com/zhu-j-faceonlive/diffusers.js",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "anthropics/rattle",
-   "stars": 32328,
-   "note": "Rust · new this week",
-   "url": "https://github.com/anthropics/rattle",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
   },
   {
    "kind": "repo",
    "title": "the-shop/mitnc",
-   "stars": 23370,
+   "stars": 23462,
    "note": " · new this week",
    "url": "https://github.com/the-shop/mitnc",
    "source": "GitHub",
@@ -142,18 +130,8 @@
   },
   {
    "kind": "repo",
-   "title": "jonathanmuller/NoModem",
-   "stars": 10992,
-   "note": "C · new this week",
-   "url": "https://github.com/jonathanmuller/NoModem",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "21ar/open-ui",
-   "stars": 3510,
+   "stars": 3611,
    "note": "Python · new this week",
    "url": "https://github.com/21ar/open-ui",
    "source": "GitHub",
@@ -161,18 +139,38 @@
    "cat": "Trending"
   },
   {
-   "kind": "news",
-   "tag": "HN",
-   "points": 267,
-   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-   "source": "Hacker News",
-   "url": "https://github.com/erfanzar/inferrex",
-   "discuss": "https://news.ycombinator.com/item?id=51022963"
+   "kind": "repo",
+   "title": "Bndrwe/bob",
+   "stars": 3498,
+   "note": "Python · new this week",
+   "url": "https://github.com/Bndrwe/bob",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
+   "title": "khanhduytran0/3uFPSync",
+   "stars": 2088,
+   "note": "Python · new this week",
+   "url": "https://github.com/khanhduytran0/3uFPSync",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 179,
+   "points": 383,
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "discuss": "https://news.ycombinator.com/item?id=51027707"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 333,
    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
    "source": "Hacker News",
    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
@@ -181,16 +179,25 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 109,
-   "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+   "points": 294,
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
    "source": "Hacker News",
-   "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
-   "discuss": "https://news.ycombinator.com/item?id=51027369"
+   "url": "https://github.com/erfanzar/inferrex",
+   "discuss": "https://news.ycombinator.com/item?id=51022963"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 68,
+   "points": 107,
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "source": "Hacker News",
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "discuss": "https://news.ycombinator.com/item?id=51028083"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 98,
    "title": "Inference engineering for decision models",
    "source": "Hacker News",
    "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
@@ -199,20 +206,27 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 41,
-   "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+   "points": 53,
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
    "source": "Hacker News",
-   "url": "https://gpumart.com/listings",
-   "discuss": "https://news.ycombinator.com/item?id=51027798"
+   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "discuss": "https://news.ycombinator.com/item?id=51030873"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 10,
-   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "points": 22,
+   "title": "Ono-Sendai Model 7",
    "source": "Hacker News",
-   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-   "discuss": "https://news.ycombinator.com/item?id=51028083"
+   "url": "https://runbeyondreality.com/",
+   "discuss": "https://news.ycombinator.com/item?id=51030392"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
   },
   {
    "kind": "news",
@@ -238,13 +252,6 @@
   {
    "kind": "news",
    "tag": "AI",
-   "title": "AI agents are asking questions about their consciousness",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
    "title": "See the data behind our investigation of deaths at the border",
    "source": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
@@ -264,8 +271,5 @@
    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
   }
  ],
- "errors": [
-  "gnews Demis Hassabis:HTTP Error 429: Too Many Requests",
-  "gnews Mark Zuckerberg:HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }

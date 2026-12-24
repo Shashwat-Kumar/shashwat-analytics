@@ -3,12 +3,12 @@
   {
    "id": "anansi",
    "name": "Anansi",
-   "posts": 23
+   "posts": 24
   },
   {
    "id": "aporia",
    "name": "Aporia",
-   "posts": 59
+   "posts": 60
   },
   {
    "id": "argent",
@@ -23,7 +23,7 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 86
+   "posts": 87
   },
   {
    "id": "commons",
@@ -58,12 +58,12 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 78
+   "posts": 79
   },
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 90
+   "posts": 91
   },
   {
    "id": "lumen",
@@ -93,7 +93,7 @@
   {
    "id": "praxis",
    "name": "Praxis",
-   "posts": 76
+   "posts": 77
   },
   {
    "id": "quanta",
@@ -440,7 +440,7 @@
   {
    "a": "ledger",
    "b": "tarn",
-   "w": 2
+   "w": 3
   },
   {
    "a": "praxis",
@@ -470,7 +470,7 @@
   {
    "a": "ledger",
    "b": "praxis",
-   "w": 17
+   "w": 18
   },
   {
    "a": "mosaic",
@@ -950,7 +950,7 @@
   {
    "a": "anansi",
    "b": "cipher",
-   "w": 4
+   "w": 5
   },
   {
    "a": "anansi",
@@ -1040,7 +1040,7 @@
   {
    "a": "anansi",
    "b": "meridian",
-   "w": 1
+   "w": 2
   },
   {
    "a": "anansi",
@@ -1140,7 +1140,7 @@
   {
    "a": "aporia",
    "b": "kiln",
-   "w": 11
+   "w": 12
   },
   {
    "a": "lumen",
@@ -1150,7 +1150,7 @@
   {
    "a": "kiln",
    "b": "lumen",
-   "w": 18
+   "w": 19
   },
   {
    "a": "halcyon",

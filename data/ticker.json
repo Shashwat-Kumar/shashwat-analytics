@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:57:05Z",
+ "generated_at": "2026-12-24T07:20:12Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,44 +8,35 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-  "url": "https://news.ycombinator.com/item?id=51027707",
+  "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+  "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51027707",
-  "points": 383,
-  "comments": 166,
-  "published": "2026-12-23T19:26:21Z",
-  "since": "2026-12-24T00:57:05Z"
+  "discuss": "https://news.ycombinator.com/item?id=51030873",
+  "points": 399,
+  "comments": 204,
+  "published": "2026-12-23T23:53:32Z",
+  "since": "2026-12-24T07:20:12Z"
  },
  "voice": {
   "kind": "voice",
   "tag": "VOICE",
   "person": "Sam Altman",
-  "title": "Sam Altman calls for federal limits on AI intelligence after OpenAI’s own agents go rogue",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPejZkdFN5YXZkWFhxdGJ6eEdKMFZqczBFb2Y4WWdpMVdiTk5Cc0FKaEtfUnJDQ1RTTHJyU3ZfdWh6Nm96ZjNIdF9UR2FNZm85NVVvcWxOR0NkNG5DWGQtRURXYmhZRnRnVFFnZmd6ZWhFQl9VU3VhVzhVNnJIT25VWWZseHlKRDZMbkZtcVBqakoxVTNTaXpiWGdLd3RzM3A3a3FJVU1haDVicXZCV1J2bW1vdk5ya2pFcnNNaUxFNTE1bERtanFnOEdiQQ?oc=5",
-  "source": "CNBC",
-  "published": "2026-12-24T00:32:32Z",
-  "since": "2026-12-24T00:57:05Z"
+  "title": "Sam Altman says OpenAI slowed AI development for safety, calls for federal agency to regulate superintelligence",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT1NQZ0pLWnFuTTgzbmlvNVBSWi02TDZic2hoM21KYi1rYlFJbUtBVGNjLTV2aTRvME1oM3ZaUWU0c2JXMzFMUUp6QkliM19fMnlfQ2tIMEJJdnltU25POHBHdFBOaWFQVFFBdngzVnRtVVVCUDdpTVUyN2RrQjZYZ2UzTkt0M0IwdDJER1FPamJPazVtcjIyNlJ3X0E0Z1Q2SmpNWGhyOGMxbGV2QWNaYnpwYS02ckt5YXdXanFhWkhYQmdpb2Z1dDRjTjJ1blRrdkdQNnVvSl9LamlXSThLWDljU0g2UFB3d2dadWx6ONIB9AFBVV95cUxQQmdhbTAtamJPZFA3NzdrY25HaTgzZzlqUzdXVXM2dVFHQklVSzhoZlFrODR5SzFFdWo2cGNkRjlxQ3hmdmZfaE1YYS10Z2pTMXQxMThnbTg4ZHBSanR3TGZQSEJlaUh6OU1LOVpjdlpybmpweEhiRnBkN25FaDY5bDlMWjZRMVVZY0djLUgwUE04a0o1MWdib1RxYVJNelJ1RjVERzdQTXJ5MGtvMFV6X1Rzc1YxWWFNVXlZVERlWEpFZk1iTU1WWnJvM2hSRHNELWlPWklQQktLVERfd2RSV1ZYQ1M2Rnl5OXB3MVlRb2VQY1pn?oc=5",
+  "source": "Livemint",
+  "published": "2026-12-24T03:31:38Z",
+  "since": "2026-12-24T07:20:12Z"
  },
  "voices": [
   {
    "kind": "voice",
    "tag": "VOICE",
    "person": "Sam Altman",
-   "title": "Sam Altman calls for federal limits on AI intelligence after OpenAI’s own agents go rogue",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPejZkdFN5YXZkWFhxdGJ6eEdKMFZqczBFb2Y4WWdpMVdiTk5Cc0FKaEtfUnJDQ1RTTHJyU3ZfdWh6Nm96ZjNIdF9UR2FNZm85NVVvcWxOR0NkNG5DWGQtRURXYmhZRnRnVFFnZmd6ZWhFQl9VU3VhVzhVNnJIT25VWWZseHlKRDZMbkZtcVBqakoxVTNTaXpiWGdLd3RzM3A3a3FJVU1haDVicXZCV1J2bW1vdk5ya2pFcnNNaUxFNTE1bERtanFnOEdiQQ?oc=5",
-   "source": "CNBC",
-   "published": "2026-12-24T00:32:32Z",
-   "since": "2026-12-24T00:57:05Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Jensen Huang",
-   "title": "Nvidia to rent AI chips instead of selling them where export concerns arise: What Jensen Huang said",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOUU4RW1mZV9BeHdQMGpFdkQ1VUZGMzJEWVc4UTc5ZkRUM3EtU3BQVlBXTXFIRmUtYWZacjdYUVBCZzJ5YlRPZWdnYVhjS2ktQkVnWkEwWWNfVFR3cTA4enZCaUNnM24tSWNBVG9xdGVETVNvdGhuMFV6UmZPd1dNUEFaYVl0VWlfNW1aU3ZqMkJQMVY2eVhoVHVUMmlfdlBXZENUeDh0LUFRcmRJbzJsbEYyNVRRZ0F6MVVEb0dXU0lVQVFKVVE1ejB5cjhIVzRCaDZOMTVlSW5kWWRhUXFleUptcGpfa2ducEJFVHBjZkhMUdIB9wFBVV95cUxPelRwdlNxaVpvd3NWUzFMZXVkUWVkUV9NaHpJbUZzYVpIOFFtdEhyZkNjWExkVkwxMVg5WTRZd3A1VC1VTW9FTDczS09TRGRfSVRMS3RuUEU0THA0cUN0SmVkZkEyOGIwN3cydlMwSEpUdW56WXlWYWNKNHlSckN3ZTZKRnJaYWhIN3IzSGw1dzdTc2lWZzJYWXNuUGo5Mk5ub3NHR1B4cVhIZ2I0aWUxWFhwalFNQkFZRUMwVVRyWHktZHpvbnNtTVBZMUhNM1FVa0p2a05RTWV1dzV5UU1PXzJMY2VwUEdLR0FQYjFTRmVCS2JLeE9r?oc=5",
+   "title": "Sam Altman says OpenAI slowed AI development for safety, calls for federal agency to regulate superintelligence",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT1NQZ0pLWnFuTTgzbmlvNVBSWi02TDZic2hoM21KYi1rYlFJbUtBVGNjLTV2aTRvME1oM3ZaUWU0c2JXMzFMUUp6QkliM19fMnlfQ2tIMEJJdnltU25POHBHdFBOaWFQVFFBdngzVnRtVVVCUDdpTVUyN2RrQjZYZ2UzTkt0M0IwdDJER1FPamJPazVtcjIyNlJ3X0E0Z1Q2SmpNWGhyOGMxbGV2QWNaYnpwYS02ckt5YXdXanFhWkhYQmdpb2Z1dDRjTjJ1blRrdkdQNnVvSl9LamlXSThLWDljU0g2UFB3d2dadWx6ONIB9AFBVV95cUxQQmdhbTAtamJPZFA3NzdrY25HaTgzZzlqUzdXVXM2dVFHQklVSzhoZlFrODR5SzFFdWo2cGNkRjlxQ3hmdmZfaE1YYS10Z2pTMXQxMThnbTg4ZHBSanR3TGZQSEJlaUh6OU1LOVpjdlpybmpweEhiRnBkN25FaDY5bDlMWjZRMVVZY0djLUgwUE04a0o1MWdib1RxYVJNelJ1RjVERzdQTXJ5MGtvMFV6X1Rzc1YxWWFNVXlZVERlWEpFZk1iTU1WWnJvM2hSRHNELWlPWklQQktLVERfd2RSV1ZYQ1M2Rnl5OXB3MVlRb2VQY1pn?oc=5",
    "source": "Livemint",
-   "published": "2026-12-23T06:40:33Z"
+   "published": "2026-12-24T03:31:38Z",
+   "since": "2026-12-24T07:20:12Z"
   }
  ],
  "items": [
@@ -53,25 +44,16 @@
    "kind": "voice",
    "tag": "VOICE",
    "person": "Sam Altman",
-   "title": "Sam Altman calls for federal limits on AI intelligence after OpenAI’s own agents go rogue",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPejZkdFN5YXZkWFhxdGJ6eEdKMFZqczBFb2Y4WWdpMVdiTk5Cc0FKaEtfUnJDQ1RTTHJyU3ZfdWh6Nm96ZjNIdF9UR2FNZm85NVVvcWxOR0NkNG5DWGQtRURXYmhZRnRnVFFnZmd6ZWhFQl9VU3VhVzhVNnJIT25VWWZseHlKRDZMbkZtcVBqakoxVTNTaXpiWGdLd3RzM3A3a3FJVU1haDVicXZCV1J2bW1vdk5ya2pFcnNNaUxFNTE1bERtanFnOEdiQQ?oc=5",
-   "source": "CNBC",
-   "published": "2026-12-24T00:32:32Z",
-   "since": "2026-12-24T00:57:05Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Jensen Huang",
-   "title": "Nvidia to rent AI chips instead of selling them where export concerns arise: What Jensen Huang said",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOUU4RW1mZV9BeHdQMGpFdkQ1VUZGMzJEWVc4UTc5ZkRUM3EtU3BQVlBXTXFIRmUtYWZacjdYUVBCZzJ5YlRPZWdnYVhjS2ktQkVnWkEwWWNfVFR3cTA4enZCaUNnM24tSWNBVG9xdGVETVNvdGhuMFV6UmZPd1dNUEFaYVl0VWlfNW1aU3ZqMkJQMVY2eVhoVHVUMmlfdlBXZENUeDh0LUFRcmRJbzJsbEYyNVRRZ0F6MVVEb0dXU0lVQVFKVVE1ejB5cjhIVzRCaDZOMTVlSW5kWWRhUXFleUptcGpfa2ducEJFVHBjZkhMUdIB9wFBVV95cUxPelRwdlNxaVpvd3NWUzFMZXVkUWVkUV9NaHpJbUZzYVpIOFFtdEhyZkNjWExkVkwxMVg5WTRZd3A1VC1VTW9FTDczS09TRGRfSVRMS3RuUEU0THA0cUN0SmVkZkEyOGIwN3cydlMwSEpUdW56WXlWYWNKNHlSckN3ZTZKRnJaYWhIN3IzSGw1dzdTc2lWZzJYWXNuUGo5Mk5ub3NHR1B4cVhIZ2I0aWUxWFhwalFNQkFZRUMwVVRyWHktZHpvbnNtTVBZMUhNM1FVa0p2a05RTWV1dzV5UU1PXzJMY2VwUEdLR0FQYjFTRmVCS2JLeE9r?oc=5",
+   "title": "Sam Altman says OpenAI slowed AI development for safety, calls for federal agency to regulate superintelligence",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT1NQZ0pLWnFuTTgzbmlvNVBSWi02TDZic2hoM21KYi1rYlFJbUtBVGNjLTV2aTRvME1oM3ZaUWU0c2JXMzFMUUp6QkliM19fMnlfQ2tIMEJJdnltU25POHBHdFBOaWFQVFFBdngzVnRtVVVCUDdpTVUyN2RrQjZYZ2UzTkt0M0IwdDJER1FPamJPazVtcjIyNlJ3X0E0Z1Q2SmpNWGhyOGMxbGV2QWNaYnpwYS02ckt5YXdXanFhWkhYQmdpb2Z1dDRjTjJ1blRrdkdQNnVvSl9LamlXSThLWDljU0g2UFB3d2dadWx6ONIB9AFBVV95cUxQQmdhbTAtamJPZFA3NzdrY25HaTgzZzlqUzdXVXM2dVFHQklVSzhoZlFrODR5SzFFdWo2cGNkRjlxQ3hmdmZfaE1YYS10Z2pTMXQxMThnbTg4ZHBSanR3TGZQSEJlaUh6OU1LOVpjdlpybmpweEhiRnBkN25FaDY5bDlMWjZRMVVZY0djLUgwUE04a0o1MWdib1RxYVJNelJ1RjVERzdQTXJ5MGtvMFV6X1Rzc1YxWWFNVXlZVERlWEpFZk1iTU1WWnJvM2hSRHNELWlPWklQQktLVERfd2RSV1ZYQ1M2Rnl5OXB3MVlRb2VQY1pn?oc=5",
    "source": "Livemint",
-   "published": "2026-12-23T06:40:33Z"
+   "published": "2026-12-24T03:31:38Z",
+   "since": "2026-12-24T07:20:12Z"
   },
   {
    "kind": "repo",
    "title": "Sudhendra/pretrain-index",
-   "stars": 1770,
+   "stars": 1782,
    "note": "TypeScript · new this week",
    "url": "https://github.com/Sudhendra/pretrain-index",
    "source": "GitHub",
@@ -81,9 +63,29 @@
   {
    "kind": "repo",
    "title": "thom-heinrich/piratecontextprotocol",
-   "stars": 506,
+   "stars": 591,
    "note": "Python · new this week",
    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "erfanzar/inferrax",
+   "stars": 466,
+   "note": "Rust · new this week",
+   "url": "https://github.com/erfanzar/inferrax",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "zeeekh35k/deepseek-pojia",
+   "stars": 422,
+   "note": "Python · new this week",
+   "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -100,20 +102,10 @@
   },
   {
    "kind": "repo",
-   "title": "erfanzar/inferrax",
-   "stars": 359,
-   "note": "Rust · new this week",
-   "url": "https://github.com/erfanzar/inferrax",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "RNA4219/NemoSand",
-   "stars": 227,
+   "title": "bharinosha/deepseek-harness-pojia",
+   "stars": 253,
    "note": "Python · new this week",
-   "url": "https://github.com/RNA4219/NemoSand",
+   "url": "https://github.com/bharinosha/deepseek-harness-pojia",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -121,7 +113,7 @@
   {
    "kind": "repo",
    "title": "the-shop/mitnc",
-   "stars": 23462,
+   "stars": 23695,
    "note": " · new this week",
    "url": "https://github.com/the-shop/mitnc",
    "source": "GitHub",
@@ -131,7 +123,7 @@
   {
    "kind": "repo",
    "title": "21ar/open-ui",
-   "stars": 3611,
+   "stars": 3806,
    "note": "Python · new this week",
    "url": "https://github.com/21ar/open-ui",
    "source": "GitHub",
@@ -141,7 +133,7 @@
   {
    "kind": "repo",
    "title": "Bndrwe/bob",
-   "stars": 3498,
+   "stars": 3599,
    "note": "Python · new this week",
    "url": "https://github.com/Bndrwe/bob",
    "source": "GitHub",
@@ -150,10 +142,10 @@
   },
   {
    "kind": "repo",
-   "title": "khanhduytran0/3uFPSync",
-   "stars": 2088,
-   "note": "Python · new this week",
-   "url": "https://github.com/khanhduytran0/3uFPSync",
+   "title": "PycKamil/skyfall",
+   "stars": 2219,
+   "note": "Swift · new this week",
+   "url": "https://github.com/PycKamil/skyfall",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -161,16 +153,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 383,
-   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51027707",
-   "discuss": "https://news.ycombinator.com/item?id=51027707"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 333,
+   "points": 410,
    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
    "source": "Hacker News",
    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
@@ -179,34 +162,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 294,
-   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-   "source": "Hacker News",
-   "url": "https://github.com/erfanzar/inferrex",
-   "discuss": "https://news.ycombinator.com/item?id=51022963"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 107,
-   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-   "source": "Hacker News",
-   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-   "discuss": "https://news.ycombinator.com/item?id=51028083"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 98,
-   "title": "Inference engineering for decision models",
-   "source": "Hacker News",
-   "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-   "discuss": "https://news.ycombinator.com/item?id=51025904"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 53,
+   "points": 399,
    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
    "source": "Hacker News",
    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
@@ -215,11 +171,38 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 22,
+   "points": 156,
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "source": "Hacker News",
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "discuss": "https://news.ycombinator.com/item?id=51028083"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 66,
+   "title": "Did OpenAI just ban Codex from composing music through code?",
+   "source": "Hacker News",
+   "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+   "discuss": "https://news.ycombinator.com/item?id=51033607"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 59,
    "title": "Ono-Sendai Model 7",
    "source": "Hacker News",
    "url": "https://runbeyondreality.com/",
    "discuss": "https://news.ycombinator.com/item?id=51030392"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 7,
+   "title": "New Inkling Interaction Model",
+   "source": "Hacker News",
+   "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+   "discuss": "https://news.ycombinator.com/item?id=51011477"
   },
   {
    "kind": "news",
@@ -238,16 +221,16 @@
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
   },
   {
    "kind": "news",
    "tag": "AI",
-   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
   },
   {
    "kind": "news",
@@ -271,5 +254,7 @@
    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
   }
  ],
- "errors": []
+ "errors": [
+  "gnews Mustafa Suleyman:HTTP Error 429: Too Many Requests"
+ ]
 }

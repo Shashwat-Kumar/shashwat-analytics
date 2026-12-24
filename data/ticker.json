@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:57:52Z",
+ "generated_at": "2026-12-24T20:34:58Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,8 +12,8 @@
   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=51036170",
-  "points": 448,
-  "comments": 270,
+  "points": 950,
+  "comments": 573,
   "published": "2026-12-24T11:33:09Z",
   "since": "2026-12-24T14:57:52Z"
  },
@@ -21,22 +21,22 @@
   "kind": "voice",
   "tag": "VOICE",
   "person": "Sam Altman",
-  "title": "OpenAI boss Sam Altman calls for new AI watchdog",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYTVORUtISTFFRXpzOXVtd21aN3JFZ3lOWW0zVVR3ZmQ4a2M1VV9wcEVmZUhmNHFQeWh3czd4M2dicmdFaUVKYUVNd01WZkg5M0dwSmdNY2U4OUt4eXM4VnJxS0xQLWxEVmZXZHNpek5qeFA5ZklmandtelE0TWFEWlZkR0ZMOTItZEhLZHhjc2NtY0p4NGc?oc=5",
-  "source": "Semafor",
-  "published": "2026-12-24T11:57:00Z",
-  "since": "2026-12-24T14:57:52Z"
+  "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oeGx6NklWdFhQWVVVSVdMRDVIY0dnZTFFMHZPeG5QdVpDNDVJQXYtRDdpRGs2QlgtUWpfUmlQRlRtWE9vcjB4em9zRlVScDNhVFpsQjJqMVY4aG1Obk5ZZGlXUVRGUHdIT2tTTGFiSWtMYTJFN3ZxcGJSRQ?oc=5",
+  "source": "The Guardian",
+  "published": "2026-12-24T18:55:00Z",
+  "since": "2026-12-24T20:34:58Z"
  },
  "voices": [
   {
    "kind": "voice",
    "tag": "VOICE",
    "person": "Sam Altman",
-   "title": "OpenAI boss Sam Altman calls for new AI watchdog",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYTVORUtISTFFRXpzOXVtd21aN3JFZ3lOWW0zVVR3ZmQ4a2M1VV9wcEVmZUhmNHFQeWh3czd4M2dicmdFaUVKYUVNd01WZkg5M0dwSmdNY2U4OUt4eXM4VnJxS0xQLWxEVmZXZHNpek5qeFA5ZklmandtelE0TWFEWlZkR0ZMOTItZEhLZHhjc2NtY0p4NGc?oc=5",
-   "source": "Semafor",
-   "published": "2026-12-24T11:57:00Z",
-   "since": "2026-12-24T14:57:52Z"
+   "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oeGx6NklWdFhQWVVVSVdMRDVIY0dnZTFFMHZPeG5QdVpDNDVJQXYtRDdpRGs2QlgtUWpfUmlQRlRtWE9vcjB4em9zRlVScDNhVFpsQjJqMVY4aG1Obk5ZZGlXUVRGUHdIT2tTTGFiSWtMYTJFN3ZxcGJSRQ?oc=5",
+   "source": "The Guardian",
+   "published": "2026-12-24T18:55:00Z",
+   "since": "2026-12-24T20:34:58Z"
   }
  ],
  "items": [
@@ -44,16 +44,16 @@
    "kind": "voice",
    "tag": "VOICE",
    "person": "Sam Altman",
-   "title": "OpenAI boss Sam Altman calls for new AI watchdog",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYTVORUtISTFFRXpzOXVtd21aN3JFZ3lOWW0zVVR3ZmQ4a2M1VV9wcEVmZUhmNHFQeWh3czd4M2dicmdFaUVKYUVNd01WZkg5M0dwSmdNY2U4OUt4eXM4VnJxS0xQLWxEVmZXZHNpek5qeFA5ZklmandtelE0TWFEWlZkR0ZMOTItZEhLZHhjc2NtY0p4NGc?oc=5",
-   "source": "Semafor",
-   "published": "2026-12-24T11:57:00Z",
-   "since": "2026-12-24T14:57:52Z"
+   "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oeGx6NklWdFhQWVVVSVdMRDVIY0dnZTFFMHZPeG5QdVpDNDVJQXYtRDdpRGs2QlgtUWpfUmlQRlRtWE9vcjB4em9zRlVScDNhVFpsQjJqMVY4aG1Obk5ZZGlXUVRGUHdIT2tTTGFiSWtMYTJFN3ZxcGJSRQ?oc=5",
+   "source": "The Guardian",
+   "published": "2026-12-24T18:55:00Z",
+   "since": "2026-12-24T20:34:58Z"
   },
   {
    "kind": "repo",
    "title": "Sudhendra/pretrain-index",
-   "stars": 1790,
+   "stars": 1794,
    "note": "TypeScript · new this week",
    "url": "https://github.com/Sudhendra/pretrain-index",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "thom-heinrich/piratecontextprotocol",
-   "stars": 708,
+   "stars": 759,
    "note": "Python · new this week",
    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
    "source": "GitHub",
@@ -73,7 +73,7 @@
   {
    "kind": "repo",
    "title": "erfanzar/inferrax",
-   "stars": 600,
+   "stars": 645,
    "note": "Rust · new this week",
    "url": "https://github.com/erfanzar/inferrax",
    "source": "GitHub",
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "zeeekh35k/deepseek-pojia",
-   "stars": 551,
+   "stars": 550,
    "note": "Python · new this week",
    "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "source": "GitHub",
@@ -93,7 +93,7 @@
   {
    "kind": "repo",
    "title": "bharinosha/deepseek-harness-pojia",
-   "stars": 254,
+   "stars": 253,
    "note": "Python · new this week",
    "url": "https://github.com/bharinosha/deepseek-harness-pojia",
    "source": "GitHub",
@@ -103,7 +103,7 @@
   {
    "kind": "repo",
    "title": "RNA4219/NemoSand",
-   "stars": 246,
+   "stars": 252,
    "note": "Python · new this week",
    "url": "https://github.com/RNA4219/NemoSand",
    "source": "GitHub",
@@ -113,7 +113,7 @@
   {
    "kind": "repo",
    "title": "the-shop/mitnc",
-   "stars": 23941,
+   "stars": 24044,
    "note": " · new this week",
    "url": "https://github.com/the-shop/mitnc",
    "source": "GitHub",
@@ -123,7 +123,7 @@
   {
    "kind": "repo",
    "title": "21ar/open-ui",
-   "stars": 4036,
+   "stars": 4151,
    "note": "Python · new this week",
    "url": "https://github.com/21ar/open-ui",
    "source": "GitHub",
@@ -133,7 +133,7 @@
   {
    "kind": "repo",
    "title": "Bndrwe/bob",
-   "stars": 3747,
+   "stars": 3805,
    "note": "Python · new this week",
    "url": "https://github.com/Bndrwe/bob",
    "source": "GitHub",
@@ -142,10 +142,10 @@
   },
   {
    "kind": "repo",
-   "title": "Taichu-AI/ZDTaichu5.1-4B",
-   "stars": 2521,
-   "note": "Python · new this week",
-   "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+   "title": "PycKamil/skyfall",
+   "stars": 2600,
+   "note": "Swift · new this week",
+   "url": "https://github.com/PycKamil/skyfall",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -153,25 +153,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 556,
-   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-   "source": "Hacker News",
-   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-   "discuss": "https://news.ycombinator.com/item?id=51030873"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 467,
-   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-   "source": "Hacker News",
-   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-   "discuss": "https://news.ycombinator.com/item?id=51026332"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 448,
+   "points": 950,
    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
    "source": "Hacker News",
    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
@@ -180,7 +162,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 136,
+   "points": 413,
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "source": "Hacker News",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "discuss": "https://news.ycombinator.com/item?id=51027595"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 199,
    "title": "New Inkling Interaction Model",
    "source": "Hacker News",
    "url": "https://thinkingmachines.ai/news/inkling-interaction/",
@@ -189,20 +180,34 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 109,
-   "title": "OpenAI has banned composing music in Codex",
+   "points": 186,
+   "title": "Getting Started with Open Models",
    "source": "Hacker News",
-   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-   "discuss": "https://news.ycombinator.com/item?id=51036911"
+   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+   "discuss": "https://news.ycombinator.com/item?id=50991550"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 103,
-   "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+   "points": 26,
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
    "source": "Hacker News",
-   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-   "discuss": "https://news.ycombinator.com/item?id=51022204"
+   "url": "https://github.com/openai/codex/issues/70477",
+   "discuss": "https://news.ycombinator.com/item?id=51042083"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Why tech made us feel insane this year",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
   },
   {
    "kind": "news",
@@ -217,20 +222,6 @@
    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
   },
   {
    "kind": "news",

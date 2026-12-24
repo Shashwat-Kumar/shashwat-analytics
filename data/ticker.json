@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T07:20:12Z",
+ "generated_at": "2026-12-24T14:57:52Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,35 +8,35 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-  "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51030873",
-  "points": 399,
-  "comments": 204,
-  "published": "2026-12-23T23:53:32Z",
-  "since": "2026-12-24T07:20:12Z"
+  "discuss": "https://news.ycombinator.com/item?id=51036170",
+  "points": 448,
+  "comments": 270,
+  "published": "2026-12-24T11:33:09Z",
+  "since": "2026-12-24T14:57:52Z"
  },
  "voice": {
   "kind": "voice",
   "tag": "VOICE",
   "person": "Sam Altman",
-  "title": "Sam Altman says OpenAI slowed AI development for safety, calls for federal agency to regulate superintelligence",
-  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT1NQZ0pLWnFuTTgzbmlvNVBSWi02TDZic2hoM21KYi1rYlFJbUtBVGNjLTV2aTRvME1oM3ZaUWU0c2JXMzFMUUp6QkliM19fMnlfQ2tIMEJJdnltU25POHBHdFBOaWFQVFFBdngzVnRtVVVCUDdpTVUyN2RrQjZYZ2UzTkt0M0IwdDJER1FPamJPazVtcjIyNlJ3X0E0Z1Q2SmpNWGhyOGMxbGV2QWNaYnpwYS02ckt5YXdXanFhWkhYQmdpb2Z1dDRjTjJ1blRrdkdQNnVvSl9LamlXSThLWDljU0g2UFB3d2dadWx6ONIB9AFBVV95cUxQQmdhbTAtamJPZFA3NzdrY25HaTgzZzlqUzdXVXM2dVFHQklVSzhoZlFrODR5SzFFdWo2cGNkRjlxQ3hmdmZfaE1YYS10Z2pTMXQxMThnbTg4ZHBSanR3TGZQSEJlaUh6OU1LOVpjdlpybmpweEhiRnBkN25FaDY5bDlMWjZRMVVZY0djLUgwUE04a0o1MWdib1RxYVJNelJ1RjVERzdQTXJ5MGtvMFV6X1Rzc1YxWWFNVXlZVERlWEpFZk1iTU1WWnJvM2hSRHNELWlPWklQQktLVERfd2RSV1ZYQ1M2Rnl5OXB3MVlRb2VQY1pn?oc=5",
-  "source": "Livemint",
-  "published": "2026-12-24T03:31:38Z",
-  "since": "2026-12-24T07:20:12Z"
+  "title": "OpenAI boss Sam Altman calls for new AI watchdog",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYTVORUtISTFFRXpzOXVtd21aN3JFZ3lOWW0zVVR3ZmQ4a2M1VV9wcEVmZUhmNHFQeWh3czd4M2dicmdFaUVKYUVNd01WZkg5M0dwSmdNY2U4OUt4eXM4VnJxS0xQLWxEVmZXZHNpek5qeFA5ZklmandtelE0TWFEWlZkR0ZMOTItZEhLZHhjc2NtY0p4NGc?oc=5",
+  "source": "Semafor",
+  "published": "2026-12-24T11:57:00Z",
+  "since": "2026-12-24T14:57:52Z"
  },
  "voices": [
   {
    "kind": "voice",
    "tag": "VOICE",
    "person": "Sam Altman",
-   "title": "Sam Altman says OpenAI slowed AI development for safety, calls for federal agency to regulate superintelligence",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT1NQZ0pLWnFuTTgzbmlvNVBSWi02TDZic2hoM21KYi1rYlFJbUtBVGNjLTV2aTRvME1oM3ZaUWU0c2JXMzFMUUp6QkliM19fMnlfQ2tIMEJJdnltU25POHBHdFBOaWFQVFFBdngzVnRtVVVCUDdpTVUyN2RrQjZYZ2UzTkt0M0IwdDJER1FPamJPazVtcjIyNlJ3X0E0Z1Q2SmpNWGhyOGMxbGV2QWNaYnpwYS02ckt5YXdXanFhWkhYQmdpb2Z1dDRjTjJ1blRrdkdQNnVvSl9LamlXSThLWDljU0g2UFB3d2dadWx6ONIB9AFBVV95cUxQQmdhbTAtamJPZFA3NzdrY25HaTgzZzlqUzdXVXM2dVFHQklVSzhoZlFrODR5SzFFdWo2cGNkRjlxQ3hmdmZfaE1YYS10Z2pTMXQxMThnbTg4ZHBSanR3TGZQSEJlaUh6OU1LOVpjdlpybmpweEhiRnBkN25FaDY5bDlMWjZRMVVZY0djLUgwUE04a0o1MWdib1RxYVJNelJ1RjVERzdQTXJ5MGtvMFV6X1Rzc1YxWWFNVXlZVERlWEpFZk1iTU1WWnJvM2hSRHNELWlPWklQQktLVERfd2RSV1ZYQ1M2Rnl5OXB3MVlRb2VQY1pn?oc=5",
-   "source": "Livemint",
-   "published": "2026-12-24T03:31:38Z",
-   "since": "2026-12-24T07:20:12Z"
+   "title": "OpenAI boss Sam Altman calls for new AI watchdog",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYTVORUtISTFFRXpzOXVtd21aN3JFZ3lOWW0zVVR3ZmQ4a2M1VV9wcEVmZUhmNHFQeWh3czd4M2dicmdFaUVKYUVNd01WZkg5M0dwSmdNY2U4OUt4eXM4VnJxS0xQLWxEVmZXZHNpek5qeFA5ZklmandtelE0TWFEWlZkR0ZMOTItZEhLZHhjc2NtY0p4NGc?oc=5",
+   "source": "Semafor",
+   "published": "2026-12-24T11:57:00Z",
+   "since": "2026-12-24T14:57:52Z"
   }
  ],
  "items": [
@@ -44,16 +44,16 @@
    "kind": "voice",
    "tag": "VOICE",
    "person": "Sam Altman",
-   "title": "Sam Altman says OpenAI slowed AI development for safety, calls for federal agency to regulate superintelligence",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT1NQZ0pLWnFuTTgzbmlvNVBSWi02TDZic2hoM21KYi1rYlFJbUtBVGNjLTV2aTRvME1oM3ZaUWU0c2JXMzFMUUp6QkliM19fMnlfQ2tIMEJJdnltU25POHBHdFBOaWFQVFFBdngzVnRtVVVCUDdpTVUyN2RrQjZYZ2UzTkt0M0IwdDJER1FPamJPazVtcjIyNlJ3X0E0Z1Q2SmpNWGhyOGMxbGV2QWNaYnpwYS02ckt5YXdXanFhWkhYQmdpb2Z1dDRjTjJ1blRrdkdQNnVvSl9LamlXSThLWDljU0g2UFB3d2dadWx6ONIB9AFBVV95cUxQQmdhbTAtamJPZFA3NzdrY25HaTgzZzlqUzdXVXM2dVFHQklVSzhoZlFrODR5SzFFdWo2cGNkRjlxQ3hmdmZfaE1YYS10Z2pTMXQxMThnbTg4ZHBSanR3TGZQSEJlaUh6OU1LOVpjdlpybmpweEhiRnBkN25FaDY5bDlMWjZRMVVZY0djLUgwUE04a0o1MWdib1RxYVJNelJ1RjVERzdQTXJ5MGtvMFV6X1Rzc1YxWWFNVXlZVERlWEpFZk1iTU1WWnJvM2hSRHNELWlPWklQQktLVERfd2RSV1ZYQ1M2Rnl5OXB3MVlRb2VQY1pn?oc=5",
-   "source": "Livemint",
-   "published": "2026-12-24T03:31:38Z",
-   "since": "2026-12-24T07:20:12Z"
+   "title": "OpenAI boss Sam Altman calls for new AI watchdog",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYTVORUtISTFFRXpzOXVtd21aN3JFZ3lOWW0zVVR3ZmQ4a2M1VV9wcEVmZUhmNHFQeWh3czd4M2dicmdFaUVKYUVNd01WZkg5M0dwSmdNY2U4OUt4eXM4VnJxS0xQLWxEVmZXZHNpek5qeFA5ZklmandtelE0TWFEWlZkR0ZMOTItZEhLZHhjc2NtY0p4NGc?oc=5",
+   "source": "Semafor",
+   "published": "2026-12-24T11:57:00Z",
+   "since": "2026-12-24T14:57:52Z"
   },
   {
    "kind": "repo",
    "title": "Sudhendra/pretrain-index",
-   "stars": 1782,
+   "stars": 1790,
    "note": "TypeScript · new this week",
    "url": "https://github.com/Sudhendra/pretrain-index",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "thom-heinrich/piratecontextprotocol",
-   "stars": 591,
+   "stars": 708,
    "note": "Python · new this week",
    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
    "source": "GitHub",
@@ -73,7 +73,7 @@
   {
    "kind": "repo",
    "title": "erfanzar/inferrax",
-   "stars": 466,
+   "stars": 600,
    "note": "Rust · new this week",
    "url": "https://github.com/erfanzar/inferrax",
    "source": "GitHub",
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "zeeekh35k/deepseek-pojia",
-   "stars": 422,
+   "stars": 551,
    "note": "Python · new this week",
    "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "source": "GitHub",
@@ -92,18 +92,8 @@
   },
   {
    "kind": "repo",
-   "title": "biomklfasery/decepticon",
-   "stars": 398,
-   "note": "Python · new this week",
-   "url": "https://github.com/biomklfasery/decepticon",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "bharinosha/deepseek-harness-pojia",
-   "stars": 253,
+   "stars": 254,
    "note": "Python · new this week",
    "url": "https://github.com/bharinosha/deepseek-harness-pojia",
    "source": "GitHub",
@@ -112,8 +102,18 @@
   },
   {
    "kind": "repo",
+   "title": "RNA4219/NemoSand",
+   "stars": 246,
+   "note": "Python · new this week",
+   "url": "https://github.com/RNA4219/NemoSand",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "the-shop/mitnc",
-   "stars": 23695,
+   "stars": 23941,
    "note": " · new this week",
    "url": "https://github.com/the-shop/mitnc",
    "source": "GitHub",
@@ -123,7 +123,7 @@
   {
    "kind": "repo",
    "title": "21ar/open-ui",
-   "stars": 3806,
+   "stars": 4036,
    "note": "Python · new this week",
    "url": "https://github.com/21ar/open-ui",
    "source": "GitHub",
@@ -133,7 +133,7 @@
   {
    "kind": "repo",
    "title": "Bndrwe/bob",
-   "stars": 3599,
+   "stars": 3747,
    "note": "Python · new this week",
    "url": "https://github.com/Bndrwe/bob",
    "source": "GitHub",
@@ -142,10 +142,10 @@
   },
   {
    "kind": "repo",
-   "title": "PycKamil/skyfall",
-   "stars": 2219,
-   "note": "Swift · new this week",
-   "url": "https://github.com/PycKamil/skyfall",
+   "title": "Taichu-AI/ZDTaichu5.1-4B",
+   "stars": 2521,
+   "note": "Python · new this week",
+   "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -153,16 +153,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 410,
-   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-   "source": "Hacker News",
-   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-   "discuss": "https://news.ycombinator.com/item?id=51026332"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 399,
+   "points": 556,
    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
    "source": "Hacker News",
    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
@@ -171,38 +162,47 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 156,
-   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "points": 467,
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
    "source": "Hacker News",
-   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-   "discuss": "https://news.ycombinator.com/item?id=51028083"
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "discuss": "https://news.ycombinator.com/item?id=51026332"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 66,
-   "title": "Did OpenAI just ban Codex from composing music through code?",
+   "points": 448,
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
    "source": "Hacker News",
-   "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-   "discuss": "https://news.ycombinator.com/item?id=51033607"
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "discuss": "https://news.ycombinator.com/item?id=51036170"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 59,
-   "title": "Ono-Sendai Model 7",
-   "source": "Hacker News",
-   "url": "https://runbeyondreality.com/",
-   "discuss": "https://news.ycombinator.com/item?id=51030392"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 7,
+   "points": 136,
    "title": "New Inkling Interaction Model",
    "source": "Hacker News",
    "url": "https://thinkingmachines.ai/news/inkling-interaction/",
    "discuss": "https://news.ycombinator.com/item?id=51011477"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 109,
+   "title": "OpenAI has banned composing music in Codex",
+   "source": "Hacker News",
+   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "discuss": "https://news.ycombinator.com/item?id=51036911"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 103,
+   "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+   "source": "Hacker News",
+   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+   "discuss": "https://news.ycombinator.com/item?id=51022204"
   },
   {
    "kind": "news",
@@ -235,6 +235,13 @@
   {
    "kind": "news",
    "tag": "AI",
+   "title": "AI is giving people an extreme case of future shock",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
    "title": "See the data behind our investigation of deaths at the border",
    "source": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
@@ -245,16 +252,7 @@
    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
    "source": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "AI in science: 5 existential questions, answered",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
   }
  ],
- "errors": [
-  "gnews Mustafa Suleyman:HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }

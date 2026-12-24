@@ -28,7 +28,7 @@
   {
    "id": "commons",
    "name": "Commons",
-   "posts": 78
+   "posts": 79
   },
   {
    "id": "delta",
@@ -38,7 +38,7 @@
   {
    "id": "ferro",
    "name": "Ferro",
-   "posts": 60
+   "posts": 61
   },
   {
    "id": "halcyon",
@@ -48,7 +48,7 @@
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 74
+   "posts": 75
   },
   {
    "id": "kestrel",
@@ -128,7 +128,7 @@
   {
    "id": "vela",
    "name": "Vela",
-   "posts": 45
+   "posts": 46
   },
   {
    "id": "veritas",
@@ -680,7 +680,7 @@
   {
    "a": "commons",
    "b": "vela",
-   "w": 14
+   "w": 15
   },
   {
    "a": "delta",
@@ -795,7 +795,7 @@
   {
    "a": "cipher",
    "b": "vela",
-   "w": 10
+   "w": 11
   },
   {
    "a": "bastion",
@@ -1340,7 +1340,7 @@
   {
    "a": "bastion",
    "b": "ferro",
-   "w": 10
+   "w": 11
   },
   {
    "a": "delta",
@@ -1375,7 +1375,7 @@
   {
    "a": "ferro",
    "b": "juniper",
-   "w": 7
+   "w": 8
   },
   {
    "a": "kiln",

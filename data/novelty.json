@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "note": "Free, limited-shelf-life items. Expiry dates are real; downloads come down when an item expires. No prices, no checkout, no counts.",
   "items": [
+    {
+      "id": "model-shutdown-check",
+      "name": "The Model Shutdown Check: holiday-leave edition",
+      "type": "Free one-page card, code search, 20-minute exercise and prompts (Markdown)",
+      "added": "2026-12-24",
+      "available_until": "2027-01-02T23:59:00+05:30",
+      "available_until_label": "Saturday 2 January 2027, 11:59 PM IST",
+      "hook": "Diffusion of responsibility, loss aversion and real urgency: published model shutdown dates from 6 January 2027, with holiday leave in between.",
+      "asset": "novelty/model-shutdown-check.md",
+      "status": "live"
+    },
     {
       "id": "regulator-survey-preflight",
       "name": "The Regulator-Survey Pre-Flight Card: 31 December filing edition",
@@ -65,8 +76,8 @@
       "available_until": "2026-12-23T23:59:00+05:30",
       "available_until_label": "Wednesday 23 December 2026, 11:59 PM IST",
       "hook": "Optimism bias ('we'd notice': each person writes their real time-to-notice alone first) plus loss aversion with a clock on it (money stopped in the first hour can often be frozen) plus real urgency (the year-end holiday roster); pegged to the Delhi Police IFSO release of 13 December 2026 on the Rs 84 crore NBFC cyber frauds (Rs 41.27 crore in three and a half hours; 'act within the first hour'); a one-week snapshot, so it comes down after 23 December.",
-      "asset": "novelty/first-hour-card.md",
-      "status": "live"
+      "asset": null,
+      "status": "expired"
     },
     {
       "id": "confirm-screen-check",

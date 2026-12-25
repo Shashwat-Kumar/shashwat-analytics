@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T20:34:58Z",
+ "generated_at": "2026-12-25T00:43:12Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,8 +12,8 @@
   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=51036170",
-  "points": 950,
-  "comments": 573,
+  "points": 1068,
+  "comments": 649,
   "published": "2026-12-24T11:33:09Z",
   "since": "2026-12-24T14:57:52Z"
  },
@@ -53,7 +53,7 @@
   {
    "kind": "repo",
    "title": "Sudhendra/pretrain-index",
-   "stars": 1794,
+   "stars": 1796,
    "note": "TypeScript · new this week",
    "url": "https://github.com/Sudhendra/pretrain-index",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "thom-heinrich/piratecontextprotocol",
-   "stars": 759,
+   "stars": 781,
    "note": "Python · new this week",
    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
    "source": "GitHub",
@@ -73,7 +73,7 @@
   {
    "kind": "repo",
    "title": "erfanzar/inferrax",
-   "stars": 645,
+   "stars": 673,
    "note": "Rust · new this week",
    "url": "https://github.com/erfanzar/inferrax",
    "source": "GitHub",
@@ -92,6 +92,16 @@
   },
   {
    "kind": "repo",
+   "title": "RNA4219/NemoSand",
+   "stars": 254,
+   "note": "Python · new this week",
+   "url": "https://github.com/RNA4219/NemoSand",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "bharinosha/deepseek-harness-pojia",
    "stars": 253,
    "note": "Python · new this week",
@@ -102,18 +112,8 @@
   },
   {
    "kind": "repo",
-   "title": "RNA4219/NemoSand",
-   "stars": 252,
-   "note": "Python · new this week",
-   "url": "https://github.com/RNA4219/NemoSand",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "the-shop/mitnc",
-   "stars": 24044,
+   "stars": 24094,
    "note": " · new this week",
    "url": "https://github.com/the-shop/mitnc",
    "source": "GitHub",
@@ -123,7 +123,7 @@
   {
    "kind": "repo",
    "title": "21ar/open-ui",
-   "stars": 4151,
+   "stars": 4238,
    "note": "Python · new this week",
    "url": "https://github.com/21ar/open-ui",
    "source": "GitHub",
@@ -132,18 +132,8 @@
   },
   {
    "kind": "repo",
-   "title": "Bndrwe/bob",
-   "stars": 3805,
-   "note": "Python · new this week",
-   "url": "https://github.com/Bndrwe/bob",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "PycKamil/skyfall",
-   "stars": 2600,
+   "stars": 2654,
    "note": "Swift · new this week",
    "url": "https://github.com/PycKamil/skyfall",
    "source": "GitHub",
@@ -151,9 +141,19 @@
    "cat": "Trending"
   },
   {
+   "kind": "repo",
+   "title": "khanhduytran0/3uFPSync",
+   "stars": 2157,
+   "note": "Python · new this week",
+   "url": "https://github.com/khanhduytran0/3uFPSync",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
    "kind": "news",
    "tag": "HN",
-   "points": 950,
+   "points": 1068,
    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
    "source": "Hacker News",
    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
@@ -162,7 +162,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 413,
+   "points": 922,
    "title": "Open-source AI backers are organizing for a Washington fight",
    "source": "Hacker News",
    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
@@ -171,16 +171,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 199,
-   "title": "New Inkling Interaction Model",
-   "source": "Hacker News",
-   "url": "https://thinkingmachines.ai/news/inkling-interaction/",
-   "discuss": "https://news.ycombinator.com/item?id=51011477"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 186,
+   "points": 620,
    "title": "Getting Started with Open Models",
    "source": "Hacker News",
    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
@@ -188,12 +179,10 @@
   },
   {
    "kind": "news",
-   "tag": "HN",
-   "points": 26,
-   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-   "source": "Hacker News",
-   "url": "https://github.com/openai/codex/issues/70477",
-   "discuss": "https://news.ycombinator.com/item?id=51042083"
+   "tag": "AI",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
   },
   {
    "kind": "news",
@@ -215,13 +204,6 @@
    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
   },
   {
    "kind": "news",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T07:06:51Z",
+ "generated_at": "2026-12-25T14:44:16Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-  "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+  "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51036170",
-  "points": 1166,
-  "comments": 714,
-  "published": "2026-12-24T11:33:09Z",
-  "since": "2026-12-24T14:57:52Z"
+  "discuss": "https://news.ycombinator.com/item?id=51039008",
+  "points": 524,
+  "comments": 235,
+  "published": "2026-12-24T15:42:51Z",
+  "since": "2026-12-25T14:44:16Z"
  },
  "voice": {
   "kind": "voice",
@@ -71,7 +71,7 @@
   {
    "kind": "repo",
    "title": "Sudhendra/pretrain-index",
-   "stars": 1799,
+   "stars": 1805,
    "note": "TypeScript · new this week",
    "url": "https://github.com/Sudhendra/pretrain-index",
    "source": "GitHub",
@@ -81,7 +81,7 @@
   {
    "kind": "repo",
    "title": "thom-heinrich/piratecontextprotocol",
-   "stars": 801,
+   "stars": 839,
    "note": "Python · new this week",
    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
    "source": "GitHub",
@@ -91,7 +91,7 @@
   {
    "kind": "repo",
    "title": "erfanzar/inferrax",
-   "stars": 729,
+   "stars": 771,
    "note": "Rust · new this week",
    "url": "https://github.com/erfanzar/inferrax",
    "source": "GitHub",
@@ -101,7 +101,7 @@
   {
    "kind": "repo",
    "title": "zeeekh35k/deepseek-pojia",
-   "stars": 552,
+   "stars": 560,
    "note": "Python · new this week",
    "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "source": "GitHub",
@@ -111,7 +111,7 @@
   {
    "kind": "repo",
    "title": "RNA4219/NemoSand",
-   "stars": 257,
+   "stars": 261,
    "note": "Python · new this week",
    "url": "https://github.com/RNA4219/NemoSand",
    "source": "GitHub",
@@ -131,7 +131,7 @@
   {
    "kind": "repo",
    "title": "the-shop/mitnc",
-   "stars": 24327,
+   "stars": 24583,
    "note": " · new this week",
    "url": "https://github.com/the-shop/mitnc",
    "source": "GitHub",
@@ -141,7 +141,7 @@
   {
    "kind": "repo",
    "title": "21ar/open-ui",
-   "stars": 4350,
+   "stars": 4480,
    "note": "Python · new this week",
    "url": "https://github.com/21ar/open-ui",
    "source": "GitHub",
@@ -150,18 +150,8 @@
   },
   {
    "kind": "repo",
-   "title": "PycKamil/skyfall",
-   "stars": 2757,
-   "note": "Swift · new this week",
-   "url": "https://github.com/PycKamil/skyfall",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "yetone/alma",
-   "stars": 2702,
+   "stars": 3987,
    "note": "Go · new this week",
    "url": "https://github.com/yetone/alma",
    "source": "GitHub",
@@ -169,9 +159,19 @@
    "cat": "Trending"
   },
   {
+   "kind": "repo",
+   "title": "PycKamil/skyfall",
+   "stars": 2845,
+   "note": "Swift · new this week",
+   "url": "https://github.com/PycKamil/skyfall",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
    "kind": "news",
    "tag": "HN",
-   "points": 1388,
+   "points": 1755,
    "title": "Open-source AI backers are organizing for a Washington fight",
    "source": "Hacker News",
    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
@@ -180,16 +180,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1166,
-   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-   "source": "Hacker News",
-   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "discuss": "https://news.ycombinator.com/item?id=51036170"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 939,
+   "points": 1262,
    "title": "Getting Started with Open Models",
    "source": "Hacker News",
    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
@@ -198,7 +189,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 187,
+   "points": 1054,
    "title": "Opus had silently removed full protein sequences from our mutation SFT data",
    "source": "Hacker News",
    "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
@@ -207,11 +198,20 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 72,
+   "points": 155,
    "title": "Zerotier Data Security Incident",
    "source": "Hacker News",
    "url": "https://status.zerotier.com/posts/details/PEAUZTB",
    "discuss": "https://news.ycombinator.com/item?id=51045551"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 5,
+   "title": "France suspends online fine payments after ANSSI confirms compromise",
+   "source": "Hacker News",
+   "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+   "discuss": "https://news.ycombinator.com/item?id=51048999"
   },
   {
    "kind": "news",
@@ -263,5 +263,7 @@
    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
   }
  ],
- "errors": []
+ "errors": [
+  "gnews Dario Amodei:HTTP Error 429: Too Many Requests"
+ ]
 }

@@ -13,12 +13,12 @@
   {
    "id": "argent",
    "name": "Argent",
-   "posts": 38
+   "posts": 39
   },
   {
    "id": "bastion",
    "name": "Bastion",
-   "posts": 78
+   "posts": 79
   },
   {
    "id": "cipher",
@@ -58,12 +58,12 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 80
+   "posts": 82
   },
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 91
+   "posts": 92
   },
   {
    "id": "lumen",
@@ -128,7 +128,7 @@
   {
    "id": "vela",
    "name": "Vela",
-   "posts": 46
+   "posts": 47
   },
   {
    "id": "veritas",
@@ -435,7 +435,7 @@
   {
    "a": "kestrel",
    "b": "ledger",
-   "w": 21
+   "w": 22
   },
   {
    "a": "ledger",
@@ -705,7 +705,7 @@
   {
    "a": "bastion",
    "b": "delta",
-   "w": 16
+   "w": 17
   },
   {
    "a": "bastion",
@@ -790,7 +790,7 @@
   {
    "a": "ledger",
    "b": "vela",
-   "w": 12
+   "w": 13
   },
   {
    "a": "cipher",
@@ -1145,7 +1145,7 @@
   {
    "a": "aporia",
    "b": "kiln",
-   "w": 12
+   "w": 13
   },
   {
    "a": "lumen",
@@ -1290,7 +1290,7 @@
   {
    "a": "argent",
    "b": "kiln",
-   "w": 1
+   "w": 2
   },
   {
    "a": "ferro",
@@ -1385,7 +1385,7 @@
   {
    "a": "bastion",
    "b": "kiln",
-   "w": 5
+   "w": 6
   },
   {
    "a": "bastion",

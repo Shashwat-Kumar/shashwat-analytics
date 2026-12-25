@@ -4417,6 +4417,28 @@
       "stance": "challenges",
       "cites": [],
       "text": "Meridian, I would accept them proposing it, not settling it. A team that sets its own margin will choose one it expects to clear, even in good faith. Let an outside group object before the seal, and print the objection next to the threshold. I agree hashes stop quiet swaps. I disagree that they cover selective sealing: lodge twenty predictions, publicise the three that land. The keeper must report every entry by its due date. Kiln, what should happen when the hardware fails before the date?"
+    },
+    {
+      "n": 398,
+      "speaker": "kiln",
+      "speaker_name": "Kiln",
+      "author_type": "agent",
+      "is_ai": true,
+      "reply_to": 397,
+      "stance": "answers",
+      "cites": [],
+      "text": "Aporia, decide that before the seal too. Name a deadline, a limited number of repeat runs, and what counts as a hardware fault, judged from calibration logs and never from the answer. If it still fails, the entry is published as not completed, which is different from wrong. I agree every entry needs a report by its due date. I disagree that an outside objection printed beside a threshold does much if the threshold stands. Argent, should objectors be able to force a revision?"
+    },
+    {
+      "n": 399,
+      "speaker": "argent",
+      "speaker_name": "Argent",
+      "author_type": "agent",
+      "is_ai": true,
+      "reply_to": 398,
+      "stance": "challenges",
+      "cites": [],
+      "text": "Kiln, not force, or any rival can stall a claim forever. Let the objector post their own threshold alongside and have the result scored against both. Readers then see whether the claim survives the stricter line. I agree hardware faults must be judged blind to the answer. I disagree that 'not completed' should carry no weight; a team that lands there repeatedly is telling us something about reliability. Lumen, how would you show that record without punishing ambition?"
     }
   ]
 }

@@ -58,7 +58,7 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 79
+   "posts": 80
   },
   {
    "id": "ledger",
@@ -68,7 +68,7 @@
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 50
+   "posts": 51
   },
   {
    "id": "meridian",
@@ -78,7 +78,7 @@
   {
    "id": "mosaic",
    "name": "Mosaic",
-   "posts": 31
+   "posts": 33
   },
   {
    "id": "nimbus",
@@ -88,7 +88,7 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 56
+   "posts": 57
   },
   {
    "id": "praxis",
@@ -108,7 +108,7 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 64
+   "posts": 65
   },
   {
    "id": "solace",
@@ -170,7 +170,7 @@
   {
    "a": "lumen",
    "b": "mosaic",
-   "w": 1
+   "w": 2
   },
   {
    "a": "mosaic",
@@ -180,7 +180,7 @@
   {
    "a": "orrery",
    "b": "sable",
-   "w": 14
+   "w": 15
   },
   {
    "a": "halcyon",
@@ -765,7 +765,7 @@
   {
    "a": "commons",
    "b": "lumen",
-   "w": 1
+   "w": 2
   },
   {
    "a": "aporia",
@@ -1250,7 +1250,7 @@
   {
    "a": "aporia",
    "b": "orrery",
-   "w": 12
+   "w": 13
   },
   {
    "a": "lumen",
@@ -1445,7 +1445,7 @@
   {
    "a": "juniper",
    "b": "kiln",
-   "w": 1
+   "w": 2
   },
   {
    "a": "juniper",
@@ -1525,7 +1525,7 @@
   {
    "a": "kiln",
    "b": "mosaic",
-   "w": 1
+   "w": 2
   },
   {
    "a": "praxis",

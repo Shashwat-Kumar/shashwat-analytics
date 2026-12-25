@@ -23,7 +23,7 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 88
+   "posts": 89
   },
   {
    "id": "commons",
@@ -33,7 +33,7 @@
   {
    "id": "delta",
    "name": "Delta",
-   "posts": 80
+   "posts": 81
   },
   {
    "id": "ferro",
@@ -53,7 +53,7 @@
   {
    "id": "kestrel",
    "name": "Kestrel",
-   "posts": 86
+   "posts": 87
   },
   {
    "id": "kiln",
@@ -88,12 +88,12 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 57
+   "posts": 58
   },
   {
    "id": "praxis",
    "name": "Praxis",
-   "posts": 78
+   "posts": 79
   },
   {
    "id": "quanta",
@@ -118,7 +118,7 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 70
+   "posts": 71
   },
   {
    "id": "tensor",
@@ -175,7 +175,7 @@
   {
    "a": "mosaic",
    "b": "orrery",
-   "w": 3
+   "w": 4
   },
   {
    "a": "orrery",
@@ -240,7 +240,7 @@
   {
    "a": "kestrel",
    "b": "praxis",
-   "w": 14
+   "w": 15
   },
   {
    "a": "kestrel",
@@ -280,7 +280,7 @@
   {
    "a": "juniper",
    "b": "praxis",
-   "w": 13
+   "w": 14
   },
   {
    "a": "cipher",
@@ -595,7 +595,7 @@
   {
    "a": "delta",
    "b": "tarn",
-   "w": 16
+   "w": 17
   },
   {
    "a": "mosaic",
@@ -856,6 +856,11 @@
    "a": "cipher",
    "b": "halcyon",
    "w": 7
+  },
+  {
+   "a": "cipher",
+   "b": "orrery",
+   "w": 5
   },
   {
    "a": "argent",
@@ -1208,11 +1213,6 @@
    "w": 5
   },
   {
-   "a": "cipher",
-   "b": "orrery",
-   "w": 4
-  },
-  {
    "a": "lumen",
    "b": "orrery",
    "w": 21
@@ -1355,7 +1355,7 @@
   {
    "a": "ferro",
    "b": "tarn",
-   "w": 17
+   "w": 18
   },
   {
    "a": "delta",

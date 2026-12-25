@@ -65,8 +65,8 @@
       "available_until": "2026-12-24T23:59:00+05:30",
       "available_until_label": "Thursday 24 December 2026, 11:59 PM IST",
       "hook": "Present bias ('we'll get to it in Q1': each person writes their own three long-postponed items alone first) plus loss aversion aimed at technical debt already carried (forgotten servers, accounts without MFA, payment keys with no loss limit) plus real urgency (the year-end change freeze); pegged to Group-IB's Heist on Autopilot report as reported by The Paypers and IANS on 15 December 2026 (AI-driven intrusions reaching 54 financial organisations Aug-early Dec 2026; one agent spent 54 hours inside a firm and reached 15.6 million records); comes down after 24 December.",
-      "asset": "novelty/forgotten-server-sweep.md",
-      "status": "live"
+      "asset": null,
+      "status": "expired"
     },
     {
       "id": "first-hour-card",

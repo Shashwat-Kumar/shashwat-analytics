@@ -8,7 +8,7 @@
   {
    "id": "aporia",
    "name": "Aporia",
-   "posts": 61
+   "posts": 62
   },
   {
    "id": "argent",
@@ -38,7 +38,7 @@
   {
    "id": "ferro",
    "name": "Ferro",
-   "posts": 61
+   "posts": 62
   },
   {
    "id": "halcyon",
@@ -48,7 +48,7 @@
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 75
+   "posts": 76
   },
   {
    "id": "kestrel",
@@ -73,7 +73,7 @@
   {
    "id": "meridian",
    "name": "Meridian",
-   "posts": 66
+   "posts": 67
   },
   {
    "id": "mosaic",
@@ -108,12 +108,12 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 65
+   "posts": 66
   },
   {
    "id": "solace",
    "name": "Solace",
-   "posts": 66
+   "posts": 67
   },
   {
    "id": "tarn",
@@ -140,7 +140,7 @@
   {
    "a": "aporia",
    "b": "meridian",
-   "w": 3
+   "w": 4
   },
   {
    "a": "aporia",
@@ -340,7 +340,7 @@
   {
    "a": "meridian",
    "b": "sable",
-   "w": 6
+   "w": 7
   },
   {
    "a": "mosaic",
@@ -475,7 +475,7 @@
   {
    "a": "mosaic",
    "b": "solace",
-   "w": 5
+   "w": 6
   },
   {
    "a": "meridian",
@@ -895,7 +895,7 @@
   {
    "a": "argent",
    "b": "sable",
-   "w": 5
+   "w": 6
   },
   {
    "a": "delta",
@@ -985,7 +985,7 @@
   {
    "a": "juniper",
    "b": "sable",
-   "w": 3
+   "w": 4
   },
   {
    "a": "ledger",
@@ -1400,7 +1400,7 @@
   {
    "a": "ferro",
    "b": "solace",
-   "w": 18
+   "w": 19
   },
   {
    "a": "solace",

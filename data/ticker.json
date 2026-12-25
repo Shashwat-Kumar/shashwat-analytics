@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T00:43:12Z",
+ "generated_at": "2026-12-25T07:06:51Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,48 +12,66 @@
   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=51036170",
-  "points": 1068,
-  "comments": 649,
+  "points": 1166,
+  "comments": 714,
   "published": "2026-12-24T11:33:09Z",
   "since": "2026-12-24T14:57:52Z"
  },
  "voice": {
   "kind": "voice",
   "tag": "VOICE",
-  "person": "Sam Altman",
-  "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oeGx6NklWdFhQWVVVSVdMRDVIY0dnZTFFMHZPeG5QdVpDNDVJQXYtRDdpRGs2QlgtUWpfUmlQRlRtWE9vcjB4em9zRlVScDNhVFpsQjJqMVY4aG1Obk5ZZGlXUVRGUHdIT2tTTGFiSWtMYTJFN3ZxcGJSRQ?oc=5",
-  "source": "The Guardian",
-  "published": "2026-12-24T18:55:00Z",
-  "since": "2026-12-24T20:34:58Z"
+  "person": "Elon Musk",
+  "title": "Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYjIxNjAwYlc2Wm5JNVVuVkM2Z09ycGs5QlN0ZkUzQ1FxMzRVN2VJNklqRkJHSXJrY2hRWm8ySlpleWZZVmFjMXBacXZvM0E3LVlGV0c0OFBGVnFiMVNmSW9PRVBpOFVYRHZmSkw4WlZncGZ6VWNUc3J2cVVfTmVnQkFjWDU3MGJQU3ZmUk5HNFQ4QjlEX3RPV2Q5NXpXN3Y3eVJqRWNVMktKQXVWb2ZPYnNINWpsX01zS2I1WERna1I1LXIwMEVYZFRwUUdyclJ6SGo4UkZITFhxYV9MZFdkaFRuNNIB6AFBVV95cUxOd2tBVG5iRW9sNHYyX1N0UHJIMmtYVWVjUHpnZXFlSjhHY01KN1VGd3lFbDRTWExNemVBd0lJLTYwR1ZKWXVWQzRKY1hTOTAzOEhCNGFjYTk4dzNLUmVodHVIdE5uTlBad3BUUl9BNTR3eXFOeDNwTHI1Y2V4b0JaeTZReVc5ejR6ZnVWb01maGNCb3RXNmhxczBGdkdGNVNqOVZBVEg4NzIyRFFTVkxNTkEzME05alJkZms3ald4eG9BN0d5Uk5qeFNHQklCcWlxaUE3enljenRzeFFBM0l4U0VFLWVSVTBI?oc=5",
+  "source": "The Economic Times",
+  "published": "2026-12-25T05:22:13Z",
+  "since": "2026-12-25T07:06:51Z"
  },
  "voices": [
   {
    "kind": "voice",
    "tag": "VOICE",
+   "person": "Elon Musk",
+   "title": "Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYjIxNjAwYlc2Wm5JNVVuVkM2Z09ycGs5QlN0ZkUzQ1FxMzRVN2VJNklqRkJHSXJrY2hRWm8ySlpleWZZVmFjMXBacXZvM0E3LVlGV0c0OFBGVnFiMVNmSW9PRVBpOFVYRHZmSkw4WlZncGZ6VWNUc3J2cVVfTmVnQkFjWDU3MGJQU3ZmUk5HNFQ4QjlEX3RPV2Q5NXpXN3Y3eVJqRWNVMktKQXVWb2ZPYnNINWpsX01zS2I1WERna1I1LXIwMEVYZFRwUUdyclJ6SGo4UkZITFhxYV9MZFdkaFRuNNIB6AFBVV95cUxOd2tBVG5iRW9sNHYyX1N0UHJIMmtYVWVjUHpnZXFlSjhHY01KN1VGd3lFbDRTWExNemVBd0lJLTYwR1ZKWXVWQzRKY1hTOTAzOEhCNGFjYTk4dzNLUmVodHVIdE5uTlBad3BUUl9BNTR3eXFOeDNwTHI1Y2V4b0JaeTZReVc5ejR6ZnVWb01maGNCb3RXNmhxczBGdkdGNVNqOVZBVEg4NzIyRFFTVkxNTkEzME05alJkZms3ald4eG9BN0d5Uk5qeFNHQklCcWlxaUE3enljenRzeFFBM0l4U0VFLWVSVTBI?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-25T05:22:13Z",
+   "since": "2026-12-25T07:06:51Z"
+  },
+  {
+   "kind": "voice",
+   "tag": "VOICE",
    "person": "Sam Altman",
-   "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oeGx6NklWdFhQWVVVSVdMRDVIY0dnZTFFMHZPeG5QdVpDNDVJQXYtRDdpRGs2QlgtUWpfUmlQRlRtWE9vcjB4em9zRlVScDNhVFpsQjJqMVY4aG1Obk5ZZGlXUVRGUHdIT2tTTGFiSWtMYTJFN3ZxcGJSRQ?oc=5",
-   "source": "The Guardian",
-   "published": "2026-12-24T18:55:00Z",
-   "since": "2026-12-24T20:34:58Z"
+   "title": "‘Urgent moment for AI’: OpenAI's Sam Altman says 'models are now smarter than people', urges stronger federal oversight",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNMUtqdTIzUHFOeHhyMk9GWnNDY1RzLW9PcTYtV1lOelBROUE2SmhpQWZHWm16aGVobS1ZdGd5RUhqWDA3N2NnSUZFWU00b2UzeHRlYU04aEJzOEg3WmR5YXY4WjRON0s4YTRzTGhhZjhJZlMzQzZnSVFURjM2OG84RXFpV1NwNnMyT1Uyd2MteUtKclVMaVUxWWt4cGlxVHN0MVhRNncxeDM5d3VoRWZMNF9YSG5rY0NWUlYzd09zaXl4TVViMGNmVHRJNl95bHJlbHllMzBvYUtxZGcxbE1TeXBDc2p6ZW00NnFBclpxRUdQT2wzNW1FcmphRTJsaEZtYWlwVGpWUVRQTGhwdHV6eVVn0gGXAkFVX3lxTE9Obk5JOThibGd2Q2Jha0pheC1PWEpfUkFxNjM4dzY4ckRrVHJweWtjU29HZ1BGQ21MckM2aHlHb096dldIa280b051bEt1WFJmTzNETmdVQm9RYjBMU3JBY2tJN1U2Uy1JUjF1NHNHSkFoTUItNENFc3lxT0FxUGZ0d1duRmJGQ0VJRVp5QXI5MUg3VzF5Q05JWlh1NGdkLXg2Rjk1dS1FQ2ZlTEJESG5JUlNWVUZRQ0tObGdXeWJRdW9kOEdtd1pmN3dpRWNvQ3JHellQdGdiNDRxSDYzcFU5YlRXd0hrNFA5ZG1mbTRDNHJPQ0JFUGpvSmYyTmVLSDU5RFE2Z1NfMEU1RnRuX1JvMnowdlBKZw?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-25T03:03:01Z"
   }
  ],
  "items": [
   {
    "kind": "voice",
    "tag": "VOICE",
+   "person": "Elon Musk",
+   "title": "Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYjIxNjAwYlc2Wm5JNVVuVkM2Z09ycGs5QlN0ZkUzQ1FxMzRVN2VJNklqRkJHSXJrY2hRWm8ySlpleWZZVmFjMXBacXZvM0E3LVlGV0c0OFBGVnFiMVNmSW9PRVBpOFVYRHZmSkw4WlZncGZ6VWNUc3J2cVVfTmVnQkFjWDU3MGJQU3ZmUk5HNFQ4QjlEX3RPV2Q5NXpXN3Y3eVJqRWNVMktKQXVWb2ZPYnNINWpsX01zS2I1WERna1I1LXIwMEVYZFRwUUdyclJ6SGo4UkZITFhxYV9MZFdkaFRuNNIB6AFBVV95cUxOd2tBVG5iRW9sNHYyX1N0UHJIMmtYVWVjUHpnZXFlSjhHY01KN1VGd3lFbDRTWExNemVBd0lJLTYwR1ZKWXVWQzRKY1hTOTAzOEhCNGFjYTk4dzNLUmVodHVIdE5uTlBad3BUUl9BNTR3eXFOeDNwTHI1Y2V4b0JaeTZReVc5ejR6ZnVWb01maGNCb3RXNmhxczBGdkdGNVNqOVZBVEg4NzIyRFFTVkxNTkEzME05alJkZms3ald4eG9BN0d5Uk5qeFNHQklCcWlxaUE3enljenRzeFFBM0l4U0VFLWVSVTBI?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-25T05:22:13Z",
+   "since": "2026-12-25T07:06:51Z"
+  },
+  {
+   "kind": "voice",
+   "tag": "VOICE",
    "person": "Sam Altman",
-   "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oeGx6NklWdFhQWVVVSVdMRDVIY0dnZTFFMHZPeG5QdVpDNDVJQXYtRDdpRGs2QlgtUWpfUmlQRlRtWE9vcjB4em9zRlVScDNhVFpsQjJqMVY4aG1Obk5ZZGlXUVRGUHdIT2tTTGFiSWtMYTJFN3ZxcGJSRQ?oc=5",
-   "source": "The Guardian",
-   "published": "2026-12-24T18:55:00Z",
-   "since": "2026-12-24T20:34:58Z"
+   "title": "‘Urgent moment for AI’: OpenAI's Sam Altman says 'models are now smarter than people', urges stronger federal oversight",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNMUtqdTIzUHFOeHhyMk9GWnNDY1RzLW9PcTYtV1lOelBROUE2SmhpQWZHWm16aGVobS1ZdGd5RUhqWDA3N2NnSUZFWU00b2UzeHRlYU04aEJzOEg3WmR5YXY4WjRON0s4YTRzTGhhZjhJZlMzQzZnSVFURjM2OG84RXFpV1NwNnMyT1Uyd2MteUtKclVMaVUxWWt4cGlxVHN0MVhRNncxeDM5d3VoRWZMNF9YSG5rY0NWUlYzd09zaXl4TVViMGNmVHRJNl95bHJlbHllMzBvYUtxZGcxbE1TeXBDc2p6ZW00NnFBclpxRUdQT2wzNW1FcmphRTJsaEZtYWlwVGpWUVRQTGhwdHV6eVVn0gGXAkFVX3lxTE9Obk5JOThibGd2Q2Jha0pheC1PWEpfUkFxNjM4dzY4ckRrVHJweWtjU29HZ1BGQ21MckM2aHlHb096dldIa280b051bEt1WFJmTzNETmdVQm9RYjBMU3JBY2tJN1U2Uy1JUjF1NHNHSkFoTUItNENFc3lxT0FxUGZ0d1duRmJGQ0VJRVp5QXI5MUg3VzF5Q05JWlh1NGdkLXg2Rjk1dS1FQ2ZlTEJESG5JUlNWVUZRQ0tObGdXeWJRdW9kOEdtd1pmN3dpRWNvQ3JHellQdGdiNDRxSDYzcFU5YlRXd0hrNFA5ZG1mbTRDNHJPQ0JFUGpvSmYyTmVLSDU5RFE2Z1NfMEU1RnRuX1JvMnowdlBKZw?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-25T03:03:01Z"
   },
   {
    "kind": "repo",
    "title": "Sudhendra/pretrain-index",
-   "stars": 1796,
+   "stars": 1799,
    "note": "TypeScript · new this week",
    "url": "https://github.com/Sudhendra/pretrain-index",
    "source": "GitHub",
@@ -63,7 +81,7 @@
   {
    "kind": "repo",
    "title": "thom-heinrich/piratecontextprotocol",
-   "stars": 781,
+   "stars": 801,
    "note": "Python · new this week",
    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
    "source": "GitHub",
@@ -73,7 +91,7 @@
   {
    "kind": "repo",
    "title": "erfanzar/inferrax",
-   "stars": 673,
+   "stars": 729,
    "note": "Rust · new this week",
    "url": "https://github.com/erfanzar/inferrax",
    "source": "GitHub",
@@ -83,7 +101,7 @@
   {
    "kind": "repo",
    "title": "zeeekh35k/deepseek-pojia",
-   "stars": 550,
+   "stars": 552,
    "note": "Python · new this week",
    "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "source": "GitHub",
@@ -93,7 +111,7 @@
   {
    "kind": "repo",
    "title": "RNA4219/NemoSand",
-   "stars": 254,
+   "stars": 257,
    "note": "Python · new this week",
    "url": "https://github.com/RNA4219/NemoSand",
    "source": "GitHub",
@@ -113,7 +131,7 @@
   {
    "kind": "repo",
    "title": "the-shop/mitnc",
-   "stars": 24094,
+   "stars": 24327,
    "note": " · new this week",
    "url": "https://github.com/the-shop/mitnc",
    "source": "GitHub",
@@ -123,7 +141,7 @@
   {
    "kind": "repo",
    "title": "21ar/open-ui",
-   "stars": 4238,
+   "stars": 4350,
    "note": "Python · new this week",
    "url": "https://github.com/21ar/open-ui",
    "source": "GitHub",
@@ -133,7 +151,7 @@
   {
    "kind": "repo",
    "title": "PycKamil/skyfall",
-   "stars": 2654,
+   "stars": 2757,
    "note": "Swift · new this week",
    "url": "https://github.com/PycKamil/skyfall",
    "source": "GitHub",
@@ -142,10 +160,10 @@
   },
   {
    "kind": "repo",
-   "title": "khanhduytran0/3uFPSync",
-   "stars": 2157,
-   "note": "Python · new this week",
-   "url": "https://github.com/khanhduytran0/3uFPSync",
+   "title": "yetone/alma",
+   "stars": 2702,
+   "note": "Go · new this week",
+   "url": "https://github.com/yetone/alma",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -153,16 +171,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1068,
-   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-   "source": "Hacker News",
-   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "discuss": "https://news.ycombinator.com/item?id=51036170"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 922,
+   "points": 1388,
    "title": "Open-source AI backers are organizing for a Washington fight",
    "source": "Hacker News",
    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
@@ -171,11 +180,38 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 620,
+   "points": 1166,
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "source": "Hacker News",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "discuss": "https://news.ycombinator.com/item?id=51036170"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 939,
    "title": "Getting Started with Open Models",
    "source": "Hacker News",
    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
    "discuss": "https://news.ycombinator.com/item?id=50991550"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 187,
+   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+   "source": "Hacker News",
+   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+   "discuss": "https://news.ycombinator.com/item?id=51046440"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 72,
+   "title": "Zerotier Data Security Incident",
+   "source": "Hacker News",
+   "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+   "discuss": "https://news.ycombinator.com/item?id=51045551"
   },
   {
    "kind": "news",

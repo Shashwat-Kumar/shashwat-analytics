@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T06:16:06Z",
+ "generated_at": "2026-12-26T13:28:14Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-  "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+  "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+  "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51053188",
-  "points": 303,
-  "comments": 186,
-  "published": "2026-12-25T19:58:31Z",
-  "since": "2026-12-26T00:16:19Z"
+  "discuss": "https://news.ycombinator.com/item?id=51058031",
+  "points": 102,
+  "comments": 117,
+  "published": "2026-12-26T06:21:09Z",
+  "since": "2026-12-26T13:28:14Z"
  },
  "voice": null,
  "voices": [],
@@ -23,7 +23,7 @@
   {
    "kind": "repo",
    "title": "thom-heinrich/piratecontextprotocol",
-   "stars": 964,
+   "stars": 1008,
    "note": "Python · new this week",
    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
    "source": "GitHub",
@@ -33,7 +33,7 @@
   {
    "kind": "repo",
    "title": "erfanzar/inferrax",
-   "stars": 805,
+   "stars": 821,
    "note": "Rust · new this week",
    "url": "https://github.com/erfanzar/inferrax",
    "source": "GitHub",
@@ -43,7 +43,7 @@
   {
    "kind": "repo",
    "title": "zeeekh35k/deepseek-pojia",
-   "stars": 669,
+   "stars": 679,
    "note": "Python · new this week",
    "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "source": "GitHub",
@@ -53,7 +53,7 @@
   {
    "kind": "repo",
    "title": "bharinosha/deepseek-harness-pojia",
-   "stars": 350,
+   "stars": 352,
    "note": "Python · new this week",
    "url": "https://github.com/bharinosha/deepseek-harness-pojia",
    "source": "GitHub",
@@ -72,10 +72,10 @@
   },
   {
    "kind": "repo",
-   "title": "hawerjamon/gpt-pojia",
-   "stars": 283,
+   "title": "RNA4219/NemoSand",
+   "stars": 289,
    "note": "Python · new this week",
-   "url": "https://github.com/hawerjamon/gpt-pojia",
+   "url": "https://github.com/RNA4219/NemoSand",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "yetone/alma",
-   "stars": 5349,
+   "stars": 5832,
    "note": "Go · new this week",
    "url": "https://github.com/yetone/alma",
    "source": "GitHub",
@@ -92,18 +92,8 @@
   },
   {
    "kind": "repo",
-   "title": "21ar/open-ui",
-   "stars": 4739,
-   "note": "Python · new this week",
-   "url": "https://github.com/21ar/open-ui",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "fursonek/smooth",
-   "stars": 3495,
+   "stars": 4848,
    "note": "Rust · new this week",
    "url": "https://github.com/fursonek/smooth",
    "source": "GitHub",
@@ -112,10 +102,20 @@
   },
   {
    "kind": "repo",
-   "title": "cvhris144/uncensored-ai-photo-video-generators",
-   "stars": 2642,
-   "note": " · new this week",
-   "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+   "title": "21ar/open-ui",
+   "stars": 4821,
+   "note": "Python · new this week",
+   "url": "https://github.com/21ar/open-ui",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
+   "title": "anomalyco/bloodshot",
+   "stars": 1711,
+   "note": "C · new this week",
+   "url": "https://github.com/anomalyco/bloodshot",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -123,16 +123,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 303,
-   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "points": 1967,
+   "title": "Open-source AI backers are organizing for a Washington fight",
    "source": "Hacker News",
-   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-   "discuss": "https://news.ycombinator.com/item?id=51053188"
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "discuss": "https://news.ycombinator.com/item?id=51027595"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 283,
+   "points": 330,
    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=51050528",
@@ -141,29 +141,20 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 157,
-   "title": "Evil Attractor States in LLMs",
+   "points": 102,
+   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
    "source": "Hacker News",
-   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-   "discuss": "https://news.ycombinator.com/item?id=51054983"
+   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "discuss": "https://news.ycombinator.com/item?id=51058031"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 63,
-   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+   "points": 65,
+   "title": "London's facial recognition cameras blur the lines between security and privacy",
    "source": "Hacker News",
-   "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-   "discuss": "https://news.ycombinator.com/item?id=51051727"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 27,
-   "title": "Hardening Neural Networks for Space",
-   "source": "Hacker News",
-   "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-   "discuss": "https://news.ycombinator.com/item?id=51055548"
+   "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+   "discuss": "https://news.ycombinator.com/item?id=51059804"
   },
   {
    "kind": "news",
@@ -215,7 +206,5 @@
    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
   }
  ],
- "errors": [
-  "gnews Elon Musk:HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }

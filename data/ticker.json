@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:20:19Z",
+ "generated_at": "2026-12-26T22:10:00Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,8 +12,8 @@
   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=51062875",
-  "points": 239,
-  "comments": 100,
+  "points": 602,
+  "comments": 245,
   "published": "2026-12-26T16:19:19Z",
   "since": "2026-12-26T18:20:19Z"
  },
@@ -23,7 +23,7 @@
   {
    "kind": "repo",
    "title": "thom-heinrich/piratecontextprotocol",
-   "stars": 1049,
+   "stars": 1079,
    "note": "Python · new this week",
    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
    "source": "GitHub",
@@ -33,7 +33,7 @@
   {
    "kind": "repo",
    "title": "erfanzar/inferrax",
-   "stars": 836,
+   "stars": 847,
    "note": "Rust · new this week",
    "url": "https://github.com/erfanzar/inferrax",
    "source": "GitHub",
@@ -43,7 +43,7 @@
   {
    "kind": "repo",
    "title": "zeeekh35k/deepseek-pojia",
-   "stars": 685,
+   "stars": 687,
    "note": "Python · new this week",
    "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "source": "GitHub",
@@ -73,7 +73,7 @@
   {
    "kind": "repo",
    "title": "RNA4219/NemoSand",
-   "stars": 299,
+   "stars": 304,
    "note": "Python · new this week",
    "url": "https://github.com/RNA4219/NemoSand",
    "source": "GitHub",
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "yetone/alma",
-   "stars": 6080,
+   "stars": 6121,
    "note": "Go · new this week",
    "url": "https://github.com/yetone/alma",
    "source": "GitHub",
@@ -93,7 +93,7 @@
   {
    "kind": "repo",
    "title": "fursonek/smooth",
-   "stars": 5632,
+   "stars": 6032,
    "note": "Rust · new this week",
    "url": "https://github.com/fursonek/smooth",
    "source": "GitHub",
@@ -103,7 +103,7 @@
   {
    "kind": "repo",
    "title": "21ar/open-ui",
-   "stars": 4917,
+   "stars": 4962,
    "note": "Python · new this week",
    "url": "https://github.com/21ar/open-ui",
    "source": "GitHub",
@@ -113,7 +113,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/bloodshot",
-   "stars": 2396,
+   "stars": 2746,
    "note": "C · new this week",
    "url": "https://github.com/anomalyco/bloodshot",
    "source": "GitHub",
@@ -123,7 +123,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 239,
+   "points": 602,
    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "source": "Hacker News",
    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
@@ -132,20 +132,34 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 144,
-   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+   "points": 158,
+   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
    "source": "Hacker News",
-   "url": "https://github.com/CyberTofue/Superintelligence-1",
-   "discuss": "https://news.ycombinator.com/item?id=51062125"
+   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "discuss": "https://news.ycombinator.com/item?id=51058031"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 13,
-   "title": "Building a Private AI Homelab",
+   "points": 101,
+   "title": "London's facial recognition cameras blur the lines between security and privacy",
    "source": "Hacker News",
-   "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
-   "discuss": "https://news.ycombinator.com/item?id=51053076"
+   "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+   "discuss": "https://news.ycombinator.com/item?id=51059804"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
   },
   {
    "kind": "news",
@@ -160,20 +174,6 @@
    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Why tech made us feel insane this year",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
   },
   {
    "kind": "news",

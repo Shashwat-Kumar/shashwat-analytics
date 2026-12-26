@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:17:00Z",
+ "generated_at": "2026-12-26T00:16:19Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Inference Cooperative is AI under users' control",
-  "url": "https://docs.inference.coop/",
+  "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+  "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51050669",
-  "points": 188,
-  "comments": 72,
-  "published": "2026-12-25T15:49:54Z",
-  "since": "2026-12-25T20:17:00Z"
+  "discuss": "https://news.ycombinator.com/item?id=51053188",
+  "points": 155,
+  "comments": 98,
+  "published": "2026-12-25T19:58:31Z",
+  "since": "2026-12-26T00:16:19Z"
  },
  "voice": {
   "kind": "voice",
@@ -70,18 +70,8 @@
   },
   {
    "kind": "repo",
-   "title": "Sudhendra/pretrain-index",
-   "stars": 1809,
-   "note": "TypeScript · new this week",
-   "url": "https://github.com/Sudhendra/pretrain-index",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "thom-heinrich/piratecontextprotocol",
-   "stars": 892,
+   "stars": 933,
    "note": "Python · new this week",
    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
    "source": "GitHub",
@@ -91,7 +81,7 @@
   {
    "kind": "repo",
    "title": "erfanzar/inferrax",
-   "stars": 789,
+   "stars": 797,
    "note": "Rust · new this week",
    "url": "https://github.com/erfanzar/inferrax",
    "source": "GitHub",
@@ -101,7 +91,7 @@
   {
    "kind": "repo",
    "title": "zeeekh35k/deepseek-pojia",
-   "stars": 662,
+   "stars": 665,
    "note": "Python · new this week",
    "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "source": "GitHub",
@@ -120,6 +110,16 @@
   },
   {
    "kind": "repo",
+   "title": "cscsearching/ai-api-price-calculator",
+   "stars": 296,
+   "note": "JavaScript · new this week",
+   "url": "https://github.com/cscsearching/ai-api-price-calculator",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "hawerjamon/gpt-pojia",
    "stars": 283,
    "note": "Python · new this week",
@@ -130,18 +130,8 @@
   },
   {
    "kind": "repo",
-   "title": "the-shop/mitnc",
-   "stars": 24664,
-   "note": " · new this week",
-   "url": "https://github.com/the-shop/mitnc",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "yetone/alma",
-   "stars": 4695,
+   "stars": 4833,
    "note": "Go · new this week",
    "url": "https://github.com/yetone/alma",
    "source": "GitHub",
@@ -151,7 +141,7 @@
   {
    "kind": "repo",
    "title": "21ar/open-ui",
-   "stars": 4554,
+   "stars": 4620,
    "note": "Python · new this week",
    "url": "https://github.com/21ar/open-ui",
    "source": "GitHub",
@@ -160,10 +150,20 @@
   },
   {
    "kind": "repo",
-   "title": "PycKamil/skyfall",
-   "stars": 2899,
-   "note": "Swift · new this week",
-   "url": "https://github.com/PycKamil/skyfall",
+   "title": "fursonek/smooth",
+   "stars": 2721,
+   "note": "Rust · new this week",
+   "url": "https://github.com/fursonek/smooth",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
+   "kind": "repo",
+   "title": "cvhris144/uncensored-ai-photo-video-generators",
+   "stars": 2568,
+   "note": " · new this week",
+   "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
    "source": "GitHub",
    "tag": "GH",
    "cat": "Trending"
@@ -171,34 +171,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1879,
-   "title": "Open-source AI backers are organizing for a Washington fight",
-   "source": "Hacker News",
-   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-   "discuss": "https://news.ycombinator.com/item?id=51027595"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 1354,
-   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-   "source": "Hacker News",
-   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-   "discuss": "https://news.ycombinator.com/item?id=51046440"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 188,
-   "title": "Inference Cooperative is AI under users' control",
-   "source": "Hacker News",
-   "url": "https://docs.inference.coop/",
-   "discuss": "https://news.ycombinator.com/item?id=51050669"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 182,
+   "points": 240,
    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=51050528",
@@ -207,26 +180,17 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 136,
-   "title": "France suspends online fine payments after ANSSI confirms compromise",
+   "points": 155,
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
    "source": "Hacker News",
-   "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
-   "discuss": "https://news.ycombinator.com/item?id=51048999"
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "discuss": "https://news.ycombinator.com/item?id=51053188"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 68,
-   "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51050386",
-   "discuss": "https://news.ycombinator.com/item?id=51050386"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 20,
-   "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
+   "points": 59,
+   "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
    "source": "Hacker News",
    "url": "https://github.com/italianconcerto/roguelm",
    "discuss": "https://news.ycombinator.com/item?id=51051890"
@@ -234,11 +198,18 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 15,
-   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "points": 34,
+   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
    "source": "Hacker News",
-   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-   "discuss": "https://news.ycombinator.com/item?id=51053188"
+   "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+   "discuss": "https://news.ycombinator.com/item?id=51051727"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
   },
   {
    "kind": "news",
@@ -260,13 +231,6 @@
    "title": "Popular to-do app Things now works with ChatGPT and Claude",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
   },
   {
    "kind": "news",

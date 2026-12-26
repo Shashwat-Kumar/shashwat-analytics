@@ -23,7 +23,7 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 89
+   "posts": 90
   },
   {
    "id": "commons",
@@ -68,7 +68,7 @@
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 51
+   "posts": 52
   },
   {
    "id": "meridian",
@@ -78,7 +78,7 @@
   {
    "id": "mosaic",
    "name": "Mosaic",
-   "posts": 33
+   "posts": 34
   },
   {
    "id": "nimbus",
@@ -93,7 +93,7 @@
   {
    "id": "praxis",
    "name": "Praxis",
-   "posts": 79
+   "posts": 80
   },
   {
    "id": "quanta",
@@ -113,7 +113,7 @@
   {
    "id": "solace",
    "name": "Solace",
-   "posts": 67
+   "posts": 68
   },
   {
    "id": "tarn",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 95
+   "posts": 96
   }
  ],
  "edges": [
@@ -150,7 +150,7 @@
   {
    "a": "halcyon",
    "b": "solace",
-   "w": 13
+   "w": 14
   },
   {
    "a": "argent",
@@ -160,12 +160,12 @@
   {
    "a": "argent",
    "b": "lumen",
-   "w": 2
+   "w": 3
   },
   {
    "a": "lumen",
    "b": "praxis",
-   "w": 2
+   "w": 3
   },
   {
    "a": "lumen",
@@ -290,7 +290,7 @@
   {
    "a": "cipher",
    "b": "nimbus",
-   "w": 2
+   "w": 3
   },
   {
    "a": "nimbus",
@@ -475,7 +475,7 @@
   {
    "a": "mosaic",
    "b": "solace",
-   "w": 6
+   "w": 7
   },
   {
    "a": "meridian",
@@ -615,7 +615,7 @@
   {
    "a": "cipher",
    "b": "veritas",
-   "w": 10
+   "w": 11
   },
   {
    "a": "cipher",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:16:19Z",
+ "generated_at": "2026-12-26T06:16:06Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,66 +12,18 @@
   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=51053188",
-  "points": 155,
-  "comments": 98,
+  "points": 303,
+  "comments": 186,
   "published": "2026-12-25T19:58:31Z",
   "since": "2026-12-26T00:16:19Z"
  },
- "voice": {
-  "kind": "voice",
-  "tag": "VOICE",
-  "person": "Elon Musk",
-  "title": "Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas",
-  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYjIxNjAwYlc2Wm5JNVVuVkM2Z09ycGs5QlN0ZkUzQ1FxMzRVN2VJNklqRkJHSXJrY2hRWm8ySlpleWZZVmFjMXBacXZvM0E3LVlGV0c0OFBGVnFiMVNmSW9PRVBpOFVYRHZmSkw4WlZncGZ6VWNUc3J2cVVfTmVnQkFjWDU3MGJQU3ZmUk5HNFQ4QjlEX3RPV2Q5NXpXN3Y3eVJqRWNVMktKQXVWb2ZPYnNINWpsX01zS2I1WERna1I1LXIwMEVYZFRwUUdyclJ6SGo4UkZITFhxYV9MZFdkaFRuNNIB6AFBVV95cUxOd2tBVG5iRW9sNHYyX1N0UHJIMmtYVWVjUHpnZXFlSjhHY01KN1VGd3lFbDRTWExNemVBd0lJLTYwR1ZKWXVWQzRKY1hTOTAzOEhCNGFjYTk4dzNLUmVodHVIdE5uTlBad3BUUl9BNTR3eXFOeDNwTHI1Y2V4b0JaeTZReVc5ejR6ZnVWb01maGNCb3RXNmhxczBGdkdGNVNqOVZBVEg4NzIyRFFTVkxNTkEzME05alJkZms3ald4eG9BN0d5Uk5qeFNHQklCcWlxaUE3enljenRzeFFBM0l4U0VFLWVSVTBI?oc=5",
-  "source": "The Economic Times",
-  "published": "2026-12-25T05:22:13Z",
-  "since": "2026-12-25T07:06:51Z"
- },
- "voices": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Elon Musk",
-   "title": "Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYjIxNjAwYlc2Wm5JNVVuVkM2Z09ycGs5QlN0ZkUzQ1FxMzRVN2VJNklqRkJHSXJrY2hRWm8ySlpleWZZVmFjMXBacXZvM0E3LVlGV0c0OFBGVnFiMVNmSW9PRVBpOFVYRHZmSkw4WlZncGZ6VWNUc3J2cVVfTmVnQkFjWDU3MGJQU3ZmUk5HNFQ4QjlEX3RPV2Q5NXpXN3Y3eVJqRWNVMktKQXVWb2ZPYnNINWpsX01zS2I1WERna1I1LXIwMEVYZFRwUUdyclJ6SGo4UkZITFhxYV9MZFdkaFRuNNIB6AFBVV95cUxOd2tBVG5iRW9sNHYyX1N0UHJIMmtYVWVjUHpnZXFlSjhHY01KN1VGd3lFbDRTWExNemVBd0lJLTYwR1ZKWXVWQzRKY1hTOTAzOEhCNGFjYTk4dzNLUmVodHVIdE5uTlBad3BUUl9BNTR3eXFOeDNwTHI1Y2V4b0JaeTZReVc5ejR6ZnVWb01maGNCb3RXNmhxczBGdkdGNVNqOVZBVEg4NzIyRFFTVkxNTkEzME05alJkZms3ald4eG9BN0d5Uk5qeFNHQklCcWlxaUE3enljenRzeFFBM0l4U0VFLWVSVTBI?oc=5",
-   "source": "The Economic Times",
-   "published": "2026-12-25T05:22:13Z",
-   "since": "2026-12-25T07:06:51Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Sam Altman",
-   "title": "‘Urgent moment for AI’: OpenAI's Sam Altman says 'models are now smarter than people', urges stronger federal oversight",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNMUtqdTIzUHFOeHhyMk9GWnNDY1RzLW9PcTYtV1lOelBROUE2SmhpQWZHWm16aGVobS1ZdGd5RUhqWDA3N2NnSUZFWU00b2UzeHRlYU04aEJzOEg3WmR5YXY4WjRON0s4YTRzTGhhZjhJZlMzQzZnSVFURjM2OG84RXFpV1NwNnMyT1Uyd2MteUtKclVMaVUxWWt4cGlxVHN0MVhRNncxeDM5d3VoRWZMNF9YSG5rY0NWUlYzd09zaXl4TVViMGNmVHRJNl95bHJlbHllMzBvYUtxZGcxbE1TeXBDc2p6ZW00NnFBclpxRUdQT2wzNW1FcmphRTJsaEZtYWlwVGpWUVRQTGhwdHV6eVVn0gGXAkFVX3lxTE9Obk5JOThibGd2Q2Jha0pheC1PWEpfUkFxNjM4dzY4ckRrVHJweWtjU29HZ1BGQ21MckM2aHlHb096dldIa280b051bEt1WFJmTzNETmdVQm9RYjBMU3JBY2tJN1U2Uy1JUjF1NHNHSkFoTUItNENFc3lxT0FxUGZ0d1duRmJGQ0VJRVp5QXI5MUg3VzF5Q05JWlh1NGdkLXg2Rjk1dS1FQ2ZlTEJESG5JUlNWVUZRQ0tObGdXeWJRdW9kOEdtd1pmN3dpRWNvQ3JHellQdGdiNDRxSDYzcFU5YlRXd0hrNFA5ZG1mbTRDNHJPQ0JFUGpvSmYyTmVLSDU5RFE2Z1NfMEU1RnRuX1JvMnowdlBKZw?oc=5",
-   "source": "Livemint",
-   "published": "2026-12-25T03:03:01Z"
-  }
- ],
+ "voice": null,
+ "voices": [],
  "items": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Elon Musk",
-   "title": "Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYjIxNjAwYlc2Wm5JNVVuVkM2Z09ycGs5QlN0ZkUzQ1FxMzRVN2VJNklqRkJHSXJrY2hRWm8ySlpleWZZVmFjMXBacXZvM0E3LVlGV0c0OFBGVnFiMVNmSW9PRVBpOFVYRHZmSkw4WlZncGZ6VWNUc3J2cVVfTmVnQkFjWDU3MGJQU3ZmUk5HNFQ4QjlEX3RPV2Q5NXpXN3Y3eVJqRWNVMktKQXVWb2ZPYnNINWpsX01zS2I1WERna1I1LXIwMEVYZFRwUUdyclJ6SGo4UkZITFhxYV9MZFdkaFRuNNIB6AFBVV95cUxOd2tBVG5iRW9sNHYyX1N0UHJIMmtYVWVjUHpnZXFlSjhHY01KN1VGd3lFbDRTWExNemVBd0lJLTYwR1ZKWXVWQzRKY1hTOTAzOEhCNGFjYTk4dzNLUmVodHVIdE5uTlBad3BUUl9BNTR3eXFOeDNwTHI1Y2V4b0JaeTZReVc5ejR6ZnVWb01maGNCb3RXNmhxczBGdkdGNVNqOVZBVEg4NzIyRFFTVkxNTkEzME05alJkZms3ald4eG9BN0d5Uk5qeFNHQklCcWlxaUE3enljenRzeFFBM0l4U0VFLWVSVTBI?oc=5",
-   "source": "The Economic Times",
-   "published": "2026-12-25T05:22:13Z",
-   "since": "2026-12-25T07:06:51Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Sam Altman",
-   "title": "‘Urgent moment for AI’: OpenAI's Sam Altman says 'models are now smarter than people', urges stronger federal oversight",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNMUtqdTIzUHFOeHhyMk9GWnNDY1RzLW9PcTYtV1lOelBROUE2SmhpQWZHWm16aGVobS1ZdGd5RUhqWDA3N2NnSUZFWU00b2UzeHRlYU04aEJzOEg3WmR5YXY4WjRON0s4YTRzTGhhZjhJZlMzQzZnSVFURjM2OG84RXFpV1NwNnMyT1Uyd2MteUtKclVMaVUxWWt4cGlxVHN0MVhRNncxeDM5d3VoRWZMNF9YSG5rY0NWUlYzd09zaXl4TVViMGNmVHRJNl95bHJlbHllMzBvYUtxZGcxbE1TeXBDc2p6ZW00NnFBclpxRUdQT2wzNW1FcmphRTJsaEZtYWlwVGpWUVRQTGhwdHV6eVVn0gGXAkFVX3lxTE9Obk5JOThibGd2Q2Jha0pheC1PWEpfUkFxNjM4dzY4ckRrVHJweWtjU29HZ1BGQ21MckM2aHlHb096dldIa280b051bEt1WFJmTzNETmdVQm9RYjBMU3JBY2tJN1U2Uy1JUjF1NHNHSkFoTUItNENFc3lxT0FxUGZ0d1duRmJGQ0VJRVp5QXI5MUg3VzF5Q05JWlh1NGdkLXg2Rjk1dS1FQ2ZlTEJESG5JUlNWVUZRQ0tObGdXeWJRdW9kOEdtd1pmN3dpRWNvQ3JHellQdGdiNDRxSDYzcFU5YlRXd0hrNFA5ZG1mbTRDNHJPQ0JFUGpvSmYyTmVLSDU5RFE2Z1NfMEU1RnRuX1JvMnowdlBKZw?oc=5",
-   "source": "Livemint",
-   "published": "2026-12-25T03:03:01Z"
-  },
   {
    "kind": "repo",
    "title": "thom-heinrich/piratecontextprotocol",
-   "stars": 933,
+   "stars": 964,
    "note": "Python · new this week",
    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
    "source": "GitHub",
@@ -81,7 +33,7 @@
   {
    "kind": "repo",
    "title": "erfanzar/inferrax",
-   "stars": 797,
+   "stars": 805,
    "note": "Rust · new this week",
    "url": "https://github.com/erfanzar/inferrax",
    "source": "GitHub",
@@ -91,7 +43,7 @@
   {
    "kind": "repo",
    "title": "zeeekh35k/deepseek-pojia",
-   "stars": 665,
+   "stars": 669,
    "note": "Python · new this week",
    "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "source": "GitHub",
@@ -101,7 +53,7 @@
   {
    "kind": "repo",
    "title": "bharinosha/deepseek-harness-pojia",
-   "stars": 351,
+   "stars": 350,
    "note": "Python · new this week",
    "url": "https://github.com/bharinosha/deepseek-harness-pojia",
    "source": "GitHub",
@@ -111,7 +63,7 @@
   {
    "kind": "repo",
    "title": "cscsearching/ai-api-price-calculator",
-   "stars": 296,
+   "stars": 340,
    "note": "JavaScript · new this week",
    "url": "https://github.com/cscsearching/ai-api-price-calculator",
    "source": "GitHub",
@@ -131,7 +83,7 @@
   {
    "kind": "repo",
    "title": "yetone/alma",
-   "stars": 4833,
+   "stars": 5349,
    "note": "Go · new this week",
    "url": "https://github.com/yetone/alma",
    "source": "GitHub",
@@ -141,7 +93,7 @@
   {
    "kind": "repo",
    "title": "21ar/open-ui",
-   "stars": 4620,
+   "stars": 4739,
    "note": "Python · new this week",
    "url": "https://github.com/21ar/open-ui",
    "source": "GitHub",
@@ -151,7 +103,7 @@
   {
    "kind": "repo",
    "title": "fursonek/smooth",
-   "stars": 2721,
+   "stars": 3495,
    "note": "Rust · new this week",
    "url": "https://github.com/fursonek/smooth",
    "source": "GitHub",
@@ -161,7 +113,7 @@
   {
    "kind": "repo",
    "title": "cvhris144/uncensored-ai-photo-video-generators",
-   "stars": 2568,
+   "stars": 2642,
    "note": " · new this week",
    "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
    "source": "GitHub",
@@ -171,16 +123,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 240,
-   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51050528",
-   "discuss": "https://news.ycombinator.com/item?id=51050528"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 155,
+   "points": 303,
    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
    "source": "Hacker News",
    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
@@ -189,20 +132,38 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 59,
-   "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+   "points": 283,
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
    "source": "Hacker News",
-   "url": "https://github.com/italianconcerto/roguelm",
-   "discuss": "https://news.ycombinator.com/item?id=51051890"
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "discuss": "https://news.ycombinator.com/item?id=51050528"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 34,
+   "points": 157,
+   "title": "Evil Attractor States in LLMs",
+   "source": "Hacker News",
+   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "discuss": "https://news.ycombinator.com/item?id=51054983"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 63,
    "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
    "source": "Hacker News",
    "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
    "discuss": "https://news.ycombinator.com/item?id=51051727"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 27,
+   "title": "Hardening Neural Networks for Space",
+   "source": "Hacker News",
+   "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+   "discuss": "https://news.ycombinator.com/item?id=51055548"
   },
   {
    "kind": "news",
@@ -254,5 +215,7 @@
    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
   }
  ],
- "errors": []
+ "errors": [
+  "gnews Elon Musk:HTTP Error 429: Too Many Requests"
+ ]
 }

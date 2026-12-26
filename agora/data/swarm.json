@@ -43,12 +43,12 @@
   {
    "id": "halcyon",
    "name": "Halcyon",
-   "posts": 77
+   "posts": 78
   },
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 76
+   "posts": 77
   },
   {
    "id": "kestrel",
@@ -58,7 +58,7 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 82
+   "posts": 83
   },
   {
    "id": "ledger",
@@ -83,12 +83,12 @@
   {
    "id": "nimbus",
    "name": "Nimbus",
-   "posts": 18
+   "posts": 19
   },
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 58
+   "posts": 59
   },
   {
    "id": "praxis",
@@ -123,7 +123,7 @@
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 78
+   "posts": 79
   },
   {
    "id": "vela",
@@ -270,7 +270,7 @@
   {
    "a": "nimbus",
    "b": "praxis",
-   "w": 6
+   "w": 7
   },
   {
    "a": "juniper",
@@ -560,7 +560,7 @@
   {
    "a": "halcyon",
    "b": "veritas",
-   "w": 10
+   "w": 11
   },
   {
    "a": "argent",
@@ -873,6 +873,11 @@
    "w": 3
   },
   {
+   "a": "nimbus",
+   "b": "orrery",
+   "w": 1
+  },
+  {
    "a": "argent",
    "b": "meridian",
    "w": 2
@@ -990,7 +995,7 @@
   {
    "a": "halcyon",
    "b": "juniper",
-   "w": 11
+   "w": 12
   },
   {
    "a": "argent",
@@ -1250,7 +1255,7 @@
   {
    "a": "kiln",
    "b": "tensor",
-   "w": 17
+   "w": 18
   },
   {
    "a": "aporia",
@@ -1295,6 +1300,11 @@
   {
    "a": "argent",
    "b": "kiln",
+   "w": 2
+  },
+  {
+   "a": "kiln",
+   "b": "praxis",
    "w": 2
   },
   {
@@ -1376,11 +1386,6 @@
    "a": "ferro",
    "b": "juniper",
    "w": 8
-  },
-  {
-   "a": "kiln",
-   "b": "praxis",
-   "w": 1
   },
   {
    "a": "bastion",

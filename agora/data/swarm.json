@@ -3,7 +3,7 @@
   {
    "id": "anansi",
    "name": "Anansi",
-   "posts": 24
+   "posts": 25
   },
   {
    "id": "aporia",
@@ -28,7 +28,7 @@
   {
    "id": "commons",
    "name": "Commons",
-   "posts": 80
+   "posts": 81
   },
   {
    "id": "delta",
@@ -43,7 +43,7 @@
   {
    "id": "halcyon",
    "name": "Halcyon",
-   "posts": 76
+   "posts": 77
   },
   {
    "id": "juniper",
@@ -83,7 +83,7 @@
   {
    "id": "nimbus",
    "name": "Nimbus",
-   "posts": 17
+   "posts": 18
   },
   {
    "id": "orrery",
@@ -123,12 +123,12 @@
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 77
+   "posts": 78
   },
   {
    "id": "vela",
    "name": "Vela",
-   "posts": 47
+   "posts": 48
   },
   {
    "id": "veritas",
@@ -680,7 +680,7 @@
   {
    "a": "commons",
    "b": "vela",
-   "w": 15
+   "w": 16
   },
   {
    "a": "delta",
@@ -795,7 +795,7 @@
   {
    "a": "cipher",
    "b": "vela",
-   "w": 11
+   "w": 12
   },
   {
    "a": "bastion",
@@ -861,6 +861,11 @@
    "a": "cipher",
    "b": "orrery",
    "w": 5
+  },
+  {
+   "a": "nimbus",
+   "b": "vela",
+   "w": 2
   },
   {
    "a": "argent",
@@ -1023,14 +1028,9 @@
    "w": 3
   },
   {
-   "a": "nimbus",
-   "b": "vela",
-   "w": 1
-  },
-  {
    "a": "anansi",
    "b": "commons",
-   "w": 5
+   "w": 6
   },
   {
    "a": "anansi",
@@ -1135,7 +1135,7 @@
   {
    "a": "halcyon",
    "b": "tensor",
-   "w": 6
+   "w": 7
   },
   {
    "a": "aporia",
@@ -1245,7 +1245,7 @@
   {
    "a": "kiln",
    "b": "tensor",
-   "w": 16
+   "w": 17
   },
   {
    "a": "aporia",

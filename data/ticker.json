@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:38:39Z",
+ "generated_at": "2026-12-27T23:19:55Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,8 +12,8 @@
   "url": "http://chunkofcoal.com/posts/gpu-json/",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=51075712",
-  "points": 196,
-  "comments": 48,
+  "points": 400,
+  "comments": 79,
   "published": "2026-12-27T16:51:00Z",
   "since": "2026-12-27T19:38:39Z"
  },
@@ -53,7 +53,7 @@
   {
    "kind": "repo",
    "title": "erfanzar/inferrax",
-   "stars": 940,
+   "stars": 952,
    "note": "Rust · new this week",
    "url": "https://github.com/erfanzar/inferrax",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "zeeekh35k/deepseek-pojia",
-   "stars": 691,
+   "stars": 704,
    "note": "Python · new this week",
    "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "source": "GitHub",
@@ -92,6 +92,16 @@
   },
   {
    "kind": "repo",
+   "title": "CyberTofue/Superintelligence-1",
+   "stars": 291,
+   "note": "Python · new this week",
+   "url": "https://github.com/CyberTofue/Superintelligence-1",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "hawerjamon/gpt-pojia",
    "stars": 289,
    "note": "Python · new this week",
@@ -102,18 +112,8 @@
   },
   {
    "kind": "repo",
-   "title": "CyberTofue/Superintelligence-1",
-   "stars": 283,
-   "note": "Python · new this week",
-   "url": "https://github.com/CyberTofue/Superintelligence-1",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "fursonek/smooth",
-   "stars": 8380,
+   "stars": 8628,
    "note": "Rust · new this week",
    "url": "https://github.com/fursonek/smooth",
    "source": "GitHub",
@@ -123,7 +123,7 @@
   {
    "kind": "repo",
    "title": "yetone/alma",
-   "stars": 6784,
+   "stars": 6848,
    "note": "Go · new this week",
    "url": "https://github.com/yetone/alma",
    "source": "GitHub",
@@ -133,7 +133,7 @@
   {
    "kind": "repo",
    "title": "21ar/open-ui",
-   "stars": 5389,
+   "stars": 5452,
    "note": "Python · new this week",
    "url": "https://github.com/21ar/open-ui",
    "source": "GitHub",
@@ -143,7 +143,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/bloodshot",
-   "stars": 4280,
+   "stars": 4512,
    "note": "C · new this week",
    "url": "https://github.com/anomalyco/bloodshot",
    "source": "GitHub",
@@ -153,7 +153,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 422,
+   "points": 482,
    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
    "source": "Hacker News",
    "url": "https://www.nippon.com/en/articles/-/58275",
@@ -162,7 +162,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 246,
+   "points": 328,
    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
    "source": "Hacker News",
    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
@@ -171,29 +171,36 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 136,
-   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+   "points": 139,
+   "title": "AI debt insurance cost surges to record level",
    "source": "Hacker News",
-   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "discuss": "https://news.ycombinator.com/item?id=51074534"
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "discuss": "https://news.ycombinator.com/item?id=51077249"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 126,
-   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "points": 36,
+   "title": "US AI Compute to More Than Quintuple by 2028",
    "source": "Hacker News",
-   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-   "discuss": "https://news.ycombinator.com/item?id=51070459"
+   "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+   "discuss": "https://news.ycombinator.com/item?id=51078365"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 9,
-   "title": "Things AI won't do in 2027",
+   "points": 8,
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
    "source": "Hacker News",
-   "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-   "discuss": "https://news.ycombinator.com/item?id=51077159"
+   "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+   "discuss": "https://news.ycombinator.com/item?id=51079241"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
   },
   {
    "kind": "news",
@@ -215,13 +222,6 @@
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
   },
   {
    "kind": "news",

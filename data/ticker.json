@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T07:51:20Z",
+ "generated_at": "2026-12-27T14:56:57Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-  "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+  "url": "https://www.nippon.com/en/articles/-/58275",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51062875",
-  "points": 969,
-  "comments": 392,
-  "published": "2026-12-26T16:19:19Z",
-  "since": "2026-12-26T18:20:19Z"
+  "discuss": "https://news.ycombinator.com/item?id=51072023",
+  "points": 260,
+  "comments": 167,
+  "published": "2026-12-27T09:16:39Z",
+  "since": "2026-12-27T14:56:57Z"
  },
  "voice": null,
  "voices": [],
@@ -23,7 +23,7 @@
   {
    "kind": "repo",
    "title": "erfanzar/inferrax",
-   "stars": 869,
+   "stars": 908,
    "note": "Rust · new this week",
    "url": "https://github.com/erfanzar/inferrax",
    "source": "GitHub",
@@ -33,7 +33,7 @@
   {
    "kind": "repo",
    "title": "zeeekh35k/deepseek-pojia",
-   "stars": 689,
+   "stars": 690,
    "note": "Python · new this week",
    "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "source": "GitHub",
@@ -72,10 +72,10 @@
   },
   {
    "kind": "repo",
-   "title": "quanliew28/baremetal.llm",
-   "stars": 257,
-   "note": "Rust · new this week",
-   "url": "https://github.com/quanliew28/baremetal.llm",
+   "title": "CyberTofue/Superintelligence-1",
+   "stars": 275,
+   "note": "Python · new this week",
+   "url": "https://github.com/CyberTofue/Superintelligence-1",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "fursonek/smooth",
-   "stars": 6947,
+   "stars": 7861,
    "note": "Rust · new this week",
    "url": "https://github.com/fursonek/smooth",
    "source": "GitHub",
@@ -93,7 +93,7 @@
   {
    "kind": "repo",
    "title": "yetone/alma",
-   "stars": 6349,
+   "stars": 6625,
    "note": "Go · new this week",
    "url": "https://github.com/yetone/alma",
    "source": "GitHub",
@@ -103,7 +103,7 @@
   {
    "kind": "repo",
    "title": "21ar/open-ui",
-   "stars": 5074,
+   "stars": 5241,
    "note": "Python · new this week",
    "url": "https://github.com/21ar/open-ui",
    "source": "GitHub",
@@ -113,7 +113,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/bloodshot",
-   "stars": 3413,
+   "stars": 3893,
    "note": "C · new this week",
    "url": "https://github.com/anomalyco/bloodshot",
    "source": "GitHub",
@@ -123,7 +123,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 969,
+   "points": 1103,
    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "source": "Hacker News",
    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
@@ -132,38 +132,29 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 106,
-   "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+   "points": 260,
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
    "source": "Hacker News",
-   "url": "https://osaidefense.org/",
-   "discuss": "https://news.ycombinator.com/item?id=51070257"
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "discuss": "https://news.ycombinator.com/item?id=51072023"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 55,
-   "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-   "source": "Hacker News",
-   "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-   "discuss": "https://news.ycombinator.com/item?id=51069516"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 38,
-   "title": "New Model Decay",
-   "source": "Hacker News",
-   "url": "https://jeremycai.com/writing/new-model-decay",
-   "discuss": "https://news.ycombinator.com/item?id=51070318"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 18,
+   "points": 89,
    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
    "source": "Hacker News",
    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
    "discuss": "https://news.ycombinator.com/item?id=51070459"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 9,
+   "title": "Neural nets, fluids and splats on a 1988 console [video]",
+   "source": "Hacker News",
+   "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+   "discuss": "https://news.ycombinator.com/item?id=51063422"
   },
   {
    "kind": "news",

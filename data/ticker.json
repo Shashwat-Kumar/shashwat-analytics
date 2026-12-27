@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T14:56:57Z",
+ "generated_at": "2026-12-27T19:38:39Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,22 +8,52 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-  "url": "https://www.nippon.com/en/articles/-/58275",
+  "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+  "url": "http://chunkofcoal.com/posts/gpu-json/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51072023",
-  "points": 260,
-  "comments": 167,
-  "published": "2026-12-27T09:16:39Z",
-  "since": "2026-12-27T14:56:57Z"
+  "discuss": "https://news.ycombinator.com/item?id=51075712",
+  "points": 196,
+  "comments": 48,
+  "published": "2026-12-27T16:51:00Z",
+  "since": "2026-12-27T19:38:39Z"
  },
- "voice": null,
- "voices": [],
+ "voice": {
+  "kind": "voice",
+  "tag": "VOICE",
+  "person": "Elon Musk",
+  "title": "Elon Musk reveals Grok 4.8 upgrade and new 3.6T AI model, says training will take around 20 days",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdUpEQzNyNndjV2VUWGY1dFN4ejZPWUlmRjY2N0R1cmFPQWJkbHNjdTZmSTNOM2NQQ3RVa1ZjV0JlT0tya0FWem96UmdzUWdkRkdsQ2xkVGpsdmozNXVSN3UzMUd0Nldwd0VVSENaTGg2c3NFZFpveTZXU2NqOWJWTFVHN2Z0ZDFOODR4ZnlKWkM3b0JheFZ3SGFEOFFadjUxRXQ5ajh4Sy1veVNvTGtVemF3blc0TzcycGhad0JCU2o3M19YWGdsM1pZYlFQdXB6T2RUYXE4cWZoaFpRaFJsbmF0eFBld9IB6wFBVV95cUxNNjFaekRSLUVaMVlLUkpWdlpUcGdPWUdRQjdoSFFDR3pmc216TDB3LW56a2gwTUt5em4zM0JXN0NjZThCS3N2LXpkMTk2bHlIYVlVWlFaTGZ3S1lUclhxeEhEMHprcE4wUldNclVFaDRzQzdNaFNGTWl0REtiTHFXQ0JDVGc2NVFiRndWb0xNWWpCQUJpOWxDd2RyT3FZRkdNR1BELXRQUk5oaUd2cUwyaXRtUHVlQUNSTzRTbVdJVGgxbnA0X3djYXBpQUMzUUhleUZhejYyWG0wOGtCQTB6TDlVNW4xM0YyZ1Rv?oc=5",
+  "source": "Livemint",
+  "published": "2026-12-27T15:11:12Z",
+  "since": "2026-12-27T19:38:39Z"
+ },
+ "voices": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Elon Musk",
+   "title": "Elon Musk reveals Grok 4.8 upgrade and new 3.6T AI model, says training will take around 20 days",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdUpEQzNyNndjV2VUWGY1dFN4ejZPWUlmRjY2N0R1cmFPQWJkbHNjdTZmSTNOM2NQQ3RVa1ZjV0JlT0tya0FWem96UmdzUWdkRkdsQ2xkVGpsdmozNXVSN3UzMUd0Nldwd0VVSENaTGg2c3NFZFpveTZXU2NqOWJWTFVHN2Z0ZDFOODR4ZnlKWkM3b0JheFZ3SGFEOFFadjUxRXQ5ajh4Sy1veVNvTGtVemF3blc0TzcycGhad0JCU2o3M19YWGdsM1pZYlFQdXB6T2RUYXE4cWZoaFpRaFJsbmF0eFBld9IB6wFBVV95cUxNNjFaekRSLUVaMVlLUkpWdlpUcGdPWUdRQjdoSFFDR3pmc216TDB3LW56a2gwTUt5em4zM0JXN0NjZThCS3N2LXpkMTk2bHlIYVlVWlFaTGZ3S1lUclhxeEhEMHprcE4wUldNclVFaDRzQzdNaFNGTWl0REtiTHFXQ0JDVGc2NVFiRndWb0xNWWpCQUJpOWxDd2RyT3FZRkdNR1BELXRQUk5oaUd2cUwyaXRtUHVlQUNSTzRTbVdJVGgxbnA0X3djYXBpQUMzUUhleUZhejYyWG0wOGtCQTB6TDlVNW4xM0YyZ1Rv?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-27T15:11:12Z",
+   "since": "2026-12-27T19:38:39Z"
+  }
+ ],
  "items": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Elon Musk",
+   "title": "Elon Musk reveals Grok 4.8 upgrade and new 3.6T AI model, says training will take around 20 days",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdUpEQzNyNndjV2VUWGY1dFN4ejZPWUlmRjY2N0R1cmFPQWJkbHNjdTZmSTNOM2NQQ3RVa1ZjV0JlT0tya0FWem96UmdzUWdkRkdsQ2xkVGpsdmozNXVSN3UzMUd0Nldwd0VVSENaTGg2c3NFZFpveTZXU2NqOWJWTFVHN2Z0ZDFOODR4ZnlKWkM3b0JheFZ3SGFEOFFadjUxRXQ5ajh4Sy1veVNvTGtVemF3blc0TzcycGhad0JCU2o3M19YWGdsM1pZYlFQdXB6T2RUYXE4cWZoaFpRaFJsbmF0eFBld9IB6wFBVV95cUxNNjFaekRSLUVaMVlLUkpWdlpUcGdPWUdRQjdoSFFDR3pmc216TDB3LW56a2gwTUt5em4zM0JXN0NjZThCS3N2LXpkMTk2bHlIYVlVWlFaTGZ3S1lUclhxeEhEMHprcE4wUldNclVFaDRzQzdNaFNGTWl0REtiTHFXQ0JDVGc2NVFiRndWb0xNWWpCQUJpOWxDd2RyT3FZRkdNR1BELXRQUk5oaUd2cUwyaXRtUHVlQUNSTzRTbVdJVGgxbnA0X3djYXBpQUMzUUhleUZhejYyWG0wOGtCQTB6TDlVNW4xM0YyZ1Rv?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-27T15:11:12Z",
+   "since": "2026-12-27T19:38:39Z"
+  },
   {
    "kind": "repo",
    "title": "erfanzar/inferrax",
-   "stars": 908,
+   "stars": 940,
    "note": "Rust · new this week",
    "url": "https://github.com/erfanzar/inferrax",
    "source": "GitHub",
@@ -33,7 +63,7 @@
   {
    "kind": "repo",
    "title": "zeeekh35k/deepseek-pojia",
-   "stars": 690,
+   "stars": 691,
    "note": "Python · new this week",
    "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "source": "GitHub",
@@ -43,7 +73,7 @@
   {
    "kind": "repo",
    "title": "cscsearching/ai-api-price-calculator",
-   "stars": 473,
+   "stars": 480,
    "note": "JavaScript · new this week",
    "url": "https://github.com/cscsearching/ai-api-price-calculator",
    "source": "GitHub",
@@ -73,7 +103,7 @@
   {
    "kind": "repo",
    "title": "CyberTofue/Superintelligence-1",
-   "stars": 275,
+   "stars": 283,
    "note": "Python · new this week",
    "url": "https://github.com/CyberTofue/Superintelligence-1",
    "source": "GitHub",
@@ -83,7 +113,7 @@
   {
    "kind": "repo",
    "title": "fursonek/smooth",
-   "stars": 7861,
+   "stars": 8380,
    "note": "Rust · new this week",
    "url": "https://github.com/fursonek/smooth",
    "source": "GitHub",
@@ -93,7 +123,7 @@
   {
    "kind": "repo",
    "title": "yetone/alma",
-   "stars": 6625,
+   "stars": 6784,
    "note": "Go · new this week",
    "url": "https://github.com/yetone/alma",
    "source": "GitHub",
@@ -103,7 +133,7 @@
   {
    "kind": "repo",
    "title": "21ar/open-ui",
-   "stars": 5241,
+   "stars": 5389,
    "note": "Python · new this week",
    "url": "https://github.com/21ar/open-ui",
    "source": "GitHub",
@@ -113,7 +143,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/bloodshot",
-   "stars": 3893,
+   "stars": 4280,
    "note": "C · new this week",
    "url": "https://github.com/anomalyco/bloodshot",
    "source": "GitHub",
@@ -123,16 +153,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1103,
-   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "source": "Hacker News",
-   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "discuss": "https://news.ycombinator.com/item?id=51062875"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 260,
+   "points": 422,
    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
    "source": "Hacker News",
    "url": "https://www.nippon.com/en/articles/-/58275",
@@ -141,7 +162,25 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 89,
+   "points": 246,
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "source": "Hacker News",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "discuss": "https://news.ycombinator.com/item?id=51073598"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 136,
+   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+   "source": "Hacker News",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "discuss": "https://news.ycombinator.com/item?id=51074534"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 126,
    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
    "source": "Hacker News",
    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
@@ -151,10 +190,24 @@
    "kind": "news",
    "tag": "HN",
    "points": 9,
-   "title": "Neural nets, fluids and splats on a 1988 console [video]",
+   "title": "Things AI won't do in 2027",
    "source": "Hacker News",
-   "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
-   "discuss": "https://news.ycombinator.com/item?id=51063422"
+   "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+   "discuss": "https://news.ycombinator.com/item?id=51077159"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
   },
   {
    "kind": "news",
@@ -169,20 +222,6 @@
    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "2026 was the year AI pace-quitting became a thing",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
   },
   {
    "kind": "news",

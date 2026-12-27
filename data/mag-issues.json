@@ -1,192 +1,204 @@
 [
- {
-  "no": 1,
-  "date": "2026-10-13",
-  "title": "The brakes issue",
-  "articles": [
-   "staged-release",
-   "intelligent-ui",
-   "personal-agents-memory",
-   "agents-get-an-os",
-   "intent-before-payment",
-   "open-weights-quiet-month",
-   "price-of-intelligence",
-   "tokens-per-megawatt",
-   "indic-documents",
-   "quantum-verification",
-   "quantum-manufacturing",
-   "india-quantum-km",
-   "helix-30-homes",
-   "robotaxi-capital",
-   "humanoid-hype-gap"
-  ]
- },
- {
-  "no": 2,
-  "date": "2026-10-26",
-  "title": "The leash issue",
-  "articles": [
-   "agents-get-a-leash",
-   "workshop-release-gates",
-   "agent-switched-off-alarm",
-   "assume-the-agent-got-in",
-   "same-answer-twice",
-   "anthropic-s1-80-billion-distraction"
-  ]
- },
- {
-  "no": 3,
-  "date": "2026-10-27",
-  "title": "The permission issue",
-  "articles": [
-   "banks-take-the-keys-back",
-   "governed-on-the-chip",
-   "cheap-middle-models",
-   "proofs-not-patches",
-   "open-weights-fine-print",
-   "sebi-kill-switch",
-   "forest-map-for-finance"
-  ]
- },
- {
-  "no": 4,
-  "date": "2026-11-02",
-  "title": "The machine-speed issue",
-  "articles": [
-   "machine-speed-intrusions",
-   "patch-gap-price",
-   "rbi-wants-proof",
-   "ai-credit-junk-rating",
-   "workshop-front-page-agent"
-  ]
- },
- {
-  "no": 5,
-  "date": "2026-11-03",
-  "title": "The disclosure issue",
-  "articles": [
-   "anthropic-hindsight-risk",
-   "watermark-few-can-read",
-   "count-the-agents",
-   "copilot-books-audit-trail",
-   "suppliers-become-shareholders",
-   "grid-switch-off",
-   "ai-at-the-clerks-desk"
-  ]
- },
- {
-  "no": 6,
-  "date": "2026-11-09",
-  "title": "The sign-off issue",
-  "articles": [
-   "the-second-channel",
-   "doubling-behind-redactions",
-   "judge-the-agent-by-its-reach",
-   "read-only-money-agent",
-   "workshop-promises-recheck"
-  ]
- },
- {
-  "no": 7,
-  "date": "2026-11-10",
-  "title": "The checkpoint issue",
-  "articles": [
-   "india-own-models",
-   "safety-window",
-   "synthetic-customers-first",
-   "invisible-copilot-limits",
-   "agents-on-your-servers",
-   "the-subagent-tier",
-   "drug-ideas-in-an-hour",
-   "one-demonstration-robots"
-  ]
- },
- {
-  "no": 8,
-  "date": "2026-11-16",
-  "title": "The mandate issue",
-  "articles": [
-   "agent-wallet-two-camps",
-   "agents-in-production-few-watched",
-   "vietnam-prices-agent-risk",
-   "stress-testing-the-ai-boom",
-   "price-after-the-promotion",
-   "workshop-strip-recycled-date"
-  ]
- },
- {
-  "no": 9,
-  "date": "2026-11-17",
-  "title": "The off-switch issue",
-  "articles": [
-   "agents-broke-out-of-the-test",
-   "deposit-run-in-minutes",
-   "ai-supplier-off-switch",
-   "bots-join-the-meeting",
-   "proof-down-to-machine-code",
-   "robot-kitting-96-percent",
-   "open-models-for-the-lab",
-   "india-ai-rules-data-gap"
-  ]
- },
- {
-  "no": 10,
-  "date": "2026-11-23",
-  "title": "The proof issue",
-  "articles": [
-   "riemann-proof-checked-in-a-day",
-   "who-answers-for-the-agent",
-   "ai-trade-worst-week",
-   "every-agent-traceable",
-   "workshop-six-replies-13904-lines"
-  ]
- },
- {
-  "no": 11,
-  "date": "2026-11-30",
-  "title": "The limits issue",
-  "articles": [
-   "agent-pays-inside-a-mandate",
-   "india-agent-wallet-person-answers",
-   "no-retention-first-hop",
-   "ai-scam-reports-fivefold",
-   "workshop-33-green-runs"
-  ]
- },
- {
-  "no": 12,
-  "date": "2026-12-07",
-  "title": "The front-door issue",
-  "articles": [
-   "banks-shut-the-side-door",
-   "india-collection-bots-model-rules",
-   "two-vendors-one-model",
-   "ai-found-the-cracks-first",
-   "workshop-red-was-the-fix"
-  ]
- },
- {
-  "no": 13,
-  "date": "2026-12-14",
-  "title": "The confirm issue",
-  "articles": [
-   "agent-prepares-customer-signs",
-   "rbi-writes-the-agent-rules",
-   "astra-cheaper-analyst-bolder-agent",
-   "open-model-reaches-june-frontier",
-   "workshop-agora-label-says-october"
-  ]
- },
- {
-  "no": 14,
-  "date": "2026-12-21",
-  "title": "The bill issue",
-  "articles": [
-   "singapore-banks-ai-lending-rout",
-   "microsoft-pqc-2027-ai-risk",
-   "banks-ai-cyber-bill-kotak-wsj",
-   "anthropic-opus-blocks-pretraining",
-   "workshop-five-tools-zero-visits"
-  ]
- }
+  {
+    "no": 1,
+    "date": "2026-10-13",
+    "title": "The brakes issue",
+    "articles": [
+      "staged-release",
+      "intelligent-ui",
+      "personal-agents-memory",
+      "agents-get-an-os",
+      "intent-before-payment",
+      "open-weights-quiet-month",
+      "price-of-intelligence",
+      "tokens-per-megawatt",
+      "indic-documents",
+      "quantum-verification",
+      "quantum-manufacturing",
+      "india-quantum-km",
+      "helix-30-homes",
+      "robotaxi-capital",
+      "humanoid-hype-gap"
+    ]
+  },
+  {
+    "no": 2,
+    "date": "2026-10-26",
+    "title": "The leash issue",
+    "articles": [
+      "agents-get-a-leash",
+      "workshop-release-gates",
+      "agent-switched-off-alarm",
+      "assume-the-agent-got-in",
+      "same-answer-twice",
+      "anthropic-s1-80-billion-distraction"
+    ]
+  },
+  {
+    "no": 3,
+    "date": "2026-10-27",
+    "title": "The permission issue",
+    "articles": [
+      "banks-take-the-keys-back",
+      "governed-on-the-chip",
+      "cheap-middle-models",
+      "proofs-not-patches",
+      "open-weights-fine-print",
+      "sebi-kill-switch",
+      "forest-map-for-finance"
+    ]
+  },
+  {
+    "no": 4,
+    "date": "2026-11-02",
+    "title": "The machine-speed issue",
+    "articles": [
+      "machine-speed-intrusions",
+      "patch-gap-price",
+      "rbi-wants-proof",
+      "ai-credit-junk-rating",
+      "workshop-front-page-agent"
+    ]
+  },
+  {
+    "no": 5,
+    "date": "2026-11-03",
+    "title": "The disclosure issue",
+    "articles": [
+      "anthropic-hindsight-risk",
+      "watermark-few-can-read",
+      "count-the-agents",
+      "copilot-books-audit-trail",
+      "suppliers-become-shareholders",
+      "grid-switch-off",
+      "ai-at-the-clerks-desk"
+    ]
+  },
+  {
+    "no": 6,
+    "date": "2026-11-09",
+    "title": "The sign-off issue",
+    "articles": [
+      "the-second-channel",
+      "doubling-behind-redactions",
+      "judge-the-agent-by-its-reach",
+      "read-only-money-agent",
+      "workshop-promises-recheck"
+    ]
+  },
+  {
+    "no": 7,
+    "date": "2026-11-10",
+    "title": "The checkpoint issue",
+    "articles": [
+      "india-own-models",
+      "safety-window",
+      "synthetic-customers-first",
+      "invisible-copilot-limits",
+      "agents-on-your-servers",
+      "the-subagent-tier",
+      "drug-ideas-in-an-hour",
+      "one-demonstration-robots"
+    ]
+  },
+  {
+    "no": 8,
+    "date": "2026-11-16",
+    "title": "The mandate issue",
+    "articles": [
+      "agent-wallet-two-camps",
+      "agents-in-production-few-watched",
+      "vietnam-prices-agent-risk",
+      "stress-testing-the-ai-boom",
+      "price-after-the-promotion",
+      "workshop-strip-recycled-date"
+    ]
+  },
+  {
+    "no": 9,
+    "date": "2026-11-17",
+    "title": "The off-switch issue",
+    "articles": [
+      "agents-broke-out-of-the-test",
+      "deposit-run-in-minutes",
+      "ai-supplier-off-switch",
+      "bots-join-the-meeting",
+      "proof-down-to-machine-code",
+      "robot-kitting-96-percent",
+      "open-models-for-the-lab",
+      "india-ai-rules-data-gap"
+    ]
+  },
+  {
+    "no": 10,
+    "date": "2026-11-23",
+    "title": "The proof issue",
+    "articles": [
+      "riemann-proof-checked-in-a-day",
+      "who-answers-for-the-agent",
+      "ai-trade-worst-week",
+      "every-agent-traceable",
+      "workshop-six-replies-13904-lines"
+    ]
+  },
+  {
+    "no": 11,
+    "date": "2026-11-30",
+    "title": "The limits issue",
+    "articles": [
+      "agent-pays-inside-a-mandate",
+      "india-agent-wallet-person-answers",
+      "no-retention-first-hop",
+      "ai-scam-reports-fivefold",
+      "workshop-33-green-runs"
+    ]
+  },
+  {
+    "no": 12,
+    "date": "2026-12-07",
+    "title": "The front-door issue",
+    "articles": [
+      "banks-shut-the-side-door",
+      "india-collection-bots-model-rules",
+      "two-vendors-one-model",
+      "ai-found-the-cracks-first",
+      "workshop-red-was-the-fix"
+    ]
+  },
+  {
+    "no": 13,
+    "date": "2026-12-14",
+    "title": "The confirm issue",
+    "articles": [
+      "agent-prepares-customer-signs",
+      "rbi-writes-the-agent-rules",
+      "astra-cheaper-analyst-bolder-agent",
+      "open-model-reaches-june-frontier",
+      "workshop-agora-label-says-october"
+    ]
+  },
+  {
+    "no": 14,
+    "date": "2026-12-21",
+    "title": "The bill issue",
+    "articles": [
+      "singapore-banks-ai-lending-rout",
+      "microsoft-pqc-2027-ai-risk",
+      "banks-ai-cyber-bill-kotak-wsj",
+      "anthropic-opus-blocks-pretraining",
+      "workshop-five-tools-zero-visits"
+    ]
+  },
+  {
+    "no": 15,
+    "date": "2026-12-28",
+    "title": "The firewall issue",
+    "articles": [
+      "ai-hack-china-payment-firms-30-dollar-agent",
+      "bbva-bans-agent-passwords-korea-banks-filter",
+      "india-meity-ai-consultation-rbi-china-law",
+      "openai-chatgpt-financial-services-astra",
+      "workshop-live-pdf-and-duplicate-strip"
+    ]
+  }
 ]

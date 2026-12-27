@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Chart: AI on the loan desk: accuracy after filtering, and turnaround targets. Left panel: KB Kookmin Bank corporate-loan AI response accuracy rose from 62% baseline to 90% with a real-time verification filter. Right panel: Woori Bank corporate-loan turnaround target drops from 10 business days to 6 business days using AI agents across 23 of 37 steps.">
+<rect width="1200" height="675" fill="#0c1413"/>
+<text x="48" y="52" font-family="Inter,Helvetica,Arial,sans-serif" font-size="27" font-weight="800" fill="#ffffff">AI on the loan desk: accuracy after filtering, and turnaround targets</text>
+<text x="48" y="84" font-family="Inter,Helvetica,Arial,sans-serif" font-size="16" fill="#9aa5a1">Two Korean bank disclosures this week show both the guardrail cost and the speed prize</text>
+<rect x="36" y="108" width="552" height="470" rx="12" fill="#ffffff" fill-opacity="0.04"/>
+<rect x="612" y="108" width="552" height="470" rx="12" fill="#ffffff" fill-opacity="0.04"/>
+<text x="56" y="144" font-family="Inter,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#cfd6d3">KB Kookmin Bank · Corporate-loan AI response accuracy</text>
+<text x="632" y="144" font-family="Inter,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#cfd6d3">Woori Bank · Corporate-loan turnaround time</text>
+<!-- Left panel bars (scaled to 100% = 420px) -->
+<text x="56" y="210" font-family="Inter,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">Baseline generative AI</text>
+<text x="56" y="232" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa5a1">Before real-time document cross-check</text>
+<rect x="56" y="248" width="420" height="44" rx="6" fill="#ffffff" fill-opacity="0.06"/>
+<rect x="56" y="248" width="260" height="44" rx="6" fill="#e5484d"/>
+<text x="490" y="278" font-family="Inter,Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="#ffffff">62%</text>
+<text x="56" y="352" font-family="Inter,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">With real-time error filter</text>
+<text x="56" y="374" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa5a1">Cross-checked against source documents before reply (Tknaps pilot)</text>
+<rect x="56" y="390" width="420" height="44" rx="6" fill="#ffffff" fill-opacity="0.06"/>
+<rect x="56" y="390" width="378" height="44" rx="6" fill="#12b886"/>
+<text x="490" y="420" font-family="Inter,Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="#ffffff">90%</text>
+<rect x="56" y="476" width="512" height="58" rx="8" fill="#12b886" fill-opacity="0.10"/>
+<text x="74" y="502" font-family="Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#12b886">+28 percentage points</text>
+<text x="74" y="523" font-family="Inter,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cfd6d3">Blocks flawed replies before customers see them; expanding to pensions &amp; FX.</text>
+<!-- Right panel bars (scaled to 10 days = 380px) -->
+<text x="632" y="210" font-family="Inter,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">Current corporate-loan process</text>
+<text x="632" y="232" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa5a1">37-step workflow prior to agent redesign</text>
+<rect x="632" y="248" width="380" height="44" rx="6" fill="#ffffff" fill-opacity="0.06"/>
+<rect x="632" y="248" width="380" height="44" rx="6" fill="#5c6b70"/>
+<text x="1026" y="278" font-family="Inter,Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="#ffffff">10 days</text>
+<text x="632" y="352" font-family="Inter,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">Target with AI agents</text>
+<text x="632" y="374" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa5a1">Redesigning 23 of 37 steps; human staff retain final approval</text>
+<rect x="632" y="390" width="380" height="44" rx="6" fill="#ffffff" fill-opacity="0.06"/>
+<rect x="632" y="390" width="228" height="44" rx="6" fill="#12b886"/>
+<text x="1026" y="420" font-family="Inter,Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="#ffffff">6 days</text>
+<rect x="632" y="476" width="512" height="58" rx="8" fill="#12b886" fill-opacity="0.10"/>
+<text x="650" y="502" font-family="Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#12b886">-40% turnaround target</text>
+<text x="650" y="523" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#cfd6d3">Part of Woori's AI Native Bank plan targeting ~30% core productivity gain.</text>
+<text x="48" y="616" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa5a1">Sources: KB Financial Group "Productive Finance Story Book" via The Herald Business (27 Dec 2026); Woori Bank briefing via DigitalToday (21 Dec 2026).</text>
+<text x="48" y="642" font-family="Inter,Helvetica,Arial,sans-serif" font-size="12" fill="#7f8a86">The Signal · Issue 15 · ReadSigil · 28 December 2026</text>
+</svg>

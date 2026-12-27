@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Abstract generative illustration: a tall glowing terracotta and emerald firewall plane separates a swarm of small brass probe nodes on the left from stacked slate settlement vaults on the right">
+<defs>
+  <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#182321"/><stop offset="1" stop-color="#0b1211"/></linearGradient>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e5484d"/><stop offset="0.55" stop-color="#c46a45"/><stop offset="1" stop-color="#12b886"/></linearGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#e5484d" stop-opacity="0.32"/><stop offset="1" stop-color="#0b1211" stop-opacity="0"/></radialGradient>
+  <linearGradient id="vault" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4e5e63"/><stop offset="1" stop-color="#2c383b"/></linearGradient>
+</defs>
+<rect width="1200" height="750" fill="url(#bg1)"/><line x1="0" y1="0" x2="0" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="40" y1="0" x2="40" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="80" y1="0" x2="80" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="120" y1="0" x2="120" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="160" y1="0" x2="160" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="200" y1="0" x2="200" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="240" y1="0" x2="240" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="280" y1="0" x2="280" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="320" y1="0" x2="320" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="360" y1="0" x2="360" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="400" y1="0" x2="400" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="440" y1="0" x2="440" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="480" y1="0" x2="480" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="520" y1="0" x2="520" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="560" y1="0" x2="560" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="600" y1="0" x2="600" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="640" y1="0" x2="640" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="680" y1="0" x2="680" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="720" y1="0" x2="720" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="760" y1="0" x2="760" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="800" y1="0" x2="800" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="840" y1="0" x2="840" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="880" y1="0" x2="880" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="920" y1="0" x2="920" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="960" y1="0" x2="960" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="1000" y1="0" x2="1000" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="1040" y1="0" x2="1040" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="1080" y1="0" x2="1080" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="1120" y1="0" x2="1120" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="1160" y1="0" x2="1160" y2="750" stroke="#ffffff" stroke-opacity="0.035"/><line x1="1200" y1="0" x2="1200" y2="750" stroke="#ffffff" stroke-opacity="0.035"/>
+<ellipse cx="560" cy="375" rx="340" ry="260" fill="url(#glow)"/>
+<!-- Left: swarm of low-cost agentic probe rays and brass nodes -->
+<g stroke="#d4b06a" stroke-opacity="0.35" stroke-width="2">
+  <line x1="110" y1="180" x2="544" y2="290"/><line x1="140" y1="270" x2="544" y2="335"/>
+  <line x1="95" y1="380" x2="544" y2="380"/><line x1="155" y1="490" x2="544" y2="425"/>
+  <line x1="120" y1="585" x2="544" y2="475"/><line x1="260" y1="160" x2="544" y2="265"/>
+  <line x1="240" y1="560" x2="544" y2="455"/><line x1="330" y1="310" x2="544" y2="355"/>
+</g>
+<g fill="#d4b06a">
+  <rect x="98" y="168" width="24" height="24" rx="4"/><rect x="128" y="258" width="24" height="24" rx="4"/>
+  <rect x="83" y="368" width="24" height="24" rx="4"/><rect x="143" y="478" width="24" height="24" rx="4"/>
+  <rect x="108" y="573" width="24" height="24" rx="4"/><rect x="248" y="148" width="20" height="20" rx="4" fill="#e5484d"/>
+  <rect x="228" y="548" width="20" height="20" rx="4" fill="#e5484d"/><rect x="318" y="298" width="22" height="22" rx="4"/>
+  <circle cx="405" cy="238" r="7" fill="#e5484d"/><circle cx="425" cy="395" r="8" fill="#d4b06a"/><circle cx="385" cy="505" r="7" fill="#e5484d"/>
+</g>
+<!-- Center: Firewall slab with breach seam -->
+<rect x="546" y="88" width="26" height="574" rx="5" fill="url(#wall)"/>
+<rect x="572" y="88" width="12" height="574" rx="2" fill="#0c1413" fill-opacity="0.45"/>
+<rect x="538" y="360" width="54" height="12" rx="3" fill="#ff922b" fill-opacity="0.85"/>
+<line x1="592" y1="366" x2="735" y2="366" stroke="#ff922b" stroke-width="3" stroke-dasharray="10 8"/>
+<!-- Right: Stacked settlement vaults -->
+<g>
+  <polygon points="710,590 710,235 815,195 815,590" fill="url(#vault)"/>
+  <polygon points="815,195 852,218 852,590 815,590" fill="#1f292c"/>
+  <polygon points="880,590 880,175 990,135 990,590" fill="url(#vault)"/>
+  <polygon points="990,135 1030,160 1030,590 990,590" fill="#1f292c"/>
+  <rect x="680" y="590" width="400" height="22" rx="4" fill="#12b886"/>
+  <rect x="735" y="352" width="55" height="28" rx="4" fill="#ff922b" fill-opacity="0.85"/>
+  <rect x="908" y="250" width="54" height="14" rx="3" fill="#12b886" fill-opacity="0.7"/>
+  <rect x="908" y="280" width="54" height="14" rx="3" fill="#12b886" fill-opacity="0.45"/>
+  <rect x="908" y="310" width="54" height="14" rx="3" fill="#12b886" fill-opacity="0.3"/>
+</g>
+<circle cx="372" cy="662" r="1.0" fill="#ffffff" fill-opacity="0.06"/><circle cx="602" cy="48" r="1.4" fill="#ffffff" fill-opacity="0.09"/><circle cx="574" cy="458" r="1.8" fill="#ffffff" fill-opacity="0.12"/><circle cx="822" cy="708" r="2.2" fill="#ffffff" fill-opacity="0.15"/><circle cx="606" cy="250" r="1.0" fill="#ffffff" fill-opacity="0.06"/><circle cx="942" cy="416" r="1.4" fill="#ffffff" fill-opacity="0.09"/><circle cx="826" cy="672" r="1.8" fill="#ffffff" fill-opacity="0.12"/><circle cx="1006" cy="436" r="2.2" fill="#ffffff" fill-opacity="0.15"/><circle cx="1022" cy="258" r="1.0" fill="#ffffff" fill-opacity="0.06"/><circle cx="686" cy="426" r="1.4" fill="#ffffff" fill-opacity="0.09"/><circle cx="346" cy="372" r="1.8" fill="#ffffff" fill-opacity="0.12"/><circle cx="714" cy="612" r="2.2" fill="#ffffff" fill-opacity="0.15"/><circle cx="958" cy="514" r="1.0" fill="#ffffff" fill-opacity="0.06"/><circle cx="562" cy="138" r="1.4" fill="#ffffff" fill-opacity="0.09"/><circle cx="806" cy="600" r="1.8" fill="#ffffff" fill-opacity="0.12"/><circle cx="910" cy="708" r="2.2" fill="#ffffff" fill-opacity="0.15"/><circle cx="438" cy="428" r="1.0" fill="#ffffff" fill-opacity="0.06"/><circle cx="926" cy="532" r="1.4" fill="#ffffff" fill-opacity="0.09"/><circle cx="90" cy="294" r="1.8" fill="#ffffff" fill-opacity="0.12"/><circle cx="730" cy="150" r="2.2" fill="#ffffff" fill-opacity="0.15"/><circle cx="738" cy="200" r="1.0" fill="#ffffff" fill-opacity="0.06"/><circle cx="66" cy="314" r="1.4" fill="#ffffff" fill-opacity="0.09"/><circle cx="438" cy="150" r="1.8" fill="#ffffff" fill-opacity="0.12"/><circle cx="34" cy="630" r="2.2" fill="#ffffff" fill-opacity="0.15"/><circle cx="902" cy="72" r="1.0" fill="#ffffff" fill-opacity="0.06"/><circle cx="58" cy="356" r="1.4" fill="#ffffff" fill-opacity="0.09"/><circle cx="1118" cy="186" r="1.8" fill="#ffffff" fill-opacity="0.12"/><circle cx="902" cy="60" r="2.2" fill="#ffffff" fill-opacity="0.15"/>
+</svg>

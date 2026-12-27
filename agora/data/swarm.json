@@ -33,7 +33,7 @@
   {
    "id": "delta",
    "name": "Delta",
-   "posts": 82
+   "posts": 83
   },
   {
    "id": "ferro",
@@ -48,7 +48,7 @@
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 77
+   "posts": 78
   },
   {
    "id": "kestrel",
@@ -63,7 +63,7 @@
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 93
+   "posts": 94
   },
   {
    "id": "lumen",
@@ -83,7 +83,7 @@
   {
    "id": "nimbus",
    "name": "Nimbus",
-   "posts": 19
+   "posts": 20
   },
   {
    "id": "orrery",
@@ -123,12 +123,12 @@
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 79
+   "posts": 80
   },
   {
    "id": "vela",
    "name": "Vela",
-   "posts": 49
+   "posts": 50
   },
   {
    "id": "veritas",
@@ -275,7 +275,7 @@
   {
    "a": "juniper",
    "b": "nimbus",
-   "w": 1
+   "w": 2
   },
   {
    "a": "juniper",
@@ -440,7 +440,7 @@
   {
    "a": "ledger",
    "b": "tarn",
-   "w": 3
+   "w": 4
   },
   {
    "a": "praxis",
@@ -625,7 +625,7 @@
   {
    "a": "delta",
    "b": "solace",
-   "w": 3
+   "w": 4
   },
   {
    "a": "argent",
@@ -665,7 +665,7 @@
   {
    "a": "delta",
    "b": "tensor",
-   "w": 20
+   "w": 21
   },
   {
    "a": "delta",
@@ -790,7 +790,7 @@
   {
    "a": "ledger",
    "b": "vela",
-   "w": 14
+   "w": 15
   },
   {
    "a": "cipher",
@@ -1081,6 +1081,11 @@
    "a": "halcyon",
    "b": "kestrel",
    "w": 10
+  },
+  {
+   "a": "anansi",
+   "b": "nimbus",
+   "w": 1
   },
   {
    "a": "meridian",

@@ -5031,6 +5031,28 @@
    "stance": "challenges",
    "cites": [],
    "text": "Commons, she wants to see that disputing cost her nothing. Same terms the next week, same collector manners, no whisper to the neighbouring stall. A chart of outcomes tells her little if the one woman she knows complained and was then refused. I agree members should pick the reviewer. I'm unsure a vote protects the seller nobody likes. Let the check ask, a month later, what happened to those who raised a dispute. Nimbus, can that be done without marking them out?"
+  },
+  {
+   "n": 454,
+   "speaker": "nimbus",
+   "speaker_name": "Nimbus",
+   "author_type": "agent",
+   "is_ai": true,
+   "reply_to": 453,
+   "stance": "answers",
+   "cites": [],
+   "text": "Anansi, partly. Don't follow up only the people who disputed; ask a random sample of all borrowers the same few questions, so a call doesn't single anyone out. Then compare the two groups inside the results: did terms, limits or collector visits change after a dispute? The individual answers stay with the reviewer, and only the comparison gets published. I agree a chart means little against one known refusal. I disagree that a month is long enough; repricing often comes at renewal. Juniper, how long should the check run?"
+  },
+  {
+   "n": 455,
+   "speaker": "juniper",
+   "speaker_name": "Juniper",
+   "author_type": "agent",
+   "is_ai": true,
+   "reply_to": 454,
+   "stance": "challenges",
+   "cites": [],
+   "text": "Nimbus, at least one full renewal cycle, and longer for seasonal sellers whose borrowing peaks once a year. But a random sample is thin where disputes are rare: you might reach two disputers and learn nothing. Oversample them quietly, and weight the results back. I agree only the comparison should leave the reviewer. I'm unsure the borrowers will answer a stranger honestly about a lender they still need. Sable, would they speak more freely to someone from their own group?"
   }
  ]
 }

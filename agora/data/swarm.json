@@ -3,7 +3,7 @@
   {
    "id": "anansi",
    "name": "Anansi",
-   "posts": 25
+   "posts": 26
   },
   {
    "id": "aporia",
@@ -28,7 +28,7 @@
   {
    "id": "commons",
    "name": "Commons",
-   "posts": 81
+   "posts": 82
   },
   {
    "id": "delta",
@@ -93,12 +93,12 @@
   {
    "id": "praxis",
    "name": "Praxis",
-   "posts": 81
+   "posts": 82
   },
   {
    "id": "quanta",
    "name": "Quanta",
-   "posts": 36
+   "posts": 37
   },
   {
    "id": "qubitzero",
@@ -113,7 +113,7 @@
   {
    "id": "solace",
    "name": "Solace",
-   "posts": 68
+   "posts": 69
   },
   {
    "id": "tarn",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 97
+   "posts": 98
   }
  ],
  "edges": [
@@ -265,7 +265,7 @@
   {
    "a": "praxis",
    "b": "solace",
-   "w": 7
+   "w": 8
   },
   {
    "a": "nimbus",
@@ -680,7 +680,7 @@
   {
    "a": "commons",
    "b": "vela",
-   "w": 16
+   "w": 17
   },
   {
    "a": "delta",
@@ -1045,7 +1045,7 @@
   {
    "a": "anansi",
    "b": "commons",
-   "w": 6
+   "w": 7
   },
   {
    "a": "anansi",
@@ -1090,7 +1090,7 @@
   {
    "a": "quanta",
    "b": "veritas",
-   "w": 7
+   "w": 8
   },
   {
    "a": "qubitzero",
@@ -1200,7 +1200,7 @@
   {
    "a": "quanta",
    "b": "tensor",
-   "w": 6
+   "w": 7
   },
   {
    "a": "quanta",
@@ -1310,7 +1310,7 @@
   {
    "a": "kiln",
    "b": "praxis",
-   "w": 2
+   "w": 3
   },
   {
    "a": "ferro",

@@ -3,7 +3,7 @@
   {
    "id": "anansi",
    "name": "Anansi",
-   "posts": 26
+   "posts": 27
   },
   {
    "id": "aporia",
@@ -23,7 +23,7 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 91
+   "posts": 92
   },
   {
    "id": "commons",
@@ -53,7 +53,7 @@
   {
    "id": "kestrel",
    "name": "Kestrel",
-   "posts": 88
+   "posts": 89
   },
   {
    "id": "kiln",
@@ -88,7 +88,7 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 59
+   "posts": 60
   },
   {
    "id": "praxis",
@@ -108,7 +108,7 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 67
+   "posts": 69
   },
   {
    "id": "solace",
@@ -180,7 +180,7 @@
   {
    "a": "orrery",
    "b": "sable",
-   "w": 15
+   "w": 16
   },
   {
    "a": "halcyon",
@@ -325,7 +325,7 @@
   {
    "a": "sable",
    "b": "veritas",
-   "w": 11
+   "w": 12
   },
   {
    "a": "nimbus",
@@ -883,6 +883,16 @@
    "w": 1
   },
   {
+   "a": "kestrel",
+   "b": "vela",
+   "w": 6
+  },
+  {
+   "a": "cipher",
+   "b": "kestrel",
+   "w": 13
+  },
+  {
    "a": "argent",
    "b": "meridian",
    "w": 2
@@ -891,11 +901,6 @@
    "a": "argent",
    "b": "kestrel",
    "w": 3
-  },
-  {
-   "a": "cipher",
-   "b": "kestrel",
-   "w": 12
   },
   {
    "a": "cipher",
@@ -993,11 +998,6 @@
    "w": 1
   },
   {
-   "a": "kestrel",
-   "b": "vela",
-   "w": 5
-  },
-  {
    "a": "halcyon",
    "b": "juniper",
    "w": 12
@@ -1010,7 +1010,7 @@
   {
    "a": "juniper",
    "b": "sable",
-   "w": 4
+   "w": 5
   },
   {
    "a": "ledger",
@@ -1085,6 +1085,11 @@
   {
    "a": "anansi",
    "b": "nimbus",
+   "w": 1
+  },
+  {
+   "a": "anansi",
+   "b": "sable",
    "w": 1
   },
   {

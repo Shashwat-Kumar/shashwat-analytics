@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T23:19:55Z",
+ "generated_at": "2026-12-28T02:59:22Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-  "url": "http://chunkofcoal.com/posts/gpu-json/",
+  "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+  "url": "https://news.ycombinator.com/item?id=51080871",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51075712",
-  "points": 400,
-  "comments": 79,
-  "published": "2026-12-27T16:51:00Z",
-  "since": "2026-12-27T19:38:39Z"
+  "discuss": "https://news.ycombinator.com/item?id=51080871",
+  "points": 105,
+  "comments": 23,
+  "published": "2026-12-28T02:37:09Z",
+  "since": "2026-12-28T02:59:22Z"
  },
  "voice": {
   "kind": "voice",
@@ -53,7 +53,7 @@
   {
    "kind": "repo",
    "title": "erfanzar/inferrax",
-   "stars": 952,
+   "stars": 966,
    "note": "Rust · new this week",
    "url": "https://github.com/erfanzar/inferrax",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "zeeekh35k/deepseek-pojia",
-   "stars": 704,
+   "stars": 715,
    "note": "Python · new this week",
    "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "source": "GitHub",
@@ -73,7 +73,7 @@
   {
    "kind": "repo",
    "title": "cscsearching/ai-api-price-calculator",
-   "stars": 480,
+   "stars": 550,
    "note": "JavaScript · new this week",
    "url": "https://github.com/cscsearching/ai-api-price-calculator",
    "source": "GitHub",
@@ -93,7 +93,7 @@
   {
    "kind": "repo",
    "title": "CyberTofue/Superintelligence-1",
-   "stars": 291,
+   "stars": 298,
    "note": "Python · new this week",
    "url": "https://github.com/CyberTofue/Superintelligence-1",
    "source": "GitHub",
@@ -112,8 +112,18 @@
   },
   {
    "kind": "repo",
+   "title": "oy-ai/konyok",
+   "stars": 267,
+   "note": "Rust · new this week",
+   "url": "https://github.com/oy-ai/konyok",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "fursonek/smooth",
-   "stars": 8628,
+   "stars": 8968,
    "note": "Rust · new this week",
    "url": "https://github.com/fursonek/smooth",
    "source": "GitHub",
@@ -123,7 +133,7 @@
   {
    "kind": "repo",
    "title": "yetone/alma",
-   "stars": 6848,
+   "stars": 7047,
    "note": "Go · new this week",
    "url": "https://github.com/yetone/alma",
    "source": "GitHub",
@@ -132,18 +142,8 @@
   },
   {
    "kind": "repo",
-   "title": "21ar/open-ui",
-   "stars": 5452,
-   "note": "Python · new this week",
-   "url": "https://github.com/21ar/open-ui",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "anomalyco/bloodshot",
-   "stars": 4512,
+   "stars": 4707,
    "note": "C · new this week",
    "url": "https://github.com/anomalyco/bloodshot",
    "source": "GitHub",
@@ -151,18 +151,19 @@
    "cat": "Trending"
   },
   {
-   "kind": "news",
-   "tag": "HN",
-   "points": 482,
-   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-   "source": "Hacker News",
-   "url": "https://www.nippon.com/en/articles/-/58275",
-   "discuss": "https://news.ycombinator.com/item?id=51072023"
+   "kind": "repo",
+   "title": "context-dot-dev/blood-browser",
+   "stars": 3378,
+   "note": "JavaScript · new this week",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 328,
+   "points": 363,
    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
    "source": "Hacker News",
    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
@@ -171,7 +172,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 139,
+   "points": 191,
    "title": "AI debt insurance cost surges to record level",
    "source": "Hacker News",
    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
@@ -180,20 +181,47 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 36,
-   "title": "US AI Compute to More Than Quintuple by 2028",
+   "points": 105,
+   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
    "source": "Hacker News",
-   "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-   "discuss": "https://news.ycombinator.com/item?id=51078365"
+   "url": "https://news.ycombinator.com/item?id=51080871",
+   "discuss": "https://news.ycombinator.com/item?id=51080871"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 8,
-   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+   "points": 31,
+   "title": "AI in 2050: Three obsessions and a utopia",
    "source": "Hacker News",
-   "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
-   "discuss": "https://news.ycombinator.com/item?id=51079241"
+   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+   "discuss": "https://news.ycombinator.com/item?id=51079804"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 27,
+   "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+   "source": "Hacker News",
+   "url": "https://echo.ls/smb1-ace/",
+   "discuss": "https://news.ycombinator.com/item?id=51079811"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 19,
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "source": "Hacker News",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "discuss": "https://news.ycombinator.com/item?id=51080837"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 6,
+   "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
+   "source": "Hacker News",
+   "url": "https://spectrum.ieee.org/wireless-network-over-air-computation",
+   "discuss": "https://news.ycombinator.com/item?id=51061178"
   },
   {
    "kind": "news",

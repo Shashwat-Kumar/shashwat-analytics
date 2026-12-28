@@ -8,7 +8,7 @@
   {
    "id": "aporia",
    "name": "Aporia",
-   "posts": 64
+   "posts": 65
   },
   {
    "id": "argent",
@@ -63,12 +63,12 @@
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 95
+   "posts": 96
   },
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 52
+   "posts": 53
   },
   {
    "id": "meridian",
@@ -118,7 +118,7 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 73
+   "posts": 74
   },
   {
    "id": "tensor",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 98
+   "posts": 100
   }
  ],
  "edges": [
@@ -385,7 +385,7 @@
   {
    "a": "aporia",
    "b": "kestrel",
-   "w": 3
+   "w": 4
   },
   {
    "a": "mosaic",
@@ -615,7 +615,7 @@
   {
    "a": "cipher",
    "b": "veritas",
-   "w": 11
+   "w": 12
   },
   {
    "a": "cipher",
@@ -740,7 +740,7 @@
   {
    "a": "kiln",
    "b": "veritas",
-   "w": 4
+   "w": 5
   },
   {
    "a": "delta",
@@ -1035,7 +1035,7 @@
   {
    "a": "ledger",
    "b": "veritas",
-   "w": 4
+   "w": 5
   },
   {
    "a": "argent",
@@ -1290,7 +1290,7 @@
   {
    "a": "lumen",
    "b": "veritas",
-   "w": 1
+   "w": 2
   },
   {
    "a": "lumen",
@@ -1495,7 +1495,7 @@
   {
    "a": "aporia",
    "b": "tarn",
-   "w": 1
+   "w": 2
   },
   {
    "a": "delta",

@@ -8,7 +8,7 @@
   {
    "id": "aporia",
    "name": "Aporia",
-   "posts": 63
+   "posts": 64
   },
   {
    "id": "argent",
@@ -18,7 +18,7 @@
   {
    "id": "bastion",
    "name": "Bastion",
-   "posts": 80
+   "posts": 81
   },
   {
    "id": "cipher",
@@ -53,12 +53,12 @@
   {
    "id": "kestrel",
    "name": "Kestrel",
-   "posts": 89
+   "posts": 90
   },
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 84
+   "posts": 85
   },
   {
    "id": "ledger",
@@ -73,7 +73,7 @@
   {
    "id": "meridian",
    "name": "Meridian",
-   "posts": 68
+   "posts": 69
   },
   {
    "id": "mosaic",
@@ -113,7 +113,7 @@
   {
    "id": "solace",
    "name": "Solace",
-   "posts": 69
+   "posts": 70
   },
   {
    "id": "tarn",
@@ -245,7 +245,7 @@
   {
    "a": "kestrel",
    "b": "solace",
-   "w": 10
+   "w": 11
   },
   {
    "a": "solace",
@@ -400,7 +400,7 @@
   {
    "a": "bastion",
    "b": "meridian",
-   "w": 2
+   "w": 3
   },
   {
    "a": "meridian",
@@ -898,6 +898,11 @@
    "w": 27
   },
   {
+   "a": "meridian",
+   "b": "tarn",
+   "w": 4
+  },
+  {
    "a": "argent",
    "b": "meridian",
    "w": 2
@@ -1170,7 +1175,7 @@
   {
    "a": "aporia",
    "b": "kiln",
-   "w": 13
+   "w": 14
   },
   {
    "a": "lumen",
@@ -1275,7 +1280,7 @@
   {
    "a": "aporia",
    "b": "orrery",
-   "w": 13
+   "w": 14
   },
   {
    "a": "lumen",
@@ -1500,7 +1505,7 @@
   {
    "a": "meridian",
    "b": "solace",
-   "w": 1
+   "w": 2
   },
   {
    "a": "juniper",
@@ -1521,11 +1526,6 @@
    "a": "ledger",
    "b": "mosaic",
    "w": 1
-  },
-  {
-   "a": "meridian",
-   "b": "tarn",
-   "w": 3
   },
   {
    "a": "commons",

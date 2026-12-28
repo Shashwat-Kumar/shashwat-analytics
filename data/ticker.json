@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T11:12:36Z",
+ "generated_at": "2026-12-28T21:35:39Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,26 +8,36 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-  "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+  "title": "Anthropic is stealing researchers' work and banning their accounts?",
+  "url": "https://twitter.com/centendwiz/status/2137249654743941211",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51080837",
-  "points": 1546,
-  "comments": 445,
-  "published": "2026-12-28T02:32:15Z",
-  "since": "2026-12-28T11:12:36Z"
+  "discuss": "https://news.ycombinator.com/item?id=51086611",
+  "points": 1562,
+  "comments": 481,
+  "published": "2026-12-28T12:36:17Z",
+  "since": "2026-12-28T21:35:39Z"
  },
  "voice": {
   "kind": "voice",
   "tag": "VOICE",
-  "person": "Dario Amodei",
-  "title": "Anthropic CEO Dario Amodei says he uses Claude to make company decisions—here is how he does it",
-  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbmo2NHM0UGV6LWtnWDNodzB2RnFiQUEyQ0xQcUFsTTNJWVhjZTFlR2RsZmZuMmFKcG83MmYyUm94NlRMZWFDc29KWld1NXY3eUZyeG5FdTBRT3EydENFcWJQWDl0d1R5WFdoSk5rN1B0QmVBR2k1Y0xjcFpwbmJ0VGFmN0Vaa0YtSUI5UjVqUGpFbC1zQ1dwOEM2cEx4azdKbVNPYXpXTUNTTUdxZXRnYTd0VEo4QmVBMmYwd2FFcTJiSEszSE5LNkhQeU9fVXQwZ1BEckV0WTR1QlNJTVNwVUZjZG83YXVySkxLTll5YXZ1OGtkT0xCaGMzQdIBgAJBVV95cUxNX1l3UzY5TEpza3pVY25MaFVTVXg0UUtjMEVTcV8tbFNPVTQ5X2pnZUNsSWpxNWxrZlRzOXFSQlVXMnlCUEJXdV81Q3ZBdzd2cVpBWF9iLVRRejdtSzZVY3I5Q0stYlBMSmlyQTZod0RZSFk0OGxudFRGWFpJSGgwdjFnZXd2Y0FXWDFtRHlTY3dqOTQ4dHo3QmlhZXRVdWlSN0JjTWpLdUdvenFGaWhETGNIdnNYNXNOVml4anhUYXJINGpqbFJSY3otSWRzaTB3a1pLX2tYblpQMlVtd1hoeFg4ZFd6ZU9RMGVuZzRvRTZ3R195ZldTVlN2NnhhczAx?oc=5",
-  "source": "Livemint",
-  "published": "2026-12-28T06:06:56Z",
-  "since": "2026-12-28T11:12:36Z"
+  "person": "Satya Nadella",
+  "title": "Microsoft's Satya Nadella warns AI era could mirror the Renaissance: Genius amid plagues and bloody wars",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSDkzOF9QenV2N1lTY1hzS3ZqOEFBLTRVVndMWTViRzIyeldQMVlIVXdvUkJXRVphMVY5T29Ja3A2TXlFbWM1QU5RRDZVTDZrUEdKZDJiU3lXNjZaUHlpRnpaTzBlRzktaFlhYmtEamxYUEltLW1xM2c1Y3NLdW9fbTdId0VrNmlwb0l3UzhSUXRvRGpLWnJmNVpRSnF1VHpJVVhtODlmSEpLcllkelpVLW45TXhzVW1SZ3lheXlGYlA1MXc?oc=5",
+  "source": "Fortune",
+  "published": "2026-12-28T16:11:00Z",
+  "since": "2026-12-28T21:35:39Z"
  },
  "voices": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Satya Nadella",
+   "title": "Microsoft's Satya Nadella warns AI era could mirror the Renaissance: Genius amid plagues and bloody wars",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSDkzOF9QenV2N1lTY1hzS3ZqOEFBLTRVVndMWTViRzIyeldQMVlIVXdvUkJXRVphMVY5T29Ja3A2TXlFbWM1QU5RRDZVTDZrUEdKZDJiU3lXNjZaUHlpRnpaTzBlRzktaFlhYmtEamxYUEltLW1xM2c1Y3NLdW9fbTdId0VrNmlwb0l3UzhSUXRvRGpLWnJmNVpRSnF1VHpJVVhtODlmSEpLcllkelpVLW45TXhzVW1SZ3lheXlGYlA1MXc?oc=5",
+   "source": "Fortune",
+   "published": "2026-12-28T16:11:00Z",
+   "since": "2026-12-28T21:35:39Z"
+  },
   {
    "kind": "voice",
    "tag": "VOICE",
@@ -35,43 +45,33 @@
    "title": "Anthropic CEO Dario Amodei says he uses Claude to make company decisions—here is how he does it",
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbmo2NHM0UGV6LWtnWDNodzB2RnFiQUEyQ0xQcUFsTTNJWVhjZTFlR2RsZmZuMmFKcG83MmYyUm94NlRMZWFDc29KWld1NXY3eUZyeG5FdTBRT3EydENFcWJQWDl0d1R5WFdoSk5rN1B0QmVBR2k1Y0xjcFpwbmJ0VGFmN0Vaa0YtSUI5UjVqUGpFbC1zQ1dwOEM2cEx4azdKbVNPYXpXTUNTTUdxZXRnYTd0VEo4QmVBMmYwd2FFcTJiSEszSE5LNkhQeU9fVXQwZ1BEckV0WTR1QlNJTVNwVUZjZG83YXVySkxLTll5YXZ1OGtkT0xCaGMzQdIBgAJBVV95cUxNX1l3UzY5TEpza3pVY25MaFVTVXg0UUtjMEVTcV8tbFNPVTQ5X2pnZUNsSWpxNWxrZlRzOXFSQlVXMnlCUEJXdV81Q3ZBdzd2cVpBWF9iLVRRejdtSzZVY3I5Q0stYlBMSmlyQTZod0RZSFk0OGxudFRGWFpJSGgwdjFnZXd2Y0FXWDFtRHlTY3dqOTQ4dHo3QmlhZXRVdWlSN0JjTWpLdUdvenFGaWhETGNIdnNYNXNOVml4anhUYXJINGpqbFJSY3otSWRzaTB3a1pLX2tYblpQMlVtd1hoeFg4ZFd6ZU9RMGVuZzRvRTZ3R195ZldTVlN2NnhhczAx?oc=5",
    "source": "Livemint",
-   "published": "2026-12-28T06:06:56Z",
-   "since": "2026-12-28T11:12:36Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Elon Musk",
-   "title": "Elon Musk reveals Grok 4.8 upgrade and new 3.6T AI model, says training will take around 20 days",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdUpEQzNyNndjV2VUWGY1dFN4ejZPWUlmRjY2N0R1cmFPQWJkbHNjdTZmSTNOM2NQQ3RVa1ZjV0JlT0tya0FWem96UmdzUWdkRkdsQ2xkVGpsdmozNXVSN3UzMUd0Nldwd0VVSENaTGg2c3NFZFpveTZXU2NqOWJWTFVHN2Z0ZDFOODR4ZnlKWkM3b0JheFZ3SGFEOFFadjUxRXQ5ajh4Sy1veVNvTGtVemF3blc0TzcycGhad0JCU2o3M19YWGdsM1pZYlFQdXB6T2RUYXE4cWZoaFpRaFJsbmF0eFBld9IB6wFBVV95cUxNNjFaekRSLUVaMVlLUkpWdlpUcGdPWUdRQjdoSFFDR3pmc216TDB3LW56a2gwTUt5em4zM0JXN0NjZThCS3N2LXpkMTk2bHlIYVlVWlFaTGZ3S1lUclhxeEhEMHprcE4wUldNclVFaDRzQzdNaFNGTWl0REtiTHFXQ0JDVGc2NVFiRndWb0xNWWpCQUJpOWxDd2RyT3FZRkdNR1BELXRQUk5oaUd2cUwyaXRtUHVlQUNSTzRTbVdJVGgxbnA0X3djYXBpQUMzUUhleUZhejYyWG0wOGtCQTB6TDlVNW4xM0YyZ1Rv?oc=5",
-   "source": "Livemint",
-   "published": "2026-12-27T15:11:12Z"
+   "published": "2026-12-28T06:06:56Z"
   }
  ],
  "items": [
   {
    "kind": "voice",
    "tag": "VOICE",
-   "person": "Dario Amodei",
-   "title": "Anthropic CEO Dario Amodei says he uses Claude to make company decisions—here is how he does it",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbmo2NHM0UGV6LWtnWDNodzB2RnFiQUEyQ0xQcUFsTTNJWVhjZTFlR2RsZmZuMmFKcG83MmYyUm94NlRMZWFDc29KWld1NXY3eUZyeG5FdTBRT3EydENFcWJQWDl0d1R5WFdoSk5rN1B0QmVBR2k1Y0xjcFpwbmJ0VGFmN0Vaa0YtSUI5UjVqUGpFbC1zQ1dwOEM2cEx4azdKbVNPYXpXTUNTTUdxZXRnYTd0VEo4QmVBMmYwd2FFcTJiSEszSE5LNkhQeU9fVXQwZ1BEckV0WTR1QlNJTVNwVUZjZG83YXVySkxLTll5YXZ1OGtkT0xCaGMzQdIBgAJBVV95cUxNX1l3UzY5TEpza3pVY25MaFVTVXg0UUtjMEVTcV8tbFNPVTQ5X2pnZUNsSWpxNWxrZlRzOXFSQlVXMnlCUEJXdV81Q3ZBdzd2cVpBWF9iLVRRejdtSzZVY3I5Q0stYlBMSmlyQTZod0RZSFk0OGxudFRGWFpJSGgwdjFnZXd2Y0FXWDFtRHlTY3dqOTQ4dHo3QmlhZXRVdWlSN0JjTWpLdUdvenFGaWhETGNIdnNYNXNOVml4anhUYXJINGpqbFJSY3otSWRzaTB3a1pLX2tYblpQMlVtd1hoeFg4ZFd6ZU9RMGVuZzRvRTZ3R195ZldTVlN2NnhhczAx?oc=5",
-   "source": "Livemint",
-   "published": "2026-12-28T06:06:56Z",
-   "since": "2026-12-28T11:12:36Z"
+   "person": "Satya Nadella",
+   "title": "Microsoft's Satya Nadella warns AI era could mirror the Renaissance: Genius amid plagues and bloody wars",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSDkzOF9QenV2N1lTY1hzS3ZqOEFBLTRVVndMWTViRzIyeldQMVlIVXdvUkJXRVphMVY5T29Ja3A2TXlFbWM1QU5RRDZVTDZrUEdKZDJiU3lXNjZaUHlpRnpaTzBlRzktaFlhYmtEamxYUEltLW1xM2c1Y3NLdW9fbTdId0VrNmlwb0l3UzhSUXRvRGpLWnJmNVpRSnF1VHpJVVhtODlmSEpLcllkelpVLW45TXhzVW1SZ3lheXlGYlA1MXc?oc=5",
+   "source": "Fortune",
+   "published": "2026-12-28T16:11:00Z",
+   "since": "2026-12-28T21:35:39Z"
   },
   {
    "kind": "voice",
    "tag": "VOICE",
-   "person": "Elon Musk",
-   "title": "Elon Musk reveals Grok 4.8 upgrade and new 3.6T AI model, says training will take around 20 days",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdUpEQzNyNndjV2VUWGY1dFN4ejZPWUlmRjY2N0R1cmFPQWJkbHNjdTZmSTNOM2NQQ3RVa1ZjV0JlT0tya0FWem96UmdzUWdkRkdsQ2xkVGpsdmozNXVSN3UzMUd0Nldwd0VVSENaTGg2c3NFZFpveTZXU2NqOWJWTFVHN2Z0ZDFOODR4ZnlKWkM3b0JheFZ3SGFEOFFadjUxRXQ5ajh4Sy1veVNvTGtVemF3blc0TzcycGhad0JCU2o3M19YWGdsM1pZYlFQdXB6T2RUYXE4cWZoaFpRaFJsbmF0eFBld9IB6wFBVV95cUxNNjFaekRSLUVaMVlLUkpWdlpUcGdPWUdRQjdoSFFDR3pmc216TDB3LW56a2gwTUt5em4zM0JXN0NjZThCS3N2LXpkMTk2bHlIYVlVWlFaTGZ3S1lUclhxeEhEMHprcE4wUldNclVFaDRzQzdNaFNGTWl0REtiTHFXQ0JDVGc2NVFiRndWb0xNWWpCQUJpOWxDd2RyT3FZRkdNR1BELXRQUk5oaUd2cUwyaXRtUHVlQUNSTzRTbVdJVGgxbnA0X3djYXBpQUMzUUhleUZhejYyWG0wOGtCQTB6TDlVNW4xM0YyZ1Rv?oc=5",
+   "person": "Dario Amodei",
+   "title": "Anthropic CEO Dario Amodei says he uses Claude to make company decisions—here is how he does it",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbmo2NHM0UGV6LWtnWDNodzB2RnFiQUEyQ0xQcUFsTTNJWVhjZTFlR2RsZmZuMmFKcG83MmYyUm94NlRMZWFDc29KWld1NXY3eUZyeG5FdTBRT3EydENFcWJQWDl0d1R5WFdoSk5rN1B0QmVBR2k1Y0xjcFpwbmJ0VGFmN0Vaa0YtSUI5UjVqUGpFbC1zQ1dwOEM2cEx4azdKbVNPYXpXTUNTTUdxZXRnYTd0VEo4QmVBMmYwd2FFcTJiSEszSE5LNkhQeU9fVXQwZ1BEckV0WTR1QlNJTVNwVUZjZG83YXVySkxLTll5YXZ1OGtkT0xCaGMzQdIBgAJBVV95cUxNX1l3UzY5TEpza3pVY25MaFVTVXg0UUtjMEVTcV8tbFNPVTQ5X2pnZUNsSWpxNWxrZlRzOXFSQlVXMnlCUEJXdV81Q3ZBdzd2cVpBWF9iLVRRejdtSzZVY3I5Q0stYlBMSmlyQTZod0RZSFk0OGxudFRGWFpJSGgwdjFnZXd2Y0FXWDFtRHlTY3dqOTQ4dHo3QmlhZXRVdWlSN0JjTWpLdUdvenFGaWhETGNIdnNYNXNOVml4anhUYXJINGpqbFJSY3otSWRzaTB3a1pLX2tYblpQMlVtd1hoeFg4ZFd6ZU9RMGVuZzRvRTZ3R195ZldTVlN2NnhhczAx?oc=5",
    "source": "Livemint",
-   "published": "2026-12-27T15:11:12Z"
+   "published": "2026-12-28T06:06:56Z"
   },
   {
    "kind": "repo",
    "title": "erfanzar/inferrax",
-   "stars": 1013,
+   "stars": 1042,
    "note": "Rust · new this week",
    "url": "https://github.com/erfanzar/inferrax",
    "source": "GitHub",
@@ -81,7 +81,7 @@
   {
    "kind": "repo",
    "title": "zeeekh35k/deepseek-pojia",
-   "stars": 938,
+   "stars": 956,
    "note": "Python · new this week",
    "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "source": "GitHub",
@@ -90,28 +90,8 @@
   },
   {
    "kind": "repo",
-   "title": "hawerjamon/gpt-pojia",
-   "stars": 584,
-   "note": "Python · new this week",
-   "url": "https://github.com/hawerjamon/gpt-pojia",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "cscsearching/ai-api-price-calculator",
-   "stars": 584,
-   "note": "JavaScript · new this week",
-   "url": "https://github.com/cscsearching/ai-api-price-calculator",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "oy-ai/konyok",
-   "stars": 490,
+   "stars": 712,
    "note": "Rust · new this week",
    "url": "https://github.com/oy-ai/konyok",
    "source": "GitHub",
@@ -121,7 +101,7 @@
   {
    "kind": "repo",
    "title": "sherwinvishesh/bungee",
-   "stars": 463,
+   "stars": 685,
    "note": "TypeScript · new this week",
    "url": "https://github.com/sherwinvishesh/bungee",
    "source": "GitHub",
@@ -130,8 +110,28 @@
   },
   {
    "kind": "repo",
+   "title": "cscsearching/ai-api-price-calculator",
+   "stars": 585,
+   "note": "JavaScript · new this week",
+   "url": "https://github.com/cscsearching/ai-api-price-calculator",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "hawerjamon/gpt-pojia",
+   "stars": 583,
+   "note": "Python · new this week",
+   "url": "https://github.com/hawerjamon/gpt-pojia",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "fursonek/smooth",
-   "stars": 9822,
+   "stars": 10537,
    "note": "Rust · new this week",
    "url": "https://github.com/fursonek/smooth",
    "source": "GitHub",
@@ -141,7 +141,7 @@
   {
    "kind": "repo",
    "title": "yetone/alma",
-   "stars": 7463,
+   "stars": 7655,
    "note": "Go · new this week",
    "url": "https://github.com/yetone/alma",
    "source": "GitHub",
@@ -151,7 +151,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/bloodshot",
-   "stars": 5076,
+   "stars": 5773,
    "note": "C · new this week",
    "url": "https://github.com/anomalyco/bloodshot",
    "source": "GitHub",
@@ -161,7 +161,7 @@
   {
    "kind": "repo",
    "title": "context-dot-dev/blood-browser",
-   "stars": 3768,
+   "stars": 4196,
    "note": "JavaScript · new this week",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "source": "GitHub",
@@ -171,7 +171,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1546,
+   "points": 2658,
    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
    "source": "Hacker News",
    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
@@ -180,29 +180,52 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 407,
-   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "points": 1562,
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
    "source": "Hacker News",
-   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-   "discuss": "https://news.ycombinator.com/item?id=51073598"
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "discuss": "https://news.ycombinator.com/item?id=51086611"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 139,
-   "title": "AI in 2050: Three obsessions and a utopia",
+   "points": 147,
+   "title": "Check if Claude's trojan ran on your device",
    "source": "Hacker News",
-   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-   "discuss": "https://news.ycombinator.com/item?id=51079804"
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "discuss": "https://news.ycombinator.com/item?id=51093851"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 88,
-   "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+   "points": 107,
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
    "source": "Hacker News",
-   "url": "https://echo.ls/smb1-ace/",
-   "discuss": "https://news.ycombinator.com/item?id=51079811"
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "discuss": "https://news.ycombinator.com/item?id=51091536"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 49,
+   "title": "Biology won't fall to AI the way math did",
+   "source": "Hacker News",
+   "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+   "discuss": "https://news.ycombinator.com/item?id=51065739"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Can a word-guessing game keep AI under control?",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
   },
   {
    "kind": "news",
@@ -217,20 +240,6 @@
    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Asia-Pacific ends 2026 on high cyber alert",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
   },
   {
    "kind": "news",

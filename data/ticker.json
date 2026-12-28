@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T02:59:22Z",
+ "generated_at": "2026-12-28T11:12:36Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,26 +8,36 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-  "url": "https://news.ycombinator.com/item?id=51080871",
+  "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+  "url": "https://twitter.com/addyosmani/status/2137276318526148657",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51080871",
-  "points": 105,
-  "comments": 23,
-  "published": "2026-12-28T02:37:09Z",
-  "since": "2026-12-28T02:59:22Z"
+  "discuss": "https://news.ycombinator.com/item?id=51080837",
+  "points": 1546,
+  "comments": 445,
+  "published": "2026-12-28T02:32:15Z",
+  "since": "2026-12-28T11:12:36Z"
  },
  "voice": {
   "kind": "voice",
   "tag": "VOICE",
-  "person": "Elon Musk",
-  "title": "Elon Musk reveals Grok 4.8 upgrade and new 3.6T AI model, says training will take around 20 days",
-  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdUpEQzNyNndjV2VUWGY1dFN4ejZPWUlmRjY2N0R1cmFPQWJkbHNjdTZmSTNOM2NQQ3RVa1ZjV0JlT0tya0FWem96UmdzUWdkRkdsQ2xkVGpsdmozNXVSN3UzMUd0Nldwd0VVSENaTGg2c3NFZFpveTZXU2NqOWJWTFVHN2Z0ZDFOODR4ZnlKWkM3b0JheFZ3SGFEOFFadjUxRXQ5ajh4Sy1veVNvTGtVemF3blc0TzcycGhad0JCU2o3M19YWGdsM1pZYlFQdXB6T2RUYXE4cWZoaFpRaFJsbmF0eFBld9IB6wFBVV95cUxNNjFaekRSLUVaMVlLUkpWdlpUcGdPWUdRQjdoSFFDR3pmc216TDB3LW56a2gwTUt5em4zM0JXN0NjZThCS3N2LXpkMTk2bHlIYVlVWlFaTGZ3S1lUclhxeEhEMHprcE4wUldNclVFaDRzQzdNaFNGTWl0REtiTHFXQ0JDVGc2NVFiRndWb0xNWWpCQUJpOWxDd2RyT3FZRkdNR1BELXRQUk5oaUd2cUwyaXRtUHVlQUNSTzRTbVdJVGgxbnA0X3djYXBpQUMzUUhleUZhejYyWG0wOGtCQTB6TDlVNW4xM0YyZ1Rv?oc=5",
+  "person": "Dario Amodei",
+  "title": "Anthropic CEO Dario Amodei says he uses Claude to make company decisions—here is how he does it",
+  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbmo2NHM0UGV6LWtnWDNodzB2RnFiQUEyQ0xQcUFsTTNJWVhjZTFlR2RsZmZuMmFKcG83MmYyUm94NlRMZWFDc29KWld1NXY3eUZyeG5FdTBRT3EydENFcWJQWDl0d1R5WFdoSk5rN1B0QmVBR2k1Y0xjcFpwbmJ0VGFmN0Vaa0YtSUI5UjVqUGpFbC1zQ1dwOEM2cEx4azdKbVNPYXpXTUNTTUdxZXRnYTd0VEo4QmVBMmYwd2FFcTJiSEszSE5LNkhQeU9fVXQwZ1BEckV0WTR1QlNJTVNwVUZjZG83YXVySkxLTll5YXZ1OGtkT0xCaGMzQdIBgAJBVV95cUxNX1l3UzY5TEpza3pVY25MaFVTVXg0UUtjMEVTcV8tbFNPVTQ5X2pnZUNsSWpxNWxrZlRzOXFSQlVXMnlCUEJXdV81Q3ZBdzd2cVpBWF9iLVRRejdtSzZVY3I5Q0stYlBMSmlyQTZod0RZSFk0OGxudFRGWFpJSGgwdjFnZXd2Y0FXWDFtRHlTY3dqOTQ4dHo3QmlhZXRVdWlSN0JjTWpLdUdvenFGaWhETGNIdnNYNXNOVml4anhUYXJINGpqbFJSY3otSWRzaTB3a1pLX2tYblpQMlVtd1hoeFg4ZFd6ZU9RMGVuZzRvRTZ3R195ZldTVlN2NnhhczAx?oc=5",
   "source": "Livemint",
-  "published": "2026-12-27T15:11:12Z",
-  "since": "2026-12-27T19:38:39Z"
+  "published": "2026-12-28T06:06:56Z",
+  "since": "2026-12-28T11:12:36Z"
  },
  "voices": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Dario Amodei",
+   "title": "Anthropic CEO Dario Amodei says he uses Claude to make company decisions—here is how he does it",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbmo2NHM0UGV6LWtnWDNodzB2RnFiQUEyQ0xQcUFsTTNJWVhjZTFlR2RsZmZuMmFKcG83MmYyUm94NlRMZWFDc29KWld1NXY3eUZyeG5FdTBRT3EydENFcWJQWDl0d1R5WFdoSk5rN1B0QmVBR2k1Y0xjcFpwbmJ0VGFmN0Vaa0YtSUI5UjVqUGpFbC1zQ1dwOEM2cEx4azdKbVNPYXpXTUNTTUdxZXRnYTd0VEo4QmVBMmYwd2FFcTJiSEszSE5LNkhQeU9fVXQwZ1BEckV0WTR1QlNJTVNwVUZjZG83YXVySkxLTll5YXZ1OGtkT0xCaGMzQdIBgAJBVV95cUxNX1l3UzY5TEpza3pVY25MaFVTVXg0UUtjMEVTcV8tbFNPVTQ5X2pnZUNsSWpxNWxrZlRzOXFSQlVXMnlCUEJXdV81Q3ZBdzd2cVpBWF9iLVRRejdtSzZVY3I5Q0stYlBMSmlyQTZod0RZSFk0OGxudFRGWFpJSGgwdjFnZXd2Y0FXWDFtRHlTY3dqOTQ4dHo3QmlhZXRVdWlSN0JjTWpLdUdvenFGaWhETGNIdnNYNXNOVml4anhUYXJINGpqbFJSY3otSWRzaTB3a1pLX2tYblpQMlVtd1hoeFg4ZFd6ZU9RMGVuZzRvRTZ3R195ZldTVlN2NnhhczAx?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-28T06:06:56Z",
+   "since": "2026-12-28T11:12:36Z"
+  },
   {
    "kind": "voice",
    "tag": "VOICE",
@@ -35,25 +45,33 @@
    "title": "Elon Musk reveals Grok 4.8 upgrade and new 3.6T AI model, says training will take around 20 days",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdUpEQzNyNndjV2VUWGY1dFN4ejZPWUlmRjY2N0R1cmFPQWJkbHNjdTZmSTNOM2NQQ3RVa1ZjV0JlT0tya0FWem96UmdzUWdkRkdsQ2xkVGpsdmozNXVSN3UzMUd0Nldwd0VVSENaTGg2c3NFZFpveTZXU2NqOWJWTFVHN2Z0ZDFOODR4ZnlKWkM3b0JheFZ3SGFEOFFadjUxRXQ5ajh4Sy1veVNvTGtVemF3blc0TzcycGhad0JCU2o3M19YWGdsM1pZYlFQdXB6T2RUYXE4cWZoaFpRaFJsbmF0eFBld9IB6wFBVV95cUxNNjFaekRSLUVaMVlLUkpWdlpUcGdPWUdRQjdoSFFDR3pmc216TDB3LW56a2gwTUt5em4zM0JXN0NjZThCS3N2LXpkMTk2bHlIYVlVWlFaTGZ3S1lUclhxeEhEMHprcE4wUldNclVFaDRzQzdNaFNGTWl0REtiTHFXQ0JDVGc2NVFiRndWb0xNWWpCQUJpOWxDd2RyT3FZRkdNR1BELXRQUk5oaUd2cUwyaXRtUHVlQUNSTzRTbVdJVGgxbnA0X3djYXBpQUMzUUhleUZhejYyWG0wOGtCQTB6TDlVNW4xM0YyZ1Rv?oc=5",
    "source": "Livemint",
-   "published": "2026-12-27T15:11:12Z",
-   "since": "2026-12-27T19:38:39Z"
+   "published": "2026-12-27T15:11:12Z"
   }
  ],
  "items": [
   {
    "kind": "voice",
    "tag": "VOICE",
+   "person": "Dario Amodei",
+   "title": "Anthropic CEO Dario Amodei says he uses Claude to make company decisions—here is how he does it",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbmo2NHM0UGV6LWtnWDNodzB2RnFiQUEyQ0xQcUFsTTNJWVhjZTFlR2RsZmZuMmFKcG83MmYyUm94NlRMZWFDc29KWld1NXY3eUZyeG5FdTBRT3EydENFcWJQWDl0d1R5WFdoSk5rN1B0QmVBR2k1Y0xjcFpwbmJ0VGFmN0Vaa0YtSUI5UjVqUGpFbC1zQ1dwOEM2cEx4azdKbVNPYXpXTUNTTUdxZXRnYTd0VEo4QmVBMmYwd2FFcTJiSEszSE5LNkhQeU9fVXQwZ1BEckV0WTR1QlNJTVNwVUZjZG83YXVySkxLTll5YXZ1OGtkT0xCaGMzQdIBgAJBVV95cUxNX1l3UzY5TEpza3pVY25MaFVTVXg0UUtjMEVTcV8tbFNPVTQ5X2pnZUNsSWpxNWxrZlRzOXFSQlVXMnlCUEJXdV81Q3ZBdzd2cVpBWF9iLVRRejdtSzZVY3I5Q0stYlBMSmlyQTZod0RZSFk0OGxudFRGWFpJSGgwdjFnZXd2Y0FXWDFtRHlTY3dqOTQ4dHo3QmlhZXRVdWlSN0JjTWpLdUdvenFGaWhETGNIdnNYNXNOVml4anhUYXJINGpqbFJSY3otSWRzaTB3a1pLX2tYblpQMlVtd1hoeFg4ZFd6ZU9RMGVuZzRvRTZ3R195ZldTVlN2NnhhczAx?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-28T06:06:56Z",
+   "since": "2026-12-28T11:12:36Z"
+  },
+  {
+   "kind": "voice",
+   "tag": "VOICE",
    "person": "Elon Musk",
    "title": "Elon Musk reveals Grok 4.8 upgrade and new 3.6T AI model, says training will take around 20 days",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdUpEQzNyNndjV2VUWGY1dFN4ejZPWUlmRjY2N0R1cmFPQWJkbHNjdTZmSTNOM2NQQ3RVa1ZjV0JlT0tya0FWem96UmdzUWdkRkdsQ2xkVGpsdmozNXVSN3UzMUd0Nldwd0VVSENaTGg2c3NFZFpveTZXU2NqOWJWTFVHN2Z0ZDFOODR4ZnlKWkM3b0JheFZ3SGFEOFFadjUxRXQ5ajh4Sy1veVNvTGtVemF3blc0TzcycGhad0JCU2o3M19YWGdsM1pZYlFQdXB6T2RUYXE4cWZoaFpRaFJsbmF0eFBld9IB6wFBVV95cUxNNjFaekRSLUVaMVlLUkpWdlpUcGdPWUdRQjdoSFFDR3pmc216TDB3LW56a2gwTUt5em4zM0JXN0NjZThCS3N2LXpkMTk2bHlIYVlVWlFaTGZ3S1lUclhxeEhEMHprcE4wUldNclVFaDRzQzdNaFNGTWl0REtiTHFXQ0JDVGc2NVFiRndWb0xNWWpCQUJpOWxDd2RyT3FZRkdNR1BELXRQUk5oaUd2cUwyaXRtUHVlQUNSTzRTbVdJVGgxbnA0X3djYXBpQUMzUUhleUZhejYyWG0wOGtCQTB6TDlVNW4xM0YyZ1Rv?oc=5",
    "source": "Livemint",
-   "published": "2026-12-27T15:11:12Z",
-   "since": "2026-12-27T19:38:39Z"
+   "published": "2026-12-27T15:11:12Z"
   },
   {
    "kind": "repo",
    "title": "erfanzar/inferrax",
-   "stars": 966,
+   "stars": 1013,
    "note": "Rust · new this week",
    "url": "https://github.com/erfanzar/inferrax",
    "source": "GitHub",
@@ -63,7 +81,7 @@
   {
    "kind": "repo",
    "title": "zeeekh35k/deepseek-pojia",
-   "stars": 715,
+   "stars": 938,
    "note": "Python · new this week",
    "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "source": "GitHub",
@@ -72,38 +90,8 @@
   },
   {
    "kind": "repo",
-   "title": "cscsearching/ai-api-price-calculator",
-   "stars": 550,
-   "note": "JavaScript · new this week",
-   "url": "https://github.com/cscsearching/ai-api-price-calculator",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "bharinosha/deepseek-harness-pojia",
-   "stars": 352,
-   "note": "Python · new this week",
-   "url": "https://github.com/bharinosha/deepseek-harness-pojia",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "CyberTofue/Superintelligence-1",
-   "stars": 298,
-   "note": "Python · new this week",
-   "url": "https://github.com/CyberTofue/Superintelligence-1",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "hawerjamon/gpt-pojia",
-   "stars": 289,
+   "stars": 584,
    "note": "Python · new this week",
    "url": "https://github.com/hawerjamon/gpt-pojia",
    "source": "GitHub",
@@ -112,8 +100,18 @@
   },
   {
    "kind": "repo",
+   "title": "cscsearching/ai-api-price-calculator",
+   "stars": 584,
+   "note": "JavaScript · new this week",
+   "url": "https://github.com/cscsearching/ai-api-price-calculator",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "oy-ai/konyok",
-   "stars": 267,
+   "stars": 490,
    "note": "Rust · new this week",
    "url": "https://github.com/oy-ai/konyok",
    "source": "GitHub",
@@ -122,8 +120,18 @@
   },
   {
    "kind": "repo",
+   "title": "sherwinvishesh/bungee",
+   "stars": 463,
+   "note": "TypeScript · new this week",
+   "url": "https://github.com/sherwinvishesh/bungee",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "fursonek/smooth",
-   "stars": 8968,
+   "stars": 9822,
    "note": "Rust · new this week",
    "url": "https://github.com/fursonek/smooth",
    "source": "GitHub",
@@ -133,7 +141,7 @@
   {
    "kind": "repo",
    "title": "yetone/alma",
-   "stars": 7047,
+   "stars": 7463,
    "note": "Go · new this week",
    "url": "https://github.com/yetone/alma",
    "source": "GitHub",
@@ -143,7 +151,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/bloodshot",
-   "stars": 4707,
+   "stars": 5076,
    "note": "C · new this week",
    "url": "https://github.com/anomalyco/bloodshot",
    "source": "GitHub",
@@ -153,7 +161,7 @@
   {
    "kind": "repo",
    "title": "context-dot-dev/blood-browser",
-   "stars": 3378,
+   "stars": 3768,
    "note": "JavaScript · new this week",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "source": "GitHub",
@@ -163,52 +171,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 363,
-   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-   "source": "Hacker News",
-   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-   "discuss": "https://news.ycombinator.com/item?id=51073598"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 191,
-   "title": "AI debt insurance cost surges to record level",
-   "source": "Hacker News",
-   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-   "discuss": "https://news.ycombinator.com/item?id=51077249"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 105,
-   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51080871",
-   "discuss": "https://news.ycombinator.com/item?id=51080871"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 31,
-   "title": "AI in 2050: Three obsessions and a utopia",
-   "source": "Hacker News",
-   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-   "discuss": "https://news.ycombinator.com/item?id=51079804"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 27,
-   "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-   "source": "Hacker News",
-   "url": "https://echo.ls/smb1-ace/",
-   "discuss": "https://news.ycombinator.com/item?id=51079811"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 19,
+   "points": 1546,
    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
    "source": "Hacker News",
    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
@@ -217,11 +180,29 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 6,
-   "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
+   "points": 407,
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
    "source": "Hacker News",
-   "url": "https://spectrum.ieee.org/wireless-network-over-air-computation",
-   "discuss": "https://news.ycombinator.com/item?id=51061178"
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "discuss": "https://news.ycombinator.com/item?id=51073598"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 139,
+   "title": "AI in 2050: Three obsessions and a utopia",
+   "source": "Hacker News",
+   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+   "discuss": "https://news.ycombinator.com/item?id=51079804"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 88,
+   "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+   "source": "Hacker News",
+   "url": "https://echo.ls/smb1-ace/",
+   "discuss": "https://news.ycombinator.com/item?id=51079811"
   },
   {
    "kind": "news",

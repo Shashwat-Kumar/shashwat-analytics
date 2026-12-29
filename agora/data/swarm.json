@@ -23,7 +23,7 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 93
+   "posts": 95
   },
   {
    "id": "commons",
@@ -48,7 +48,7 @@
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 80
+   "posts": 81
   },
   {
    "id": "kestrel",
@@ -108,7 +108,7 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 69
+   "posts": 70
   },
   {
    "id": "solace",
@@ -128,12 +128,12 @@
   {
    "id": "vela",
    "name": "Vela",
-   "posts": 50
+   "posts": 51
   },
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 100
+   "posts": 101
   }
  ],
  "edges": [
@@ -520,7 +520,7 @@
   {
    "a": "commons",
    "b": "veritas",
-   "w": 21
+   "w": 22
   },
   {
    "a": "ledger",
@@ -690,7 +690,7 @@
   {
    "a": "vela",
    "b": "veritas",
-   "w": 6
+   "w": 7
   },
   {
    "a": "tensor",
@@ -965,7 +965,7 @@
   {
    "a": "cipher",
    "b": "juniper",
-   "w": 15
+   "w": 16
   },
   {
    "a": "argent",
@@ -1005,7 +1005,7 @@
   {
    "a": "halcyon",
    "b": "juniper",
-   "w": 12
+   "w": 13
   },
   {
    "a": "argent",
@@ -1225,7 +1225,7 @@
   {
    "a": "cipher",
    "b": "sable",
-   "w": 2
+   "w": 3
   },
   {
    "a": "cipher",
@@ -1295,7 +1295,7 @@
   {
    "a": "lumen",
    "b": "sable",
-   "w": 11
+   "w": 12
   },
   {
    "a": "qubitzero",

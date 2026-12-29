@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:35:39Z",
+ "generated_at": "2026-12-29T03:58:54Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Anthropic is stealing researchers' work and banning their accounts?",
-  "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+  "title": "Check if Claude Desktop's hidden device check ran on your computer",
+  "url": "https://github.com/LayoutXML/Umber-Finch-check",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51086611",
-  "points": 1562,
-  "comments": 481,
-  "published": "2026-12-28T12:36:17Z",
-  "since": "2026-12-28T21:35:39Z"
+  "discuss": "https://news.ycombinator.com/item?id=51093851",
+  "points": 772,
+  "comments": 271,
+  "published": "2026-12-28T20:36:56Z",
+  "since": "2026-12-29T03:58:54Z"
  },
  "voice": {
   "kind": "voice",
@@ -70,18 +70,8 @@
   },
   {
    "kind": "repo",
-   "title": "erfanzar/inferrax",
-   "stars": 1042,
-   "note": "Rust · new this week",
-   "url": "https://github.com/erfanzar/inferrax",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "zeeekh35k/deepseek-pojia",
-   "stars": 956,
+   "stars": 960,
    "note": "Python · new this week",
    "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "source": "GitHub",
@@ -90,30 +80,10 @@
   },
   {
    "kind": "repo",
-   "title": "oy-ai/konyok",
-   "stars": 712,
-   "note": "Rust · new this week",
-   "url": "https://github.com/oy-ai/konyok",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "sherwinvishesh/bungee",
-   "stars": 685,
+   "stars": 694,
    "note": "TypeScript · new this week",
    "url": "https://github.com/sherwinvishesh/bungee",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "cscsearching/ai-api-price-calculator",
-   "stars": 585,
-   "note": "JavaScript · new this week",
-   "url": "https://github.com/cscsearching/ai-api-price-calculator",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -130,8 +100,38 @@
   },
   {
    "kind": "repo",
+   "title": "bharinosha/deepseek-harness-pojia",
+   "stars": 353,
+   "note": "Python · new this week",
+   "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "alesha-pro/Tundra",
+   "stars": 322,
+   "note": "C++ · new this week",
+   "url": "https://github.com/alesha-pro/Tundra",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "yyexee/fanzhongli-pojia",
+   "stars": 296,
+   "note": "Python · new this week",
+   "url": "https://github.com/yyexee/fanzhongli-pojia",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "fursonek/smooth",
-   "stars": 10537,
+   "stars": 10870,
    "note": "Rust · new this week",
    "url": "https://github.com/fursonek/smooth",
    "source": "GitHub",
@@ -141,7 +141,7 @@
   {
    "kind": "repo",
    "title": "yetone/alma",
-   "stars": 7655,
+   "stars": 7770,
    "note": "Go · new this week",
    "url": "https://github.com/yetone/alma",
    "source": "GitHub",
@@ -151,7 +151,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/bloodshot",
-   "stars": 5773,
+   "stars": 6056,
    "note": "C · new this week",
    "url": "https://github.com/anomalyco/bloodshot",
    "source": "GitHub",
@@ -161,7 +161,7 @@
   {
    "kind": "repo",
    "title": "context-dot-dev/blood-browser",
-   "stars": 4196,
+   "stars": 4357,
    "note": "JavaScript · new this week",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "source": "GitHub",
@@ -171,16 +171,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 2658,
-   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-   "source": "Hacker News",
-   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-   "discuss": "https://news.ycombinator.com/item?id=51080837"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 1562,
+   "points": 1892,
    "title": "Anthropic is stealing researchers' work and banning their accounts?",
    "source": "Hacker News",
    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
@@ -189,8 +180,8 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 147,
-   "title": "Check if Claude's trojan ran on your device",
+   "points": 772,
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
    "source": "Hacker News",
    "url": "https://github.com/LayoutXML/Umber-Finch-check",
    "discuss": "https://news.ycombinator.com/item?id=51093851"
@@ -198,20 +189,54 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 107,
-   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "points": 449,
+   "title": "Fraude – Anthropic Wall of Shame",
    "source": "Hacker News",
-   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-   "discuss": "https://news.ycombinator.com/item?id=51091536"
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "discuss": "https://news.ycombinator.com/item?id=51093899"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 49,
-   "title": "Biology won't fall to AI the way math did",
+   "points": 125,
+   "title": "Removing a fraud prevention test from Claude",
    "source": "Hacker News",
-   "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
-   "discuss": "https://news.ycombinator.com/item?id=51065739"
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "discuss": "https://news.ycombinator.com/item?id=51097445"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 85,
+   "title": "Lockfree Programming: A Mental Model",
+   "source": "Hacker News",
+   "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+   "discuss": "https://news.ycombinator.com/item?id=51069475"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 78,
+   "title": "Show HN: Stem Fission, a new music source separation model",
+   "source": "Hacker News",
+   "url": "https://github.com/facebookresearch/stem-fission",
+   "discuss": "https://news.ycombinator.com/item?id=51094636"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 29,
+   "title": "OpenRouter for Uncensored Models",
+   "source": "Hacker News",
+   "url": "https://openuncensored.com",
+   "discuss": "https://news.ycombinator.com/item?id=51097527"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
   },
   {
    "kind": "news",
@@ -233,13 +258,6 @@
    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
   },
   {
    "kind": "news",

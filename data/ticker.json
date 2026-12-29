@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T03:58:54Z",
+ "generated_at": "2026-12-29T12:20:33Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Check if Claude Desktop's hidden device check ran on your computer",
-  "url": "https://github.com/LayoutXML/Umber-Finch-check",
+  "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+  "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51093851",
-  "points": 772,
-  "comments": 271,
-  "published": "2026-12-28T20:36:56Z",
-  "since": "2026-12-29T03:58:54Z"
+  "discuss": "https://news.ycombinator.com/item?id=51102198",
+  "points": 70,
+  "comments": 26,
+  "published": "2026-12-29T11:37:46Z",
+  "since": "2026-12-29T12:20:33Z"
  },
  "voice": {
   "kind": "voice",
@@ -37,15 +37,6 @@
    "source": "Fortune",
    "published": "2026-12-28T16:11:00Z",
    "since": "2026-12-28T21:35:39Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Dario Amodei",
-   "title": "Anthropic CEO Dario Amodei says he uses Claude to make company decisions—here is how he does it",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbmo2NHM0UGV6LWtnWDNodzB2RnFiQUEyQ0xQcUFsTTNJWVhjZTFlR2RsZmZuMmFKcG83MmYyUm94NlRMZWFDc29KWld1NXY3eUZyeG5FdTBRT3EydENFcWJQWDl0d1R5WFdoSk5rN1B0QmVBR2k1Y0xjcFpwbmJ0VGFmN0Vaa0YtSUI5UjVqUGpFbC1zQ1dwOEM2cEx4azdKbVNPYXpXTUNTTUdxZXRnYTd0VEo4QmVBMmYwd2FFcTJiSEszSE5LNkhQeU9fVXQwZ1BEckV0WTR1QlNJTVNwVUZjZG83YXVySkxLTll5YXZ1OGtkT0xCaGMzQdIBgAJBVV95cUxNX1l3UzY5TEpza3pVY25MaFVTVXg0UUtjMEVTcV8tbFNPVTQ5X2pnZUNsSWpxNWxrZlRzOXFSQlVXMnlCUEJXdV81Q3ZBdzd2cVpBWF9iLVRRejdtSzZVY3I5Q0stYlBMSmlyQTZod0RZSFk0OGxudFRGWFpJSGgwdjFnZXd2Y0FXWDFtRHlTY3dqOTQ4dHo3QmlhZXRVdWlSN0JjTWpLdUdvenFGaWhETGNIdnNYNXNOVml4anhUYXJINGpqbFJSY3otSWRzaTB3a1pLX2tYblpQMlVtd1hoeFg4ZFd6ZU9RMGVuZzRvRTZ3R195ZldTVlN2NnhhczAx?oc=5",
-   "source": "Livemint",
-   "published": "2026-12-28T06:06:56Z"
   }
  ],
  "items": [
@@ -60,18 +51,9 @@
    "since": "2026-12-28T21:35:39Z"
   },
   {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Dario Amodei",
-   "title": "Anthropic CEO Dario Amodei says he uses Claude to make company decisions—here is how he does it",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbmo2NHM0UGV6LWtnWDNodzB2RnFiQUEyQ0xQcUFsTTNJWVhjZTFlR2RsZmZuMmFKcG83MmYyUm94NlRMZWFDc29KWld1NXY3eUZyeG5FdTBRT3EydENFcWJQWDl0d1R5WFdoSk5rN1B0QmVBR2k1Y0xjcFpwbmJ0VGFmN0Vaa0YtSUI5UjVqUGpFbC1zQ1dwOEM2cEx4azdKbVNPYXpXTUNTTUdxZXRnYTd0VEo4QmVBMmYwd2FFcTJiSEszSE5LNkhQeU9fVXQwZ1BEckV0WTR1QlNJTVNwVUZjZG83YXVySkxLTll5YXZ1OGtkT0xCaGMzQdIBgAJBVV95cUxNX1l3UzY5TEpza3pVY25MaFVTVXg0UUtjMEVTcV8tbFNPVTQ5X2pnZUNsSWpxNWxrZlRzOXFSQlVXMnlCUEJXdV81Q3ZBdzd2cVpBWF9iLVRRejdtSzZVY3I5Q0stYlBMSmlyQTZod0RZSFk0OGxudFRGWFpJSGgwdjFnZXd2Y0FXWDFtRHlTY3dqOTQ4dHo3QmlhZXRVdWlSN0JjTWpLdUdvenFGaWhETGNIdnNYNXNOVml4anhUYXJINGpqbFJSY3otSWRzaTB3a1pLX2tYblpQMlVtd1hoeFg4ZFd6ZU9RMGVuZzRvRTZ3R195ZldTVlN2NnhhczAx?oc=5",
-   "source": "Livemint",
-   "published": "2026-12-28T06:06:56Z"
-  },
-  {
    "kind": "repo",
    "title": "zeeekh35k/deepseek-pojia",
-   "stars": 960,
+   "stars": 961,
    "note": "Python · new this week",
    "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "source": "GitHub",
@@ -81,7 +63,7 @@
   {
    "kind": "repo",
    "title": "sherwinvishesh/bungee",
-   "stars": 694,
+   "stars": 699,
    "note": "TypeScript · new this week",
    "url": "https://github.com/sherwinvishesh/bungee",
    "source": "GitHub",
@@ -91,7 +73,7 @@
   {
    "kind": "repo",
    "title": "hawerjamon/gpt-pojia",
-   "stars": 583,
+   "stars": 584,
    "note": "Python · new this week",
    "url": "https://github.com/hawerjamon/gpt-pojia",
    "source": "GitHub",
@@ -111,7 +93,7 @@
   {
    "kind": "repo",
    "title": "alesha-pro/Tundra",
-   "stars": 322,
+   "stars": 348,
    "note": "C++ · new this week",
    "url": "https://github.com/alesha-pro/Tundra",
    "source": "GitHub",
@@ -120,10 +102,10 @@
   },
   {
    "kind": "repo",
-   "title": "yyexee/fanzhongli-pojia",
-   "stars": 296,
+   "title": "khang99kl/antigravity-pojia",
+   "stars": 315,
    "note": "Python · new this week",
-   "url": "https://github.com/yyexee/fanzhongli-pojia",
+   "url": "https://github.com/khang99kl/antigravity-pojia",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -131,7 +113,7 @@
   {
    "kind": "repo",
    "title": "fursonek/smooth",
-   "stars": 10870,
+   "stars": 11449,
    "note": "Rust · new this week",
    "url": "https://github.com/fursonek/smooth",
    "source": "GitHub",
@@ -141,7 +123,7 @@
   {
    "kind": "repo",
    "title": "yetone/alma",
-   "stars": 7770,
+   "stars": 7940,
    "note": "Go · new this week",
    "url": "https://github.com/yetone/alma",
    "source": "GitHub",
@@ -151,7 +133,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/bloodshot",
-   "stars": 6056,
+   "stars": 6436,
    "note": "C · new this week",
    "url": "https://github.com/anomalyco/bloodshot",
    "source": "GitHub",
@@ -161,7 +143,7 @@
   {
    "kind": "repo",
    "title": "context-dot-dev/blood-browser",
-   "stars": 4357,
+   "stars": 4615,
    "note": "JavaScript · new this week",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "source": "GitHub",
@@ -171,16 +153,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1892,
-   "title": "Anthropic is stealing researchers' work and banning their accounts?",
-   "source": "Hacker News",
-   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-   "discuss": "https://news.ycombinator.com/item?id=51086611"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 772,
+   "points": 1003,
    "title": "Check if Claude Desktop's hidden device check ran on your computer",
    "source": "Hacker News",
    "url": "https://github.com/LayoutXML/Umber-Finch-check",
@@ -189,16 +162,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 449,
-   "title": "Fraude – Anthropic Wall of Shame",
-   "source": "Hacker News",
-   "url": "https://edison-land.github.io/fraude/?lang=en",
-   "discuss": "https://news.ycombinator.com/item?id=51093899"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 125,
+   "points": 779,
    "title": "Removing a fraud prevention test from Claude",
    "source": "Hacker News",
    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
@@ -207,7 +171,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 85,
+   "points": 419,
+   "title": "OpenRouter for Uncensored Models",
+   "source": "Hacker News",
+   "url": "https://openuncensored.com",
+   "discuss": "https://news.ycombinator.com/item?id=51097527"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 162,
    "title": "Lockfree Programming: A Mental Model",
    "source": "Hacker News",
    "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
@@ -216,20 +189,20 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 78,
-   "title": "Show HN: Stem Fission, a new music source separation model",
+   "points": 70,
+   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
    "source": "Hacker News",
-   "url": "https://github.com/facebookresearch/stem-fission",
-   "discuss": "https://news.ycombinator.com/item?id=51094636"
+   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "discuss": "https://news.ycombinator.com/item?id=51102198"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 29,
-   "title": "OpenRouter for Uncensored Models",
+   "points": 45,
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
    "source": "Hacker News",
-   "url": "https://openuncensored.com",
-   "discuss": "https://news.ycombinator.com/item?id=51097527"
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "discuss": "https://news.ycombinator.com/item?id=51101985"
   },
   {
    "kind": "news",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:20:33Z",
+ "generated_at": "2026-12-29T20:14:18Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,48 +8,18 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-  "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+  "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+  "url": "https://osano.ai/words/anthropic-is-evil",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51102198",
-  "points": 70,
-  "comments": 26,
-  "published": "2026-12-29T11:37:46Z",
-  "since": "2026-12-29T12:20:33Z"
+  "discuss": "https://news.ycombinator.com/item?id=51107845",
+  "points": 238,
+  "comments": 104,
+  "published": "2026-12-29T18:35:08Z",
+  "since": "2026-12-29T20:14:18Z"
  },
- "voice": {
-  "kind": "voice",
-  "tag": "VOICE",
-  "person": "Satya Nadella",
-  "title": "Microsoft's Satya Nadella warns AI era could mirror the Renaissance: Genius amid plagues and bloody wars",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSDkzOF9QenV2N1lTY1hzS3ZqOEFBLTRVVndMWTViRzIyeldQMVlIVXdvUkJXRVphMVY5T29Ja3A2TXlFbWM1QU5RRDZVTDZrUEdKZDJiU3lXNjZaUHlpRnpaTzBlRzktaFlhYmtEamxYUEltLW1xM2c1Y3NLdW9fbTdId0VrNmlwb0l3UzhSUXRvRGpLWnJmNVpRSnF1VHpJVVhtODlmSEpLcllkelpVLW45TXhzVW1SZ3lheXlGYlA1MXc?oc=5",
-  "source": "Fortune",
-  "published": "2026-12-28T16:11:00Z",
-  "since": "2026-12-28T21:35:39Z"
- },
- "voices": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Satya Nadella",
-   "title": "Microsoft's Satya Nadella warns AI era could mirror the Renaissance: Genius amid plagues and bloody wars",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSDkzOF9QenV2N1lTY1hzS3ZqOEFBLTRVVndMWTViRzIyeldQMVlIVXdvUkJXRVphMVY5T29Ja3A2TXlFbWM1QU5RRDZVTDZrUEdKZDJiU3lXNjZaUHlpRnpaTzBlRzktaFlhYmtEamxYUEltLW1xM2c1Y3NLdW9fbTdId0VrNmlwb0l3UzhSUXRvRGpLWnJmNVpRSnF1VHpJVVhtODlmSEpLcllkelpVLW45TXhzVW1SZ3lheXlGYlA1MXc?oc=5",
-   "source": "Fortune",
-   "published": "2026-12-28T16:11:00Z",
-   "since": "2026-12-28T21:35:39Z"
-  }
- ],
+ "voice": null,
+ "voices": [],
  "items": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Satya Nadella",
-   "title": "Microsoft's Satya Nadella warns AI era could mirror the Renaissance: Genius amid plagues and bloody wars",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSDkzOF9QenV2N1lTY1hzS3ZqOEFBLTRVVndMWTViRzIyeldQMVlIVXdvUkJXRVphMVY5T29Ja3A2TXlFbWM1QU5RRDZVTDZrUEdKZDJiU3lXNjZaUHlpRnpaTzBlRzktaFlhYmtEamxYUEltLW1xM2c1Y3NLdW9fbTdId0VrNmlwb0l3UzhSUXRvRGpLWnJmNVpRSnF1VHpJVVhtODlmSEpLcllkelpVLW45TXhzVW1SZ3lheXlGYlA1MXc?oc=5",
-   "source": "Fortune",
-   "published": "2026-12-28T16:11:00Z",
-   "since": "2026-12-28T21:35:39Z"
-  },
   {
    "kind": "repo",
    "title": "zeeekh35k/deepseek-pojia",
@@ -63,7 +33,7 @@
   {
    "kind": "repo",
    "title": "sherwinvishesh/bungee",
-   "stars": 699,
+   "stars": 707,
    "note": "TypeScript · new this week",
    "url": "https://github.com/sherwinvishesh/bungee",
    "source": "GitHub",
@@ -73,7 +43,7 @@
   {
    "kind": "repo",
    "title": "hawerjamon/gpt-pojia",
-   "stars": 584,
+   "stars": 582,
    "note": "Python · new this week",
    "url": "https://github.com/hawerjamon/gpt-pojia",
    "source": "GitHub",
@@ -82,18 +52,8 @@
   },
   {
    "kind": "repo",
-   "title": "bharinosha/deepseek-harness-pojia",
-   "stars": 353,
-   "note": "Python · new this week",
-   "url": "https://github.com/bharinosha/deepseek-harness-pojia",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "alesha-pro/Tundra",
-   "stars": 348,
+   "stars": 378,
    "note": "C++ · new this week",
    "url": "https://github.com/alesha-pro/Tundra",
    "source": "GitHub",
@@ -102,8 +62,18 @@
   },
   {
    "kind": "repo",
+   "title": "bharinosha/deepseek-harness-pojia",
+   "stars": 351,
+   "note": "Python · new this week",
+   "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "khang99kl/antigravity-pojia",
-   "stars": 315,
+   "stars": 313,
    "note": "Python · new this week",
    "url": "https://github.com/khang99kl/antigravity-pojia",
    "source": "GitHub",
@@ -113,7 +83,7 @@
   {
    "kind": "repo",
    "title": "fursonek/smooth",
-   "stars": 11449,
+   "stars": 11901,
    "note": "Rust · new this week",
    "url": "https://github.com/fursonek/smooth",
    "source": "GitHub",
@@ -123,7 +93,7 @@
   {
    "kind": "repo",
    "title": "yetone/alma",
-   "stars": 7940,
+   "stars": 8024,
    "note": "Go · new this week",
    "url": "https://github.com/yetone/alma",
    "source": "GitHub",
@@ -133,7 +103,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/bloodshot",
-   "stars": 6436,
+   "stars": 6749,
    "note": "C · new this week",
    "url": "https://github.com/anomalyco/bloodshot",
    "source": "GitHub",
@@ -143,7 +113,7 @@
   {
    "kind": "repo",
    "title": "context-dot-dev/blood-browser",
-   "stars": 4615,
+   "stars": 4862,
    "note": "JavaScript · new this week",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "source": "GitHub",
@@ -153,43 +123,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1003,
-   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "points": 750,
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
    "source": "Hacker News",
-   "url": "https://github.com/LayoutXML/Umber-Finch-check",
-   "discuss": "https://news.ycombinator.com/item?id=51093851"
+   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+   "discuss": "https://news.ycombinator.com/item?id=51104148"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 779,
-   "title": "Removing a fraud prevention test from Claude",
-   "source": "Hacker News",
-   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-   "discuss": "https://news.ycombinator.com/item?id=51097445"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 419,
-   "title": "OpenRouter for Uncensored Models",
-   "source": "Hacker News",
-   "url": "https://openuncensored.com",
-   "discuss": "https://news.ycombinator.com/item?id=51097527"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 162,
-   "title": "Lockfree Programming: A Mental Model",
-   "source": "Hacker News",
-   "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-   "discuss": "https://news.ycombinator.com/item?id=51069475"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 70,
+   "points": 621,
    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
    "source": "Hacker News",
    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
@@ -198,11 +141,70 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 45,
+   "points": 566,
    "title": "Anthropic removes Claude feature that silently scanned your devices",
    "source": "Hacker News",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
    "discuss": "https://news.ycombinator.com/item?id=51101985"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 314,
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "source": "Hacker News",
+   "url": "https://github.com/simeronAI/marlin",
+   "discuss": "https://news.ycombinator.com/item?id=51105330"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 238,
+   "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+   "source": "Hacker News",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "discuss": "https://news.ycombinator.com/item?id=51107845"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 181,
+   "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+   "source": "Hacker News",
+   "url": "https://kantiai.com/",
+   "discuss": "https://news.ycombinator.com/item?id=51104266"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 154,
+   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+   "source": "Hacker News",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+   "discuss": "https://news.ycombinator.com/item?id=51104907"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 154,
+   "title": "Building language models from scratch [video]",
+   "source": "Hacker News",
+   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+   "discuss": "https://news.ycombinator.com/item?id=51106023"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
   },
   {
    "kind": "news",
@@ -217,20 +219,6 @@
    "title": "Can a word-guessing game keep AI under control?",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
   },
   {
    "kind": "news",

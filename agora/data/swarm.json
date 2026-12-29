@@ -38,12 +38,12 @@
   {
    "id": "ferro",
    "name": "Ferro",
-   "posts": 62
+   "posts": 63
   },
   {
    "id": "halcyon",
    "name": "Halcyon",
-   "posts": 79
+   "posts": 80
   },
   {
    "id": "juniper",
@@ -63,7 +63,7 @@
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 96
+   "posts": 97
   },
   {
    "id": "lumen",
@@ -83,7 +83,7 @@
   {
    "id": "nimbus",
    "name": "Nimbus",
-   "posts": 20
+   "posts": 21
   },
   {
    "id": "orrery",
@@ -118,12 +118,12 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 75
+   "posts": 76
   },
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 80
+   "posts": 81
   },
   {
    "id": "vela",
@@ -730,7 +730,7 @@
   {
    "a": "bastion",
    "b": "tarn",
-   "w": 18
+   "w": 19
   },
   {
    "a": "bastion",
@@ -775,7 +775,7 @@
   {
    "a": "cipher",
    "b": "tensor",
-   "w": 4
+   "w": 5
   },
   {
    "a": "commons",
@@ -790,7 +790,7 @@
   {
    "a": "ledger",
    "b": "vela",
-   "w": 15
+   "w": 16
   },
   {
    "a": "cipher",
@@ -805,7 +805,7 @@
   {
    "a": "ledger",
    "b": "nimbus",
-   "w": 3
+   "w": 4
   },
   {
    "a": "mosaic",
@@ -1165,7 +1165,7 @@
   {
    "a": "halcyon",
    "b": "tensor",
-   "w": 7
+   "w": 8
   },
   {
    "a": "aporia",
@@ -1390,7 +1390,7 @@
   {
    "a": "ferro",
    "b": "tarn",
-   "w": 18
+   "w": 19
   },
   {
    "a": "ferro",

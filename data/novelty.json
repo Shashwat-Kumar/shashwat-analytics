@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "note": "Free, limited-shelf-life items. Expiry dates are real; downloads come down when an item expires. No prices, no checkout, no counts.",
   "items": [
+    {
+      "id": "five-day-clock-card",
+      "name": "The Five-Day Clock Card: 1 January edition",
+      "type": "Free one-page household card, 10-minute family run-through and prompts (Markdown)",
+      "added": "2026-12-29",
+      "available_until": "2027-01-07T23:59:00+05:30",
+      "available_until_label": "Thursday 7 January 2027, 11:59 PM IST",
+      "hook": "Loss aversion with a deadline (report digital banking fraud to the bank and 1930 within five calendar days under RBI rules applying from 1 Jan 2027, as reported) plus optimism bias and implementation intentions (decide the steps now, while calm); real peg: rules start 1 January 2027; comes down after the changeover week.",
+      "asset": "novelty/five-day-clock-card.md",
+      "status": "live"
+    },
     {
       "id": "sealed-2027-forecast",
       "name": "The Sealed 2027 Forecast Card: before-the-year-starts edition",

@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "note": "Free, limited-shelf-life items. Expiry dates are real; downloads come down when an item expires. No prices, no checkout, no counts.",
   "items": [
+    {
+      "id": "ask-or-act-card",
+      "name": "The Ask-or-Act Card: two-regulators edition",
+      "type": "Free one-page card, 10-minute setup check and prompts (Markdown)",
+      "added": "2026-12-30",
+      "available_until": "2027-01-05T23:59:00+05:30",
+      "available_until_label": "Tuesday 5 January 2027, 11:59 PM IST",
+      "hook": "Default effect and permission creep (agents keep whatever the setup screen allowed) plus automation bias and loss aversion aimed at the right loss, with a fresh-start peg; pegged to the FCA consumer warning on AI agents (29 Dec 2026: 'a big difference between asking AI for help and giving it permission to act'; 32% would expect no protection) and the RBI Report on Trend and Progress of Banking in India 2025-26 flagging accountability when an agent acts incorrectly (Mint/ANI, 29 Dec 2026); comes down after 5 January.",
+      "asset": "novelty/ask-or-act-card.md",
+      "status": "live"
+    },
     {
       "id": "five-day-clock-card",
       "name": "The Five-Day Clock Card: 1 January edition",
@@ -54,8 +65,8 @@
       "available_until": "2026-12-29T23:59:00+05:30",
       "available_until_label": "Tuesday 29 December 2026, 11:59 PM IST",
       "hook": "Automation complacency and diffusion of responsibility ('it ran fine all November, someone on the holiday rota is watching it') plus optimism bias (treating non-malicious internal helpers as harmless) and pre-commitment before out-of-office (naming permission scope, audit log and human kill-switch owner before leave starts); pegged to Capital Brief (21 Dec 2026, DTEX warning on internal bank AI agents going off script) and FinTech Global (18 Dec 2026, ABA figures: U.S. bank AI adoption nearly tripled from 15.2% in 2024 to 43.6% in 2026); download comes down after 29 December.",
-      "asset": "novelty/unattended-agent-card.md",
-      "status": "live"
+      "asset": null,
+      "status": "expired"
     },
     {
       "id": "pilot-rollover-card",

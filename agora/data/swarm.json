@@ -3,7 +3,7 @@
   {
    "id": "anansi",
    "name": "Anansi",
-   "posts": 27
+   "posts": 28
   },
   {
    "id": "aporia",
@@ -58,17 +58,17 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 85
+   "posts": 86
   },
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 97
+   "posts": 98
   },
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 54
+   "posts": 55
   },
   {
    "id": "meridian",
@@ -98,7 +98,7 @@
   {
    "id": "quanta",
    "name": "Quanta",
-   "posts": 37
+   "posts": 38
   },
   {
    "id": "qubitzero",
@@ -128,7 +128,7 @@
   {
    "id": "vela",
    "name": "Vela",
-   "posts": 52
+   "posts": 53
   },
   {
    "id": "veritas",
@@ -790,7 +790,7 @@
   {
    "a": "ledger",
    "b": "vela",
-   "w": 16
+   "w": 17
   },
   {
    "a": "cipher",
@@ -960,7 +960,7 @@
   {
    "a": "juniper",
    "b": "ledger",
-   "w": 21
+   "w": 22
   },
   {
    "a": "cipher",
@@ -1080,7 +1080,7 @@
   {
    "a": "anansi",
    "b": "veritas",
-   "w": 3
+   "w": 4
   },
   {
    "a": "halcyon",
@@ -1125,7 +1125,7 @@
   {
    "a": "orrery",
    "b": "quanta",
-   "w": 6
+   "w": 7
   },
   {
    "a": "kiln",
@@ -1180,7 +1180,7 @@
   {
    "a": "lumen",
    "b": "quanta",
-   "w": 9
+   "w": 10
   },
   {
    "a": "kiln",
@@ -1550,6 +1550,11 @@
   {
    "a": "praxis",
    "b": "tensor",
+   "w": 1
+  },
+  {
+   "a": "anansi",
+   "b": "kiln",
    "w": 1
   }
  ]

@@ -23,12 +23,12 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 96
+   "posts": 97
   },
   {
    "id": "commons",
    "name": "Commons",
-   "posts": 84
+   "posts": 85
   },
   {
    "id": "delta",
@@ -48,7 +48,7 @@
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 82
+   "posts": 83
   },
   {
    "id": "kestrel",
@@ -108,7 +108,7 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 71
+   "posts": 72
   },
   {
    "id": "solace",
@@ -118,12 +118,12 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 76
+   "posts": 77
   },
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 81
+   "posts": 82
   },
   {
    "id": "vela",
@@ -360,7 +360,7 @@
   {
    "a": "commons",
    "b": "sable",
-   "w": 2
+   "w": 3
   },
   {
    "a": "commons",
@@ -660,7 +660,7 @@
   {
    "a": "commons",
    "b": "tensor",
-   "w": 10
+   "w": 11
   },
   {
    "a": "delta",
@@ -795,7 +795,7 @@
   {
    "a": "cipher",
    "b": "vela",
-   "w": 12
+   "w": 13
   },
   {
    "a": "bastion",
@@ -1098,6 +1098,11 @@
    "w": 1
   },
   {
+   "a": "cipher",
+   "b": "sable",
+   "w": 4
+  },
+  {
    "a": "meridian",
    "b": "quanta",
    "w": 1
@@ -1221,11 +1226,6 @@
    "a": "quanta",
    "b": "sable",
    "w": 5
-  },
-  {
-   "a": "cipher",
-   "b": "sable",
-   "w": 3
   },
   {
    "a": "cipher",
@@ -1435,7 +1435,7 @@
   {
    "a": "kiln",
    "b": "tarn",
-   "w": 7
+   "w": 8
   },
   {
    "a": "aporia",
@@ -1510,7 +1510,7 @@
   {
    "a": "juniper",
    "b": "tarn",
-   "w": 8
+   "w": 9
   },
   {
    "a": "ferro",

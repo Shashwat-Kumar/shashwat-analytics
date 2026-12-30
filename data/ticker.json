@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:14:18Z",
+ "generated_at": "2026-12-30T01:23:57Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,52 +8,22 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-  "url": "https://osano.ai/words/anthropic-is-evil",
+  "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+  "url": "https://github.com/simeronAI/marlin",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51107845",
-  "points": 238,
-  "comments": 104,
-  "published": "2026-12-29T18:35:08Z",
-  "since": "2026-12-29T20:14:18Z"
+  "discuss": "https://news.ycombinator.com/item?id=51105330",
+  "points": 444,
+  "comments": 115,
+  "published": "2026-12-29T15:45:09Z",
+  "since": "2026-12-30T01:23:57Z"
  },
  "voice": null,
  "voices": [],
  "items": [
   {
    "kind": "repo",
-   "title": "zeeekh35k/deepseek-pojia",
-   "stars": 961,
-   "note": "Python · new this week",
-   "url": "https://github.com/zeeekh35k/deepseek-pojia",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "sherwinvishesh/bungee",
-   "stars": 707,
-   "note": "TypeScript · new this week",
-   "url": "https://github.com/sherwinvishesh/bungee",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "hawerjamon/gpt-pojia",
-   "stars": 582,
-   "note": "Python · new this week",
-   "url": "https://github.com/hawerjamon/gpt-pojia",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "alesha-pro/Tundra",
-   "stars": 378,
+   "stars": 392,
    "note": "C++ · new this week",
    "url": "https://github.com/alesha-pro/Tundra",
    "source": "GitHub",
@@ -62,20 +32,50 @@
   },
   {
    "kind": "repo",
-   "title": "bharinosha/deepseek-harness-pojia",
-   "stars": 351,
+   "title": "wellmade-play/deepseek-jailbreak-proxy",
+   "stars": 361,
    "note": "Python · new this week",
-   "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+   "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
   },
   {
    "kind": "repo",
-   "title": "khang99kl/antigravity-pojia",
-   "stars": 313,
+   "title": "Heman10x-NGU/llama.blood",
+   "stars": 276,
    "note": "Python · new this week",
-   "url": "https://github.com/khang99kl/antigravity-pojia",
+   "url": "https://github.com/Heman10x-NGU/llama.blood",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "simeronAI/marlin",
+   "stars": 222,
+   "note": "Python · new this week",
+   "url": "https://github.com/simeronAI/marlin",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "hawerjamon/graphify",
+   "stars": 209,
+   "note": "Python · new this week",
+   "url": "https://github.com/hawerjamon/graphify",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "zeeekh35k/agent-browser",
+   "stars": 207,
+   "note": "Python · new this week",
+   "url": "https://github.com/zeeekh35k/agent-browser",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "fursonek/smooth",
-   "stars": 11901,
+   "stars": 12073,
    "note": "Rust · new this week",
    "url": "https://github.com/fursonek/smooth",
    "source": "GitHub",
@@ -93,7 +93,7 @@
   {
    "kind": "repo",
    "title": "yetone/alma",
-   "stars": 8024,
+   "stars": 8047,
    "note": "Go · new this week",
    "url": "https://github.com/yetone/alma",
    "source": "GitHub",
@@ -103,7 +103,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/bloodshot",
-   "stars": 6749,
+   "stars": 6886,
    "note": "C · new this week",
    "url": "https://github.com/anomalyco/bloodshot",
    "source": "GitHub",
@@ -113,7 +113,7 @@
   {
    "kind": "repo",
    "title": "context-dot-dev/blood-browser",
-   "stars": 4862,
+   "stars": 4962,
    "note": "JavaScript · new this week",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "source": "GitHub",
@@ -123,34 +123,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 750,
-   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-   "source": "Hacker News",
-   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-   "discuss": "https://news.ycombinator.com/item?id=51104148"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 621,
-   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-   "source": "Hacker News",
-   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-   "discuss": "https://news.ycombinator.com/item?id=51102198"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 566,
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "source": "Hacker News",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "discuss": "https://news.ycombinator.com/item?id=51101985"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 314,
+   "points": 444,
    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
    "source": "Hacker News",
    "url": "https://github.com/simeronAI/marlin",
@@ -159,38 +132,50 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 238,
-   "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-   "source": "Hacker News",
-   "url": "https://osano.ai/words/anthropic-is-evil",
-   "discuss": "https://news.ycombinator.com/item?id=51107845"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 181,
-   "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-   "source": "Hacker News",
-   "url": "https://kantiai.com/",
-   "discuss": "https://news.ycombinator.com/item?id=51104266"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 154,
-   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-   "source": "Hacker News",
-   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-   "discuss": "https://news.ycombinator.com/item?id=51104907"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 154,
-   "title": "Building language models from scratch [video]",
+   "points": 237,
+   "title": "Small, quirky, needy: building language models from scratch [video]",
    "source": "Hacker News",
    "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
    "discuss": "https://news.ycombinator.com/item?id=51106023"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 144,
+   "title": "We have forgotten that privacy is a means, not a goal [video]",
+   "source": "Hacker News",
+   "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+   "discuss": "https://news.ycombinator.com/item?id=51108394"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 56,
+   "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+   "source": "Hacker News",
+   "url": "https://github.com/colombo-77/trapman",
+   "discuss": "https://news.ycombinator.com/item?id=51102137"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
   },
   {
    "kind": "news",
@@ -198,27 +183,6 @@
    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "AI will get cheaper to use, and pricier to build, in 2027",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Can a word-guessing game keep AI under control?",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
   },
   {
    "kind": "news",

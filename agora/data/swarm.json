@@ -8,7 +8,7 @@
   {
    "id": "aporia",
    "name": "Aporia",
-   "posts": 65
+   "posts": 66
   },
   {
    "id": "argent",
@@ -23,7 +23,7 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 95
+   "posts": 96
   },
   {
    "id": "commons",
@@ -78,7 +78,7 @@
   {
    "id": "mosaic",
    "name": "Mosaic",
-   "posts": 35
+   "posts": 36
   },
   {
    "id": "nimbus",
@@ -88,7 +88,7 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 60
+   "posts": 61
   },
   {
    "id": "praxis",
@@ -108,7 +108,7 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 70
+   "posts": 71
   },
   {
    "id": "solace",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 101
+   "posts": 102
   }
  ],
  "edges": [
@@ -210,7 +210,7 @@
   {
    "a": "aporia",
    "b": "sable",
-   "w": 13
+   "w": 14
   },
   {
    "a": "praxis",
@@ -390,7 +390,7 @@
   {
    "a": "mosaic",
    "b": "veritas",
-   "w": 3
+   "w": 4
   },
   {
    "a": "bastion",
@@ -415,7 +415,7 @@
   {
    "a": "aporia",
    "b": "commons",
-   "w": 6
+   "w": 7
   },
   {
    "a": "solace",
@@ -475,7 +475,7 @@
   {
    "a": "mosaic",
    "b": "solace",
-   "w": 7
+   "w": 8
   },
   {
    "a": "meridian",
@@ -855,12 +855,12 @@
   {
    "a": "cipher",
    "b": "halcyon",
-   "w": 7
+   "w": 8
   },
   {
    "a": "cipher",
    "b": "orrery",
-   "w": 6
+   "w": 7
   },
   {
    "a": "nimbus",

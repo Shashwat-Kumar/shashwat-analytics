@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T08:34:13Z",
+ "generated_at": "2026-12-30T16:29:14Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,8 +12,8 @@
   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=51114459",
-  "points": 327,
-  "comments": 156,
+  "points": 1044,
+  "comments": 457,
   "published": "2026-12-30T04:39:27Z",
   "since": "2026-12-30T08:34:13Z"
  },
@@ -53,7 +53,7 @@
   {
    "kind": "repo",
    "title": "wellmade-play/deepseek-jailbreak-proxy",
-   "stars": 431,
+   "stars": 469,
    "note": "Python · new this week",
    "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
    "source": "GitHub",
@@ -63,7 +63,7 @@
   {
    "kind": "repo",
    "title": "alesha-pro/Tundra",
-   "stars": 414,
+   "stars": 439,
    "note": "C++ · new this week",
    "url": "https://github.com/alesha-pro/Tundra",
    "source": "GitHub",
@@ -73,7 +73,7 @@
   {
    "kind": "repo",
    "title": "simeronAI/marlin",
-   "stars": 293,
+   "stars": 366,
    "note": "Python · new this week",
    "url": "https://github.com/simeronAI/marlin",
    "source": "GitHub",
@@ -83,7 +83,7 @@
   {
    "kind": "repo",
    "title": "Heman10x-NGU/llama.blood",
-   "stars": 283,
+   "stars": 286,
    "note": "Python · new this week",
    "url": "https://github.com/Heman10x-NGU/llama.blood",
    "source": "GitHub",
@@ -113,7 +113,7 @@
   {
    "kind": "repo",
    "title": "fursonek/smooth",
-   "stars": 12531,
+   "stars": 12965,
    "note": "Rust · new this week",
    "url": "https://github.com/fursonek/smooth",
    "source": "GitHub",
@@ -123,7 +123,7 @@
   {
    "kind": "repo",
    "title": "yetone/alma",
-   "stars": 8163,
+   "stars": 8240,
    "note": "Go · new this week",
    "url": "https://github.com/yetone/alma",
    "source": "GitHub",
@@ -133,7 +133,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/bloodshot",
-   "stars": 7170,
+   "stars": 7457,
    "note": "C · new this week",
    "url": "https://github.com/anomalyco/bloodshot",
    "source": "GitHub",
@@ -143,7 +143,7 @@
   {
    "kind": "repo",
    "title": "context-dot-dev/blood-browser",
-   "stars": 5143,
+   "stars": 5353,
    "note": "JavaScript · new this week",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "source": "GitHub",
@@ -153,16 +153,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 511,
-   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "source": "Hacker News",
-   "url": "https://github.com/simeronAI/marlin",
-   "discuss": "https://news.ycombinator.com/item?id=51105330"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 327,
+   "points": 1044,
    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
    "source": "Hacker News",
    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
@@ -171,16 +162,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 267,
-   "title": "Small, quirky, needy: building language models from scratch [video]",
+   "points": 573,
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
    "source": "Hacker News",
-   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-   "discuss": "https://news.ycombinator.com/item?id=51106023"
+   "url": "https://github.com/simeronAI/marlin",
+   "discuss": "https://news.ycombinator.com/item?id=51105330"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 207,
+   "points": 254,
    "title": "We have forgotten that privacy is a means, not a goal [video]",
    "source": "Hacker News",
    "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
@@ -189,16 +180,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 108,
-   "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-   "source": "Hacker News",
-   "url": "https://github.com/colombo-77/trapman",
-   "discuss": "https://news.ycombinator.com/item?id=51102137"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 63,
+   "points": 227,
    "title": "Beating Neural Nets with Code",
    "source": "Hacker News",
    "url": "https://trinkle23897.github.io/beating-neural-nets/",
@@ -207,11 +189,18 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 27,
-   "title": "An image diffusion model inside a font",
+   "points": 10,
+   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
    "source": "Hacker News",
-   "url": "https://glyphs.maxbridgland.com/",
-   "discuss": "https://news.ycombinator.com/item?id=51099688"
+   "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+   "discuss": "https://news.ycombinator.com/item?id=51120164"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
   },
   {
    "kind": "news",
@@ -233,13 +222,6 @@
    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
   },
   {
    "kind": "news",

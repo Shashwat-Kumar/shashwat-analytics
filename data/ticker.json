@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T01:23:57Z",
+ "generated_at": "2026-12-30T08:34:13Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,32 +8,52 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-  "url": "https://github.com/simeronAI/marlin",
+  "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+  "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51105330",
-  "points": 444,
-  "comments": 115,
-  "published": "2026-12-29T15:45:09Z",
-  "since": "2026-12-30T01:23:57Z"
+  "discuss": "https://news.ycombinator.com/item?id=51114459",
+  "points": 327,
+  "comments": 156,
+  "published": "2026-12-30T04:39:27Z",
+  "since": "2026-12-30T08:34:13Z"
  },
- "voice": null,
- "voices": [],
+ "voice": {
+  "kind": "voice",
+  "tag": "VOICE",
+  "person": "Mustafa Suleyman",
+  "title": "‘Deeply shaken’: Microsoft AI chief Mustafa Suleyman says AI will outsmart any human by end of 2027",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQLW5vSzhiazVHMGliMVdNVW1IZzE3dXVOeDVhcnQza1dKbXVhTGtuOHRyeldlRHJiNERSaDZaOU5OUlVwenA2RGVrTmtzb0U4SFVQRmlCeGpEd1Y4SnVJdWRBMWgzcUdCUEEtTXJfbWh1NllsY1N5aHlEcnptVjhUaEcteVRhQnV3Y2lTTWFKTEtRbFlUQzRReU5tLVQyWUVzQkFhbnNSNmRiYkZDWTB5akdmOTl2TXF5Tll4Wml2U3Y2bEt6el9zb2ROS0x1V1lOcTBNQkx3MkZybHpseUF5QlBHV3pWMjFBUkRvTjVaWU1wM1ZpX3R5N3dn0gH_AUFVX3lxTE5JR2ZTSm1JblJPT2h2SHhqOUU3RE04UHJsaHpZSVNXNDZsVERTMlBvNEhnNG91elVkT3I4bFNsWHZqMUZBNERieE80Z0JPdE8wZzFqVmcyNmQtV2F3TmRLZGtWbnQwbEdOWkZPQUVNS2RaLTI5LW0tcmhTSjl2X3JvTGg0WXBNNFZ1RW54TWVoM0o3UmxGZVBSZ1pyTDdYd1NwdHUtcFVpeXBLaElSeVF1QXZ2VE52aFBEUjJvMmlEUXJKMjBOUkx6MGIyRDdKUWlwQ19uX0gwRktGczRuRGE3S2R6dWRQUDhGQjJ4NERCaS1tcTcwcWw4akVSS0Z0cw?oc=5",
+  "source": "The Economic Times",
+  "published": "2026-12-30T06:40:52Z",
+  "since": "2026-12-30T08:34:13Z"
+ },
+ "voices": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Mustafa Suleyman",
+   "title": "‘Deeply shaken’: Microsoft AI chief Mustafa Suleyman says AI will outsmart any human by end of 2027",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQLW5vSzhiazVHMGliMVdNVW1IZzE3dXVOeDVhcnQza1dKbXVhTGtuOHRyeldlRHJiNERSaDZaOU5OUlVwenA2RGVrTmtzb0U4SFVQRmlCeGpEd1Y4SnVJdWRBMWgzcUdCUEEtTXJfbWh1NllsY1N5aHlEcnptVjhUaEcteVRhQnV3Y2lTTWFKTEtRbFlUQzRReU5tLVQyWUVzQkFhbnNSNmRiYkZDWTB5akdmOTl2TXF5Tll4Wml2U3Y2bEt6el9zb2ROS0x1V1lOcTBNQkx3MkZybHpseUF5QlBHV3pWMjFBUkRvTjVaWU1wM1ZpX3R5N3dn0gH_AUFVX3lxTE5JR2ZTSm1JblJPT2h2SHhqOUU3RE04UHJsaHpZSVNXNDZsVERTMlBvNEhnNG91elVkT3I4bFNsWHZqMUZBNERieE80Z0JPdE8wZzFqVmcyNmQtV2F3TmRLZGtWbnQwbEdOWkZPQUVNS2RaLTI5LW0tcmhTSjl2X3JvTGg0WXBNNFZ1RW54TWVoM0o3UmxGZVBSZ1pyTDdYd1NwdHUtcFVpeXBLaElSeVF1QXZ2VE52aFBEUjJvMmlEUXJKMjBOUkx6MGIyRDdKUWlwQ19uX0gwRktGczRuRGE3S2R6dWRQUDhGQjJ4NERCaS1tcTcwcWw4akVSS0Z0cw?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-30T06:40:52Z",
+   "since": "2026-12-30T08:34:13Z"
+  }
+ ],
  "items": [
   {
-   "kind": "repo",
-   "title": "alesha-pro/Tundra",
-   "stars": 392,
-   "note": "C++ · new this week",
-   "url": "https://github.com/alesha-pro/Tundra",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Mustafa Suleyman",
+   "title": "‘Deeply shaken’: Microsoft AI chief Mustafa Suleyman says AI will outsmart any human by end of 2027",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQLW5vSzhiazVHMGliMVdNVW1IZzE3dXVOeDVhcnQza1dKbXVhTGtuOHRyeldlRHJiNERSaDZaOU5OUlVwenA2RGVrTmtzb0U4SFVQRmlCeGpEd1Y4SnVJdWRBMWgzcUdCUEEtTXJfbWh1NllsY1N5aHlEcnptVjhUaEcteVRhQnV3Y2lTTWFKTEtRbFlUQzRReU5tLVQyWUVzQkFhbnNSNmRiYkZDWTB5akdmOTl2TXF5Tll4Wml2U3Y2bEt6el9zb2ROS0x1V1lOcTBNQkx3MkZybHpseUF5QlBHV3pWMjFBUkRvTjVaWU1wM1ZpX3R5N3dn0gH_AUFVX3lxTE5JR2ZTSm1JblJPT2h2SHhqOUU3RE04UHJsaHpZSVNXNDZsVERTMlBvNEhnNG91elVkT3I4bFNsWHZqMUZBNERieE80Z0JPdE8wZzFqVmcyNmQtV2F3TmRLZGtWbnQwbEdOWkZPQUVNS2RaLTI5LW0tcmhTSjl2X3JvTGg0WXBNNFZ1RW54TWVoM0o3UmxGZVBSZ1pyTDdYd1NwdHUtcFVpeXBLaElSeVF1QXZ2VE52aFBEUjJvMmlEUXJKMjBOUkx6MGIyRDdKUWlwQ19uX0gwRktGczRuRGE3S2R6dWRQUDhGQjJ4NERCaS1tcTcwcWw4akVSS0Z0cw?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-30T06:40:52Z",
+   "since": "2026-12-30T08:34:13Z"
   },
   {
    "kind": "repo",
    "title": "wellmade-play/deepseek-jailbreak-proxy",
-   "stars": 361,
+   "stars": 431,
    "note": "Python · new this week",
    "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
    "source": "GitHub",
@@ -42,10 +62,10 @@
   },
   {
    "kind": "repo",
-   "title": "Heman10x-NGU/llama.blood",
-   "stars": 276,
-   "note": "Python · new this week",
-   "url": "https://github.com/Heman10x-NGU/llama.blood",
+   "title": "alesha-pro/Tundra",
+   "stars": 414,
+   "note": "C++ · new this week",
+   "url": "https://github.com/alesha-pro/Tundra",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -53,7 +73,7 @@
   {
    "kind": "repo",
    "title": "simeronAI/marlin",
-   "stars": 222,
+   "stars": 293,
    "note": "Python · new this week",
    "url": "https://github.com/simeronAI/marlin",
    "source": "GitHub",
@@ -62,8 +82,18 @@
   },
   {
    "kind": "repo",
+   "title": "Heman10x-NGU/llama.blood",
+   "stars": 283,
+   "note": "Python · new this week",
+   "url": "https://github.com/Heman10x-NGU/llama.blood",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "hawerjamon/graphify",
-   "stars": 209,
+   "stars": 208,
    "note": "Python · new this week",
    "url": "https://github.com/hawerjamon/graphify",
    "source": "GitHub",
@@ -72,10 +102,10 @@
   },
   {
    "kind": "repo",
-   "title": "zeeekh35k/agent-browser",
-   "stars": 207,
+   "title": "yyexee/pyrit",
+   "stars": 206,
    "note": "Python · new this week",
-   "url": "https://github.com/zeeekh35k/agent-browser",
+   "url": "https://github.com/yyexee/pyrit",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -83,7 +113,7 @@
   {
    "kind": "repo",
    "title": "fursonek/smooth",
-   "stars": 12073,
+   "stars": 12531,
    "note": "Rust · new this week",
    "url": "https://github.com/fursonek/smooth",
    "source": "GitHub",
@@ -93,7 +123,7 @@
   {
    "kind": "repo",
    "title": "yetone/alma",
-   "stars": 8047,
+   "stars": 8163,
    "note": "Go · new this week",
    "url": "https://github.com/yetone/alma",
    "source": "GitHub",
@@ -103,7 +133,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/bloodshot",
-   "stars": 6886,
+   "stars": 7170,
    "note": "C · new this week",
    "url": "https://github.com/anomalyco/bloodshot",
    "source": "GitHub",
@@ -113,7 +143,7 @@
   {
    "kind": "repo",
    "title": "context-dot-dev/blood-browser",
-   "stars": 4962,
+   "stars": 5143,
    "note": "JavaScript · new this week",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "source": "GitHub",
@@ -123,7 +153,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 444,
+   "points": 511,
    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
    "source": "Hacker News",
    "url": "https://github.com/simeronAI/marlin",
@@ -132,7 +162,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 237,
+   "points": 327,
+   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "source": "Hacker News",
+   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+   "discuss": "https://news.ycombinator.com/item?id=51114459"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 267,
    "title": "Small, quirky, needy: building language models from scratch [video]",
    "source": "Hacker News",
    "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
@@ -141,7 +180,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 144,
+   "points": 207,
    "title": "We have forgotten that privacy is a means, not a goal [video]",
    "source": "Hacker News",
    "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
@@ -150,11 +189,29 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 56,
+   "points": 108,
    "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
    "source": "Hacker News",
    "url": "https://github.com/colombo-77/trapman",
    "discuss": "https://news.ycombinator.com/item?id=51102137"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 63,
+   "title": "Beating Neural Nets with Code",
+   "source": "Hacker News",
+   "url": "https://trinkle23897.github.io/beating-neural-nets/",
+   "discuss": "https://news.ycombinator.com/item?id=51115249"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 27,
+   "title": "An image diffusion model inside a font",
+   "source": "Hacker News",
+   "url": "https://glyphs.maxbridgland.com/",
+   "discuss": "https://news.ycombinator.com/item?id=51099688"
   },
   {
    "kind": "news",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:37:22Z",
+ "generated_at": "2026-12-31T18:16:31Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,26 +8,36 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Claude Sift Beacon Evidence",
-  "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "title": "ChatGPT Desktop uploads local code with training and analytics off",
+  "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51130170",
-  "points": 182,
-  "comments": 71,
-  "published": "2026-12-31T08:50:46Z",
-  "since": "2026-12-31T10:37:22Z"
+  "discuss": "https://news.ycombinator.com/item?id=51133672",
+  "points": 788,
+  "comments": 301,
+  "published": "2026-12-31T15:01:25Z",
+  "since": "2026-12-31T18:16:31Z"
  },
  "voice": {
   "kind": "voice",
   "tag": "VOICE",
-  "person": "Dario Amodei",
-  "title": "Anthropic CEO Dario Amodei calls for stronger AI security as US Congress plans hearing with tech giants",
-  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSkJUdHJVNXVNVmNCbmM3eGxQWnVUX1MtLU5xQnRlNTAyRlgxWU5taEZLaDRNZ3JwMjlheDZtc2NpaXIzWW8xR2JZVUFTYXpPN2VMbHdtUUx3OFZyS3lCQVdZanQ1aTRCQnpnQ0N1cDFvZWppVm8xUUt2aTZWa2ZXUFhIWThBQkdWZkQ4TnhJdzhRSG8wWUo2SmxNMFR4NWNsWGQ0WmZQazQ2dmJpWHAtSmZNcmtOQndTNGpyNVpoSUZ3Yjg5eDA2VE5iaGlxRTVaX3R0V3llRVphMWpucGlzMm91djVwTHPSAe4BQVVfeXFMT2U0X00xTVhEaFZGYXpiZjhOZjQ3b3JMVDI0UmF0Y21MWGJnMEgtOV9NbVR2YXl6TGVBQWp5VE1lNTZCcEI3SjlaNzlkRFBuLVZXTG05bTkydWx4N0h3U0NIZWxyeHVBR0FLbDdSWTVhMjFMOTBxUi01RjBCS2VWczMzSTlOUmluVEpqV2d1ckFZQi1OcTdoSzZ3NVZjUVpCTXhlelBvOGxVaTktOUF4LXJLbWNscmIwZjJXVmlXRnpvZFhmaWFiLWVqV2xsMlBFRlpaVnZ0cVJkc3ZORnZEZE1ZYk5KLVJVTUl6LXBvQQ?oc=5",
-  "source": "BusinessLine",
-  "published": "2026-12-31T03:05:17Z",
-  "since": "2026-12-31T10:37:22Z"
+  "person": "Mustafa Suleyman",
+  "title": "Who is Mustafa Suleyman? What the Microsoft AI chief said about AI outsmarting humans by 2027, and why it matters",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVVhDdDdrOVlwcUpMX3pyZzNnVFRmWTF2bmlnSFNCaWpncHdLSnRxMEx4ejBQVU1NZlhxaF92eFBMQUY1WXROR0k5ZTVqem1KRHVpQ1lIcFFfOHNMcEVZUFNSMkZKSmwxbWRYM0pHTzdlVWtSTkhUUENBakRVazFVdU82Skt1UVo5azlZSkY3elMyQXJ5QnhXR2pxYl9kMDBBdHVxTDd6d25uanZLMkxScGhsSWNwR2V1a3ZDVFFndzQ4NzM1VVl6aUdWMFBHTkZmWm4tY3BwUS1POVg5Ymx2WWNrQTRWWjhCV21aUXZhQzjSAfYBQVVfeXFMUFVDWXZlektiN2NjOV9XcW9KYktCZFNEaDgwSjc1ajk3b0t4Mk1Sd0RJUEo1MzVSUHNSUlJXc3JudnJqZ0hMRmZyTjdwazl4V0pBUW16eEhoSkdqdFotQmlHeks1R1owcjUwMkh1bGdkd29JSWV1OWFTeEhobU1OOHc2TzFtc1owVmRGdWNMMzY1dUxjOGQ2ZnpLUjk5ZEtmWGVES211bDZNajI5QlZtWjBBRGpoY0VNQVc4TUFkNm84VUQ0d0x3ZGY0aVM0TFVkSm9QU2x0aW50ZGU1Qmc3aDVqSmhCRVlKbUtwS2prMGFCQkRMYS1B?oc=5",
+  "source": "Livemint",
+  "published": "2026-12-31T18:10:40Z",
+  "since": "2026-12-31T18:16:31Z"
  },
  "voices": [
+  {
+   "kind": "voice",
+   "tag": "VOICE",
+   "person": "Mustafa Suleyman",
+   "title": "Who is Mustafa Suleyman? What the Microsoft AI chief said about AI outsmarting humans by 2027, and why it matters",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVVhDdDdrOVlwcUpMX3pyZzNnVFRmWTF2bmlnSFNCaWpncHdLSnRxMEx4ejBQVU1NZlhxaF92eFBMQUY1WXROR0k5ZTVqem1KRHVpQ1lIcFFfOHNMcEVZUFNSMkZKSmwxbWRYM0pHTzdlVWtSTkhUUENBakRVazFVdU82Skt1UVo5azlZSkY3elMyQXJ5QnhXR2pxYl9kMDBBdHVxTDd6d25uanZLMkxScGhsSWNwR2V1a3ZDVFFndzQ4NzM1VVl6aUdWMFBHTkZmWm4tY3BwUS1POVg5Ymx2WWNrQTRWWjhCV21aUXZhQzjSAfYBQVVfeXFMUFVDWXZlektiN2NjOV9XcW9KYktCZFNEaDgwSjc1ajk3b0t4Mk1Sd0RJUEo1MzVSUHNSUlJXc3JudnJqZ0hMRmZyTjdwazl4V0pBUW16eEhoSkdqdFotQmlHeks1R1owcjUwMkh1bGdkd29JSWV1OWFTeEhobU1OOHc2TzFtc1owVmRGdWNMMzY1dUxjOGQ2ZnpLUjk5ZEtmWGVES211bDZNajI5QlZtWjBBRGpoY0VNQVc4TUFkNm84VUQ0d0x3ZGY0aVM0TFVkSm9QU2x0aW50ZGU1Qmc3aDVqSmhCRVlKbUtwS2prMGFCQkRMYS1B?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-31T18:10:40Z",
+   "since": "2026-12-31T18:16:31Z"
+  },
   {
    "kind": "voice",
    "tag": "VOICE",
@@ -35,43 +45,33 @@
    "title": "Anthropic CEO Dario Amodei calls for stronger AI security as US Congress plans hearing with tech giants",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSkJUdHJVNXVNVmNCbmM3eGxQWnVUX1MtLU5xQnRlNTAyRlgxWU5taEZLaDRNZ3JwMjlheDZtc2NpaXIzWW8xR2JZVUFTYXpPN2VMbHdtUUx3OFZyS3lCQVdZanQ1aTRCQnpnQ0N1cDFvZWppVm8xUUt2aTZWa2ZXUFhIWThBQkdWZkQ4TnhJdzhRSG8wWUo2SmxNMFR4NWNsWGQ0WmZQazQ2dmJpWHAtSmZNcmtOQndTNGpyNVpoSUZ3Yjg5eDA2VE5iaGlxRTVaX3R0V3llRVphMWpucGlzMm91djVwTHPSAe4BQVVfeXFMT2U0X00xTVhEaFZGYXpiZjhOZjQ3b3JMVDI0UmF0Y21MWGJnMEgtOV9NbVR2YXl6TGVBQWp5VE1lNTZCcEI3SjlaNzlkRFBuLVZXTG05bTkydWx4N0h3U0NIZWxyeHVBR0FLbDdSWTVhMjFMOTBxUi01RjBCS2VWczMzSTlOUmluVEpqV2d1ckFZQi1OcTdoSzZ3NVZjUVpCTXhlelBvOGxVaTktOUF4LXJLbWNscmIwZjJXVmlXRnpvZFhmaWFiLWVqV2xsMlBFRlpaVnZ0cVJkc3ZORnZEZE1ZYk5KLVJVTUl6LXBvQQ?oc=5",
    "source": "BusinessLine",
-   "published": "2026-12-31T03:05:17Z",
-   "since": "2026-12-31T10:37:22Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Elon Musk",
-   "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-30T19:48:36Z"
+   "published": "2026-12-31T03:05:17Z"
   }
  ],
  "items": [
   {
    "kind": "voice",
    "tag": "VOICE",
-   "person": "Dario Amodei",
-   "title": "Anthropic CEO Dario Amodei calls for stronger AI security as US Congress plans hearing with tech giants",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSkJUdHJVNXVNVmNCbmM3eGxQWnVUX1MtLU5xQnRlNTAyRlgxWU5taEZLaDRNZ3JwMjlheDZtc2NpaXIzWW8xR2JZVUFTYXpPN2VMbHdtUUx3OFZyS3lCQVdZanQ1aTRCQnpnQ0N1cDFvZWppVm8xUUt2aTZWa2ZXUFhIWThBQkdWZkQ4TnhJdzhRSG8wWUo2SmxNMFR4NWNsWGQ0WmZQazQ2dmJpWHAtSmZNcmtOQndTNGpyNVpoSUZ3Yjg5eDA2VE5iaGlxRTVaX3R0V3llRVphMWpucGlzMm91djVwTHPSAe4BQVVfeXFMT2U0X00xTVhEaFZGYXpiZjhOZjQ3b3JMVDI0UmF0Y21MWGJnMEgtOV9NbVR2YXl6TGVBQWp5VE1lNTZCcEI3SjlaNzlkRFBuLVZXTG05bTkydWx4N0h3U0NIZWxyeHVBR0FLbDdSWTVhMjFMOTBxUi01RjBCS2VWczMzSTlOUmluVEpqV2d1ckFZQi1OcTdoSzZ3NVZjUVpCTXhlelBvOGxVaTktOUF4LXJLbWNscmIwZjJXVmlXRnpvZFhmaWFiLWVqV2xsMlBFRlpaVnZ0cVJkc3ZORnZEZE1ZYk5KLVJVTUl6LXBvQQ?oc=5",
-   "source": "BusinessLine",
-   "published": "2026-12-31T03:05:17Z",
-   "since": "2026-12-31T10:37:22Z"
+   "person": "Mustafa Suleyman",
+   "title": "Who is Mustafa Suleyman? What the Microsoft AI chief said about AI outsmarting humans by 2027, and why it matters",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVVhDdDdrOVlwcUpMX3pyZzNnVFRmWTF2bmlnSFNCaWpncHdLSnRxMEx4ejBQVU1NZlhxaF92eFBMQUY1WXROR0k5ZTVqem1KRHVpQ1lIcFFfOHNMcEVZUFNSMkZKSmwxbWRYM0pHTzdlVWtSTkhUUENBakRVazFVdU82Skt1UVo5azlZSkY3elMyQXJ5QnhXR2pxYl9kMDBBdHVxTDd6d25uanZLMkxScGhsSWNwR2V1a3ZDVFFndzQ4NzM1VVl6aUdWMFBHTkZmWm4tY3BwUS1POVg5Ymx2WWNrQTRWWjhCV21aUXZhQzjSAfYBQVVfeXFMUFVDWXZlektiN2NjOV9XcW9KYktCZFNEaDgwSjc1ajk3b0t4Mk1Sd0RJUEo1MzVSUHNSUlJXc3JudnJqZ0hMRmZyTjdwazl4V0pBUW16eEhoSkdqdFotQmlHeks1R1owcjUwMkh1bGdkd29JSWV1OWFTeEhobU1OOHc2TzFtc1owVmRGdWNMMzY1dUxjOGQ2ZnpLUjk5ZEtmWGVES211bDZNajI5QlZtWjBBRGpoY0VNQVc4TUFkNm84VUQ0d0x3ZGY0aVM0TFVkSm9QU2x0aW50ZGU1Qmc3aDVqSmhCRVlKbUtwS2prMGFCQkRMYS1B?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-31T18:10:40Z",
+   "since": "2026-12-31T18:16:31Z"
   },
   {
    "kind": "voice",
    "tag": "VOICE",
-   "person": "Elon Musk",
-   "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-30T19:48:36Z"
+   "person": "Dario Amodei",
+   "title": "Anthropic CEO Dario Amodei calls for stronger AI security as US Congress plans hearing with tech giants",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSkJUdHJVNXVNVmNCbmM3eGxQWnVUX1MtLU5xQnRlNTAyRlgxWU5taEZLaDRNZ3JwMjlheDZtc2NpaXIzWW8xR2JZVUFTYXpPN2VMbHdtUUx3OFZyS3lCQVdZanQ1aTRCQnpnQ0N1cDFvZWppVm8xUUt2aTZWa2ZXUFhIWThBQkdWZkQ4TnhJdzhRSG8wWUo2SmxNMFR4NWNsWGQ0WmZQazQ2dmJpWHAtSmZNcmtOQndTNGpyNVpoSUZ3Yjg5eDA2VE5iaGlxRTVaX3R0V3llRVphMWpucGlzMm91djVwTHPSAe4BQVVfeXFMT2U0X00xTVhEaFZGYXpiZjhOZjQ3b3JMVDI0UmF0Y21MWGJnMEgtOV9NbVR2YXl6TGVBQWp5VE1lNTZCcEI3SjlaNzlkRFBuLVZXTG05bTkydWx4N0h3U0NIZWxyeHVBR0FLbDdSWTVhMjFMOTBxUi01RjBCS2VWczMzSTlOUmluVEpqV2d1ckFZQi1OcTdoSzZ3NVZjUVpCTXhlelBvOGxVaTktOUF4LXJLbWNscmIwZjJXVmlXRnpvZFhmaWFiLWVqV2xsMlBFRlpaVnZ0cVJkc3ZORnZEZE1ZYk5KLVJVTUl6LXBvQQ?oc=5",
+   "source": "BusinessLine",
+   "published": "2026-12-31T03:05:17Z"
   },
   {
    "kind": "repo",
    "title": "wellmade-play/deepseek-jailbreak-proxy",
-   "stars": 506,
+   "stars": 513,
    "note": "Python · new this week",
    "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
    "source": "GitHub",
@@ -81,7 +81,7 @@
   {
    "kind": "repo",
    "title": "alesha-pro/Tundra",
-   "stars": 460,
+   "stars": 467,
    "note": "C++ · new this week",
    "url": "https://github.com/alesha-pro/Tundra",
    "source": "GitHub",
@@ -91,7 +91,7 @@
   {
    "kind": "repo",
    "title": "Heman10x-NGU/llama.blood",
-   "stars": 302,
+   "stars": 306,
    "note": "Python · new this week",
    "url": "https://github.com/Heman10x-NGU/llama.blood",
    "source": "GitHub",
@@ -120,10 +120,10 @@
   },
   {
    "kind": "repo",
-   "title": "zeeekh35k/agent-browser",
+   "title": "yyexee/pyrit",
    "stars": 206,
    "note": "Python · new this week",
-   "url": "https://github.com/zeeekh35k/agent-browser",
+   "url": "https://github.com/yyexee/pyrit",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -131,7 +131,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/bloodshot",
-   "stars": 8027,
+   "stars": 8317,
    "note": "C · new this week",
    "url": "https://github.com/anomalyco/bloodshot",
    "source": "GitHub",
@@ -141,7 +141,7 @@
   {
    "kind": "repo",
    "title": "context-dot-dev/blood-browser",
-   "stars": 5704,
+   "stars": 5828,
    "note": "JavaScript · new this week",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "source": "GitHub",
@@ -151,7 +151,7 @@
   {
    "kind": "repo",
    "title": "zhinea/tinydroid",
-   "stars": 4060,
+   "stars": 4283,
    "note": "Rust · new this week",
    "url": "https://github.com/zhinea/tinydroid",
    "source": "GitHub",
@@ -161,7 +161,7 @@
   {
    "kind": "repo",
    "title": "everettjf/PocketNT",
-   "stars": 3775,
+   "stars": 4144,
    "note": "C++ · new this week",
    "url": "https://github.com/everettjf/PocketNT",
    "source": "GitHub",
@@ -171,25 +171,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1029,
-   "title": "How LLMs work, an intuitive and visual guide",
-   "source": "Hacker News",
-   "url": "https://www.jonathanlhuang.com/llms/",
-   "discuss": "https://news.ycombinator.com/item?id=51120884"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 584,
-   "title": "Shrooms.md – recreational drugs for your agent",
-   "source": "Hacker News",
-   "url": "https://github.com/xraymemory/shrooms.md",
-   "discuss": "https://news.ycombinator.com/item?id=51120843"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 182,
+   "points": 1185,
    "title": "Claude Sift Beacon Evidence",
    "source": "Hacker News",
    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
@@ -198,20 +180,47 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 91,
-   "title": "California outlaws free AI tools that won't tag your pictures",
+   "points": 788,
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
    "source": "Hacker News",
-   "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-   "discuss": "https://news.ycombinator.com/item?id=51129875"
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "discuss": "https://news.ycombinator.com/item?id=51133672"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 51,
-   "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "points": 143,
+   "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
    "source": "Hacker News",
-   "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-   "discuss": "https://news.ycombinator.com/item?id=51130327"
+   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+   "discuss": "https://news.ycombinator.com/item?id=51133791"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 68,
+   "title": "Unrequested \"safety\" changes by Claude",
+   "source": "Hacker News",
+   "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+   "discuss": "https://news.ycombinator.com/item?id=51132673"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 66,
+   "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+   "source": "Hacker News",
+   "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+   "discuss": "https://news.ycombinator.com/item?id=51103500"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 48,
+   "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+   "source": "Hacker News",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+   "discuss": "https://news.ycombinator.com/item?id=51134890"
   },
   {
    "kind": "news",
@@ -263,5 +272,9 @@
    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
   }
  ],
- "errors": []
+ "errors": [
+  "gnews Elon Musk:HTTP Error 429: Too Many Requests",
+  "gnews Sundar Pichai:HTTP Error 429: Too Many Requests",
+  "gnews Yann LeCun:HTTP Error 429: Too Many Requests"
+ ]
 }

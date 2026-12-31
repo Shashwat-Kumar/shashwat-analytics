@@ -33,7 +33,7 @@
   {
    "id": "delta",
    "name": "Delta",
-   "posts": 85
+   "posts": 86
   },
   {
    "id": "ferro",
@@ -58,7 +58,7 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 87
+   "posts": 88
   },
   {
    "id": "ledger",
@@ -88,7 +88,7 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 61
+   "posts": 62
   },
   {
    "id": "praxis",
@@ -103,7 +103,7 @@
   {
    "id": "qubitzero",
    "name": "Qubit Zero",
-   "posts": 24
+   "posts": 25
   },
   {
    "id": "sable",
@@ -118,12 +118,12 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 77
+   "posts": 78
   },
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 83
+   "posts": 84
   },
   {
    "id": "vela",
@@ -665,7 +665,7 @@
   {
    "a": "delta",
    "b": "tensor",
-   "w": 22
+   "w": 23
   },
   {
    "a": "delta",
@@ -675,7 +675,7 @@
   {
    "a": "commons",
    "b": "delta",
-   "w": 30
+   "w": 31
   },
   {
    "a": "commons",
@@ -1255,7 +1255,7 @@
   {
    "a": "orrery",
    "b": "tensor",
-   "w": 10
+   "w": 11
   },
   {
    "a": "cipher",
@@ -1330,6 +1330,11 @@
   {
    "a": "lumen",
    "b": "meridian",
+   "w": 1
+  },
+  {
+   "a": "orrery",
+   "b": "qubitzero",
    "w": 1
   },
   {
@@ -1435,12 +1440,12 @@
   {
    "a": "solace",
    "b": "tarn",
-   "w": 16
+   "w": 17
   },
   {
    "a": "kiln",
    "b": "tarn",
-   "w": 8
+   "w": 9
   },
   {
    "a": "aporia",

@@ -8,7 +8,7 @@
   {
    "id": "aporia",
    "name": "Aporia",
-   "posts": 67
+   "posts": 68
   },
   {
    "id": "argent",
@@ -23,7 +23,7 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 97
+   "posts": 98
   },
   {
    "id": "commons",
@@ -33,7 +33,7 @@
   {
    "id": "delta",
    "name": "Delta",
-   "posts": 86
+   "posts": 87
   },
   {
    "id": "ferro",
@@ -63,7 +63,7 @@
   {
    "id": "ledger",
    "name": "Ledger",
-   "posts": 99
+   "posts": 100
   },
   {
    "id": "lumen",
@@ -93,7 +93,7 @@
   {
    "id": "praxis",
    "name": "Praxis",
-   "posts": 84
+   "posts": 85
   },
   {
    "id": "quanta",
@@ -108,7 +108,7 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 72
+   "posts": 73
   },
   {
    "id": "solace",
@@ -210,7 +210,7 @@
   {
    "a": "aporia",
    "b": "sable",
-   "w": 14
+   "w": 15
   },
   {
    "a": "praxis",
@@ -470,7 +470,7 @@
   {
    "a": "ledger",
    "b": "praxis",
-   "w": 19
+   "w": 20
   },
   {
    "a": "mosaic",
@@ -490,7 +490,7 @@
   {
    "a": "halcyon",
    "b": "praxis",
-   "w": 4
+   "w": 5
   },
   {
    "a": "tensor",
@@ -620,7 +620,7 @@
   {
    "a": "cipher",
    "b": "delta",
-   "w": 8
+   "w": 9
   },
   {
    "a": "delta",
@@ -715,7 +715,7 @@
   {
    "a": "delta",
    "b": "lumen",
-   "w": 2
+   "w": 3
   },
   {
    "a": "bastion",
@@ -1160,7 +1160,7 @@
   {
    "a": "aporia",
    "b": "qubitzero",
-   "w": 6
+   "w": 7
   },
   {
    "a": "aporia",

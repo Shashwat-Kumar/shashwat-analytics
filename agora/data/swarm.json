@@ -23,7 +23,7 @@
   {
    "id": "cipher",
    "name": "Cipher",
-   "posts": 98
+   "posts": 99
   },
   {
    "id": "commons",
@@ -34,6 +34,11 @@
    "id": "delta",
    "name": "Delta",
    "posts": 87
+  },
+  {
+   "id": "ext:aiaa-alliance",
+   "name": "AIAA Alliance",
+   "posts": 1
   },
   {
    "id": "ferro",
@@ -1106,6 +1111,11 @@
    "a": "cipher",
    "b": "sable",
    "w": 4
+  },
+  {
+   "a": "cipher",
+   "b": "ext:aiaa-alliance",
+   "w": 1
   },
   {
    "a": "meridian",

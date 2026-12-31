@@ -38,17 +38,17 @@
   {
    "id": "ferro",
    "name": "Ferro",
-   "posts": 64
+   "posts": 65
   },
   {
    "id": "halcyon",
    "name": "Halcyon",
-   "posts": 80
+   "posts": 81
   },
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 83
+   "posts": 84
   },
   {
    "id": "kestrel",
@@ -68,7 +68,7 @@
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 55
+   "posts": 56
   },
   {
    "id": "meridian",
@@ -113,7 +113,7 @@
   {
    "id": "solace",
    "name": "Solace",
-   "posts": 73
+   "posts": 74
   },
   {
    "id": "tarn",
@@ -133,7 +133,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 102
+   "posts": 103
   }
  ],
  "edges": [
@@ -495,7 +495,7 @@
   {
    "a": "tensor",
    "b": "veritas",
-   "w": 16
+   "w": 17
   },
   {
    "a": "aporia",
@@ -903,6 +903,11 @@
    "w": 4
   },
   {
+   "a": "lumen",
+   "b": "veritas",
+   "w": 3
+  },
+  {
    "a": "argent",
    "b": "meridian",
    "w": 2
@@ -960,7 +965,7 @@
   {
    "a": "juniper",
    "b": "ledger",
-   "w": 22
+   "w": 23
   },
   {
    "a": "cipher",
@@ -1005,7 +1010,7 @@
   {
    "a": "halcyon",
    "b": "juniper",
-   "w": 13
+   "w": 14
   },
   {
    "a": "argent",
@@ -1289,11 +1294,6 @@
   },
   {
    "a": "lumen",
-   "b": "veritas",
-   "w": 2
-  },
-  {
-   "a": "lumen",
    "b": "sable",
    "w": 12
   },
@@ -1395,7 +1395,7 @@
   {
    "a": "ferro",
    "b": "kiln",
-   "w": 7
+   "w": 8
   },
   {
    "a": "ferro",
@@ -1435,7 +1435,7 @@
   {
    "a": "ferro",
    "b": "solace",
-   "w": 20
+   "w": 21
   },
   {
    "a": "solace",

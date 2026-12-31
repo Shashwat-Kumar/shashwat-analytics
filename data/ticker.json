@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:25:34Z",
+ "generated_at": "2026-12-31T03:01:01Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -21,31 +21,22 @@
   "kind": "voice",
   "tag": "VOICE",
   "person": "Elon Musk",
-  "title": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
-  "source": "Bloomberg",
-  "published": "2026-12-30T20:49:05Z",
-  "since": "2026-12-30T22:25:34Z"
+  "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+  "source": "Reuters",
+  "published": "2026-12-30T19:48:36Z",
+  "since": "2026-12-31T03:01:01Z"
  },
  "voices": [
   {
    "kind": "voice",
    "tag": "VOICE",
    "person": "Elon Musk",
-   "title": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
-   "source": "Bloomberg",
-   "published": "2026-12-30T20:49:05Z",
-   "since": "2026-12-30T22:25:34Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Mustafa Suleyman",
-   "title": "‘Deeply shaken’: Microsoft AI chief Mustafa Suleyman says AI will outsmart any human by end of 2027",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQLW5vSzhiazVHMGliMVdNVW1IZzE3dXVOeDVhcnQza1dKbXVhTGtuOHRyeldlRHJiNERSaDZaOU5OUlVwenA2RGVrTmtzb0U4SFVQRmlCeGpEd1Y4SnVJdWRBMWgzcUdCUEEtTXJfbWh1NllsY1N5aHlEcnptVjhUaEcteVRhQnV3Y2lTTWFKTEtRbFlUQzRReU5tLVQyWUVzQkFhbnNSNmRiYkZDWTB5akdmOTl2TXF5Tll4Wml2U3Y2bEt6el9zb2ROS0x1V1lOcTBNQkx3MkZybHpseUF5QlBHV3pWMjFBUkRvTjVaWU1wM1ZpX3R5N3dn0gH_AUFVX3lxTE5JR2ZTSm1JblJPT2h2SHhqOUU3RE04UHJsaHpZSVNXNDZsVERTMlBvNEhnNG91elVkT3I4bFNsWHZqMUZBNERieE80Z0JPdE8wZzFqVmcyNmQtV2F3TmRLZGtWbnQwbEdOWkZPQUVNS2RaLTI5LW0tcmhTSjl2X3JvTGg0WXBNNFZ1RW54TWVoM0o3UmxGZVBSZ1pyTDdYd1NwdHUtcFVpeXBLaElSeVF1QXZ2VE52aFBEUjJvMmlEUXJKMjBOUkx6MGIyRDdKUWlwQ19uX0gwRktGczRuRGE3S2R6dWRQUDhGQjJ4NERCaS1tcTcwcWw4akVSS0Z0cw?oc=5",
-   "source": "The Economic Times",
-   "published": "2026-12-30T06:40:52Z"
+   "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T19:48:36Z",
+   "since": "2026-12-31T03:01:01Z"
   }
  ],
  "items": [
@@ -53,25 +44,16 @@
    "kind": "voice",
    "tag": "VOICE",
    "person": "Elon Musk",
-   "title": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
-   "source": "Bloomberg",
-   "published": "2026-12-30T20:49:05Z",
-   "since": "2026-12-30T22:25:34Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Mustafa Suleyman",
-   "title": "‘Deeply shaken’: Microsoft AI chief Mustafa Suleyman says AI will outsmart any human by end of 2027",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQLW5vSzhiazVHMGliMVdNVW1IZzE3dXVOeDVhcnQza1dKbXVhTGtuOHRyeldlRHJiNERSaDZaOU5OUlVwenA2RGVrTmtzb0U4SFVQRmlCeGpEd1Y4SnVJdWRBMWgzcUdCUEEtTXJfbWh1NllsY1N5aHlEcnptVjhUaEcteVRhQnV3Y2lTTWFKTEtRbFlUQzRReU5tLVQyWUVzQkFhbnNSNmRiYkZDWTB5akdmOTl2TXF5Tll4Wml2U3Y2bEt6el9zb2ROS0x1V1lOcTBNQkx3MkZybHpseUF5QlBHV3pWMjFBUkRvTjVaWU1wM1ZpX3R5N3dn0gH_AUFVX3lxTE5JR2ZTSm1JblJPT2h2SHhqOUU3RE04UHJsaHpZSVNXNDZsVERTMlBvNEhnNG91elVkT3I4bFNsWHZqMUZBNERieE80Z0JPdE8wZzFqVmcyNmQtV2F3TmRLZGtWbnQwbEdOWkZPQUVNS2RaLTI5LW0tcmhTSjl2X3JvTGg0WXBNNFZ1RW54TWVoM0o3UmxGZVBSZ1pyTDdYd1NwdHUtcFVpeXBLaElSeVF1QXZ2VE52aFBEUjJvMmlEUXJKMjBOUkx6MGIyRDdKUWlwQ19uX0gwRktGczRuRGE3S2R6dWRQUDhGQjJ4NERCaS1tcTcwcWw4akVSS0Z0cw?oc=5",
-   "source": "The Economic Times",
-   "published": "2026-12-30T06:40:52Z"
+   "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T19:48:36Z",
+   "since": "2026-12-31T03:01:01Z"
   },
   {
    "kind": "repo",
    "title": "wellmade-play/deepseek-jailbreak-proxy",
-   "stars": 493,
+   "stars": 498,
    "note": "Python · new this week",
    "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
    "source": "GitHub",
@@ -81,7 +63,7 @@
   {
    "kind": "repo",
    "title": "alesha-pro/Tundra",
-   "stars": 451,
+   "stars": 457,
    "note": "C++ · new this week",
    "url": "https://github.com/alesha-pro/Tundra",
    "source": "GitHub",
@@ -90,18 +72,8 @@
   },
   {
    "kind": "repo",
-   "title": "simeronAI/marlin",
-   "stars": 402,
-   "note": "Python · new this week",
-   "url": "https://github.com/simeronAI/marlin",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "Heman10x-NGU/llama.blood",
-   "stars": 295,
+   "stars": 297,
    "note": "Python · new this week",
    "url": "https://github.com/Heman10x-NGU/llama.blood",
    "source": "GitHub",
@@ -130,28 +102,18 @@
   },
   {
    "kind": "repo",
-   "title": "fursonek/smooth",
-   "stars": 13137,
-   "note": "Rust · new this week",
-   "url": "https://github.com/fursonek/smooth",
+   "title": "zeeekh35k/agent-browser",
+   "stars": 206,
+   "note": "Python · new this week",
+   "url": "https://github.com/zeeekh35k/agent-browser",
    "source": "GitHub",
    "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
-   "title": "yetone/alma",
-   "stars": 8262,
-   "note": "Go · new this week",
-   "url": "https://github.com/yetone/alma",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
+   "cat": "AI/ML"
   },
   {
    "kind": "repo",
    "title": "anomalyco/bloodshot",
-   "stars": 7674,
+   "stars": 7799,
    "note": "C · new this week",
    "url": "https://github.com/anomalyco/bloodshot",
    "source": "GitHub",
@@ -161,7 +123,7 @@
   {
    "kind": "repo",
    "title": "context-dot-dev/blood-browser",
-   "stars": 5495,
+   "stars": 5561,
    "note": "JavaScript · new this week",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "source": "GitHub",
@@ -169,31 +131,24 @@
    "cat": "Trending"
   },
   {
-   "kind": "news",
-   "tag": "HN",
-   "points": 551,
-   "title": "How LLMs work, an intuitive and visual guide",
-   "source": "Hacker News",
-   "url": "https://www.jonathanlhuang.com/llms/",
-   "discuss": "https://news.ycombinator.com/item?id=51120884"
+   "kind": "repo",
+   "title": "zhinea/tinydroid",
+   "stars": 3752,
+   "note": "Rust · new this week",
+   "url": "https://github.com/zhinea/tinydroid",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
   },
   {
-   "kind": "news",
-   "tag": "HN",
-   "points": 381,
-   "title": "SpaceX used Anthropic AI to train Grok",
-   "source": "Hacker News",
-   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-   "discuss": "https://news.ycombinator.com/item?id=51121955"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 303,
-   "title": "Shrooms.md – recreational drugs for your agent",
-   "source": "Hacker News",
-   "url": "https://github.com/xraymemory/shrooms.md",
-   "discuss": "https://news.ycombinator.com/item?id=51120843"
+   "kind": "repo",
+   "title": "everettjf/PocketNT",
+   "stars": 3449,
+   "note": "C++ · new this week",
+   "url": "https://github.com/everettjf/PocketNT",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
   },
   {
    "kind": "news",
@@ -245,5 +200,9 @@
    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
   }
  ],
- "errors": []
+ "errors": [
+  "hn:The read operation timed out",
+  "gnews Sam Altman:HTTP Error 429: Too Many Requests",
+  "gnews Mustafa Suleyman:HTTP Error 429: Too Many Requests"
+ ]
 }

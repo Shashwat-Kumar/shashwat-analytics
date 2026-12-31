@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T18:16:31Z",
+ "generated_at": "2026-12-31T23:44:26Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "ChatGPT Desktop uploads local code with training and analytics off",
-  "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+  "title": "Grok 5",
+  "url": "https://spacexsi.com/news/grok-5",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51133672",
-  "points": 788,
-  "comments": 301,
-  "published": "2026-12-31T15:01:25Z",
-  "since": "2026-12-31T18:16:31Z"
+  "discuss": "https://news.ycombinator.com/item?id=51138528",
+  "points": 529,
+  "comments": 381,
+  "published": "2026-12-31T20:43:39Z",
+  "since": "2026-12-31T23:44:26Z"
  },
  "voice": {
   "kind": "voice",
@@ -41,6 +41,15 @@
   {
    "kind": "voice",
    "tag": "VOICE",
+   "person": "Elon Musk",
+   "title": "Musk says SpaceX, Anthropic resolve dispute over access to AI models",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWWZ4YUtOWjkzNGZlYUdzQmEzU2VTUHdIOFBlMzY0SVN0QVdxSVNKcFRtTU1TNlJiZzUwVjlxZ09wb0F2UDB2YjBnNm1OX0ltYUVGZkUzNC1GaGx4U3RsMkpoN2VuNVptODMzYkJITU92RE53cC0tdGFaV1pqZFRGM1VVWnNrQ244ZzVUQzFta29fV3psc0JIYnhNc0EzNmhzOGRxVmwzTDI3bUc4bWcxS1VlM2doTU1XUGNIU00zTzNMUXB5NVNLMUFzRUTSAdIBQVVfeXFMT1N4UlE1VnR2dlJwR2xaSjJCcTVNc1Znckl6eklmTkdNMi1TUDN0RUxQUmZiOEFaTGpnQUowZEhXUTNKYzlab3ZyR1p1WXNfSG5MeDJXTVpxZ2lTc3ZUYTdCUDRQd2ZLZElXaU1ad1JiLVFFYmppdnFXNlplUlM3ZGR6ejJjRkl5aHA3RnJRdDl4aDVQRl93Y09NazNnWHVtWTBZYzFwcVQxb0tFNVl4STFoWk5BVkhHck1xaDE5RDAyTGE0WHVuUjQxMWtISDZkNGpn?oc=5",
+   "source": "Business Standard",
+   "published": "2026-12-31T15:32:06Z"
+  },
+  {
+   "kind": "voice",
+   "tag": "VOICE",
    "person": "Dario Amodei",
    "title": "Anthropic CEO Dario Amodei calls for stronger AI security as US Congress plans hearing with tech giants",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSkJUdHJVNXVNVmNCbmM3eGxQWnVUX1MtLU5xQnRlNTAyRlgxWU5taEZLaDRNZ3JwMjlheDZtc2NpaXIzWW8xR2JZVUFTYXpPN2VMbHdtUUx3OFZyS3lCQVdZanQ1aTRCQnpnQ0N1cDFvZWppVm8xUUt2aTZWa2ZXUFhIWThBQkdWZkQ4TnhJdzhRSG8wWUo2SmxNMFR4NWNsWGQ0WmZQazQ2dmJpWHAtSmZNcmtOQndTNGpyNVpoSUZ3Yjg5eDA2VE5iaGlxRTVaX3R0V3llRVphMWpucGlzMm91djVwTHPSAe4BQVVfeXFMT2U0X00xTVhEaFZGYXpiZjhOZjQ3b3JMVDI0UmF0Y21MWGJnMEgtOV9NbVR2YXl6TGVBQWp5VE1lNTZCcEI3SjlaNzlkRFBuLVZXTG05bTkydWx4N0h3U0NIZWxyeHVBR0FLbDdSWTVhMjFMOTBxUi01RjBCS2VWczMzSTlOUmluVEpqV2d1ckFZQi1OcTdoSzZ3NVZjUVpCTXhlelBvOGxVaTktOUF4LXJLbWNscmIwZjJXVmlXRnpvZFhmaWFiLWVqV2xsMlBFRlpaVnZ0cVJkc3ZORnZEZE1ZYk5KLVJVTUl6LXBvQQ?oc=5",
@@ -62,6 +71,15 @@
   {
    "kind": "voice",
    "tag": "VOICE",
+   "person": "Elon Musk",
+   "title": "Musk says SpaceX, Anthropic resolve dispute over access to AI models",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWWZ4YUtOWjkzNGZlYUdzQmEzU2VTUHdIOFBlMzY0SVN0QVdxSVNKcFRtTU1TNlJiZzUwVjlxZ09wb0F2UDB2YjBnNm1OX0ltYUVGZkUzNC1GaGx4U3RsMkpoN2VuNVptODMzYkJITU92RE53cC0tdGFaV1pqZFRGM1VVWnNrQ244ZzVUQzFta29fV3psc0JIYnhNc0EzNmhzOGRxVmwzTDI3bUc4bWcxS1VlM2doTU1XUGNIU00zTzNMUXB5NVNLMUFzRUTSAdIBQVVfeXFMT1N4UlE1VnR2dlJwR2xaSjJCcTVNc1Znckl6eklmTkdNMi1TUDN0RUxQUmZiOEFaTGpnQUowZEhXUTNKYzlab3ZyR1p1WXNfSG5MeDJXTVpxZ2lTc3ZUYTdCUDRQd2ZLZElXaU1ad1JiLVFFYmppdnFXNlplUlM3ZGR6ejJjRkl5aHA3RnJRdDl4aDVQRl93Y09NazNnWHVtWTBZYzFwcVQxb0tFNVl4STFoWk5BVkhHck1xaDE5RDAyTGE0WHVuUjQxMWtISDZkNGpn?oc=5",
+   "source": "Business Standard",
+   "published": "2026-12-31T15:32:06Z"
+  },
+  {
+   "kind": "voice",
+   "tag": "VOICE",
    "person": "Dario Amodei",
    "title": "Anthropic CEO Dario Amodei calls for stronger AI security as US Congress plans hearing with tech giants",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSkJUdHJVNXVNVmNCbmM3eGxQWnVUX1MtLU5xQnRlNTAyRlgxWU5taEZLaDRNZ3JwMjlheDZtc2NpaXIzWW8xR2JZVUFTYXpPN2VMbHdtUUx3OFZyS3lCQVdZanQ1aTRCQnpnQ0N1cDFvZWppVm8xUUt2aTZWa2ZXUFhIWThBQkdWZkQ4TnhJdzhRSG8wWUo2SmxNMFR4NWNsWGQ0WmZQazQ2dmJpWHAtSmZNcmtOQndTNGpyNVpoSUZ3Yjg5eDA2VE5iaGlxRTVaX3R0V3llRVphMWpucGlzMm91djVwTHPSAe4BQVVfeXFMT2U0X00xTVhEaFZGYXpiZjhOZjQ3b3JMVDI0UmF0Y21MWGJnMEgtOV9NbVR2YXl6TGVBQWp5VE1lNTZCcEI3SjlaNzlkRFBuLVZXTG05bTkydWx4N0h3U0NIZWxyeHVBR0FLbDdSWTVhMjFMOTBxUi01RjBCS2VWczMzSTlOUmluVEpqV2d1ckFZQi1OcTdoSzZ3NVZjUVpCTXhlelBvOGxVaTktOUF4LXJLbWNscmIwZjJXVmlXRnpvZFhmaWFiLWVqV2xsMlBFRlpaVnZ0cVJkc3ZORnZEZE1ZYk5KLVJVTUl6LXBvQQ?oc=5",
@@ -71,7 +89,7 @@
   {
    "kind": "repo",
    "title": "wellmade-play/deepseek-jailbreak-proxy",
-   "stars": 513,
+   "stars": 515,
    "note": "Python · new this week",
    "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
    "source": "GitHub",
@@ -81,7 +99,7 @@
   {
    "kind": "repo",
    "title": "alesha-pro/Tundra",
-   "stars": 467,
+   "stars": 472,
    "note": "C++ · new this week",
    "url": "https://github.com/alesha-pro/Tundra",
    "source": "GitHub",
@@ -91,7 +109,7 @@
   {
    "kind": "repo",
    "title": "Heman10x-NGU/llama.blood",
-   "stars": 306,
+   "stars": 311,
    "note": "Python · new this week",
    "url": "https://github.com/Heman10x-NGU/llama.blood",
    "source": "GitHub",
@@ -131,7 +149,7 @@
   {
    "kind": "repo",
    "title": "anomalyco/bloodshot",
-   "stars": 8317,
+   "stars": 8474,
    "note": "C · new this week",
    "url": "https://github.com/anomalyco/bloodshot",
    "source": "GitHub",
@@ -141,7 +159,7 @@
   {
    "kind": "repo",
    "title": "context-dot-dev/blood-browser",
-   "stars": 5828,
+   "stars": 5909,
    "note": "JavaScript · new this week",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "source": "GitHub",
@@ -151,7 +169,7 @@
   {
    "kind": "repo",
    "title": "zhinea/tinydroid",
-   "stars": 4283,
+   "stars": 4357,
    "note": "Rust · new this week",
    "url": "https://github.com/zhinea/tinydroid",
    "source": "GitHub",
@@ -161,7 +179,7 @@
   {
    "kind": "repo",
    "title": "everettjf/PocketNT",
-   "stars": 4144,
+   "stars": 4287,
    "note": "C++ · new this week",
    "url": "https://github.com/everettjf/PocketNT",
    "source": "GitHub",
@@ -171,16 +189,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1185,
-   "title": "Claude Sift Beacon Evidence",
-   "source": "Hacker News",
-   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-   "discuss": "https://news.ycombinator.com/item?id=51130170"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 788,
+   "points": 1250,
    "title": "ChatGPT Desktop uploads local code with training and analytics off",
    "source": "Hacker News",
    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
@@ -189,25 +198,34 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 143,
-   "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+   "points": 568,
+   "title": "Claude Sift Beacon Evidence",
    "source": "Hacker News",
-   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-   "discuss": "https://news.ycombinator.com/item?id=51133791"
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "discuss": "https://news.ycombinator.com/item?id=51134890"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 68,
-   "title": "Unrequested \"safety\" changes by Claude",
+   "points": 443,
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
    "source": "Hacker News",
-   "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-   "discuss": "https://news.ycombinator.com/item?id=51132673"
+   "url": "https://river.ai/river-1-base",
+   "discuss": "https://news.ycombinator.com/item?id=51136885"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 66,
+   "points": 253,
+   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+   "source": "Hacker News",
+   "url": "https://twitter.com/thdxr/status/2138493207973376212",
+   "discuss": "https://news.ycombinator.com/item?id=51138850"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 126,
    "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
    "source": "Hacker News",
    "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
@@ -216,11 +234,43 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 48,
-   "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+   "points": 64,
+   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
    "source": "Hacker News",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-   "discuss": "https://news.ycombinator.com/item?id=51134890"
+   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "discuss": "https://news.ycombinator.com/item?id=51139415"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 42,
+   "title": "Ask HN: Good Alternatives to Claude?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51139409",
+   "discuss": "https://news.ycombinator.com/item?id=51139409"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 10,
+   "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+   "source": "Hacker News",
+   "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+   "discuss": "https://news.ycombinator.com/item?id=51139410"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "AI is coming up with math that even experts find strange",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
   },
   {
    "kind": "news",
@@ -235,20 +285,6 @@
    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
   },
   {
    "kind": "news",
@@ -272,9 +308,5 @@
    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
   }
  ],
- "errors": [
-  "gnews Elon Musk:HTTP Error 429: Too Many Requests",
-  "gnews Sundar Pichai:HTTP Error 429: Too Many Requests",
-  "gnews Yann LeCun:HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }

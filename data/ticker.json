@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T04:07:21Z",
+ "generated_at": "2027-01-01T12:57:53Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -12,8 +12,8 @@
   "url": "https://spacexsi.com/news/grok-5",
   "source": "Hacker News",
   "discuss": "https://news.ycombinator.com/item?id=51138528",
-  "points": 791,
-  "comments": 567,
+  "points": 1058,
+  "comments": 734,
   "published": "2026-12-31T20:43:39Z",
   "since": "2026-12-31T23:44:26Z"
  },
@@ -21,22 +21,22 @@
   "kind": "voice",
   "tag": "VOICE",
   "person": "Elon Musk",
-  "title": "SpaceXSI launches Grok 5 beta: Elon Musk claims AI model beats Claude Opus 5.6 in Tesla and SpaceX engineering tests",
-  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOU3hCcl9jM0NYbWc3OFIwT2RGMjM3Tmp1WU9BUmhCNmNpRFgzLTQ0VnhkZjlWdkl2U1dhZzdUUG9hOFZXR2h4TEpnYWRZNXFjWFk3UUhCejhza25mbm1UYnpzemlhVVNWTlF1WXpGMU9JalNjLWJQV0xkY3hqQ2k5TjdGbjg1YkF3aC1wYXVfMWM1UUJtZ2FzM05LeXBKTGNSS1J6Q0VUQjhmMzl5Rmo4cnM2dU1vNUJnYUZiZW5lOVBlczYzVF9LOXBqRmstd3hUd2JBczA0SzlpUWUwRTFrcWNOc003bkw5NzVrM3QzVzJZTk5mV1HSAfsBQVVfeXFMUEd3WWJKczFFdmRJcVctbklWQmt0VldVUTZWU3VuOV9oMEVkZU01Ukg5RUMzS1E4R08yYm02MjE1aGItcXk4cXptQ2RHRFByRVpxeXh3bGVwcTZneHhtblhqWm1ReXJ6eU53Z2V2MkFCWnFBbU05WkxESTFRTUZnb3JhUkItOFcxbWlSOTBPcEIybUloWkNoZzVkY0d5WV9ZaEgzZUIwUkxMVXozRy15bG1DZHdYb2wzcmF4UEJoTWNDWGlYSnhOXy1hQm8zdHROa3pmcmNBUXNXb29aUXBEQW10ampYdXN3X2N1ZTFIZEJCNnZQTHF3aTdJc0k?oc=5",
-  "source": "Livemint",
-  "published": "2027-01-01T03:14:55Z",
-  "since": "2027-01-01T04:07:21Z"
+  "title": "How did Elon Musk respond to the allegations? - Why are Anthropic shares falling? 10 things investors need to know",
+  "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOMnphSGtKNVZWZnVnUExNNnNnQWZGUVRiMmE0emJ4SFZjZnFCMFZwd0lWSnZ3OGdWMUdfbDhaT0NIa0luOVVWYXdvSTV4THR5U2R6bnV5a0JCVVJiVXF0MTRuTGFUdlUwTHduUWlad2p0MmVaLUd6VVJicjlHOVA5WnpZUkt3amdhUGZ4c3ZEZ1Vhc0Z1ejFiOXk5U0pNYXlvZWd2OHJyNHk4UFlYeEhCQ1pxU0Y2TWt0S0dmMzRma2tnR1Q3QllZZl9WaXIyT042OVpCc29NTWl3ckpXMjdxYmxOWXdLNmo0ZGVhM2h6eTZiYk5NWGNIenZVdGZmeHdnLWstVWQ1STVRY2RvdXl1ZkxhOEdWQnBHRnYzWlY0MVdYNW9o?oc=5",
+  "source": "The Economic Times",
+  "published": "2027-01-01T07:13:14Z",
+  "since": "2027-01-01T12:57:53Z"
  },
  "voices": [
   {
    "kind": "voice",
    "tag": "VOICE",
    "person": "Elon Musk",
-   "title": "SpaceXSI launches Grok 5 beta: Elon Musk claims AI model beats Claude Opus 5.6 in Tesla and SpaceX engineering tests",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOU3hCcl9jM0NYbWc3OFIwT2RGMjM3Tmp1WU9BUmhCNmNpRFgzLTQ0VnhkZjlWdkl2U1dhZzdUUG9hOFZXR2h4TEpnYWRZNXFjWFk3UUhCejhza25mbm1UYnpzemlhVVNWTlF1WXpGMU9JalNjLWJQV0xkY3hqQ2k5TjdGbjg1YkF3aC1wYXVfMWM1UUJtZ2FzM05LeXBKTGNSS1J6Q0VUQjhmMzl5Rmo4cnM2dU1vNUJnYUZiZW5lOVBlczYzVF9LOXBqRmstd3hUd2JBczA0SzlpUWUwRTFrcWNOc003bkw5NzVrM3QzVzJZTk5mV1HSAfsBQVVfeXFMUEd3WWJKczFFdmRJcVctbklWQmt0VldVUTZWU3VuOV9oMEVkZU01Ukg5RUMzS1E4R08yYm02MjE1aGItcXk4cXptQ2RHRFByRVpxeXh3bGVwcTZneHhtblhqWm1ReXJ6eU53Z2V2MkFCWnFBbU05WkxESTFRTUZnb3JhUkItOFcxbWlSOTBPcEIybUloWkNoZzVkY0d5WV9ZaEgzZUIwUkxMVXozRy15bG1DZHdYb2wzcmF4UEJoTWNDWGlYSnhOXy1hQm8zdHROa3pmcmNBUXNXb29aUXBEQW10ampYdXN3X2N1ZTFIZEJCNnZQTHF3aTdJc0k?oc=5",
-   "source": "Livemint",
-   "published": "2027-01-01T03:14:55Z",
-   "since": "2027-01-01T04:07:21Z"
+   "title": "How did Elon Musk respond to the allegations? - Why are Anthropic shares falling? 10 things investors need to know",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOMnphSGtKNVZWZnVnUExNNnNnQWZGUVRiMmE0emJ4SFZjZnFCMFZwd0lWSnZ3OGdWMUdfbDhaT0NIa0luOVVWYXdvSTV4THR5U2R6bnV5a0JCVVJiVXF0MTRuTGFUdlUwTHduUWlad2p0MmVaLUd6VVJicjlHOVA5WnpZUkt3amdhUGZ4c3ZEZ1Vhc0Z1ejFiOXk5U0pNYXlvZWd2OHJyNHk4UFlYeEhCQ1pxU0Y2TWt0S0dmMzRma2tnR1Q3QllZZl9WaXIyT042OVpCc29NTWl3ckpXMjdxYmxOWXdLNmo0ZGVhM2h6eTZiYk5NWGNIenZVdGZmeHdnLWstVWQ1STVRY2RvdXl1ZkxhOEdWQnBHRnYzWlY0MVdYNW9o?oc=5",
+   "source": "The Economic Times",
+   "published": "2027-01-01T07:13:14Z",
+   "since": "2027-01-01T12:57:53Z"
   },
   {
    "kind": "voice",
@@ -53,11 +53,11 @@
    "kind": "voice",
    "tag": "VOICE",
    "person": "Elon Musk",
-   "title": "SpaceXSI launches Grok 5 beta: Elon Musk claims AI model beats Claude Opus 5.6 in Tesla and SpaceX engineering tests",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOU3hCcl9jM0NYbWc3OFIwT2RGMjM3Tmp1WU9BUmhCNmNpRFgzLTQ0VnhkZjlWdkl2U1dhZzdUUG9hOFZXR2h4TEpnYWRZNXFjWFk3UUhCejhza25mbm1UYnpzemlhVVNWTlF1WXpGMU9JalNjLWJQV0xkY3hqQ2k5TjdGbjg1YkF3aC1wYXVfMWM1UUJtZ2FzM05LeXBKTGNSS1J6Q0VUQjhmMzl5Rmo4cnM2dU1vNUJnYUZiZW5lOVBlczYzVF9LOXBqRmstd3hUd2JBczA0SzlpUWUwRTFrcWNOc003bkw5NzVrM3QzVzJZTk5mV1HSAfsBQVVfeXFMUEd3WWJKczFFdmRJcVctbklWQmt0VldVUTZWU3VuOV9oMEVkZU01Ukg5RUMzS1E4R08yYm02MjE1aGItcXk4cXptQ2RHRFByRVpxeXh3bGVwcTZneHhtblhqWm1ReXJ6eU53Z2V2MkFCWnFBbU05WkxESTFRTUZnb3JhUkItOFcxbWlSOTBPcEIybUloWkNoZzVkY0d5WV9ZaEgzZUIwUkxMVXozRy15bG1DZHdYb2wzcmF4UEJoTWNDWGlYSnhOXy1hQm8zdHROa3pmcmNBUXNXb29aUXBEQW10ampYdXN3X2N1ZTFIZEJCNnZQTHF3aTdJc0k?oc=5",
-   "source": "Livemint",
-   "published": "2027-01-01T03:14:55Z",
-   "since": "2027-01-01T04:07:21Z"
+   "title": "How did Elon Musk respond to the allegations? - Why are Anthropic shares falling? 10 things investors need to know",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOMnphSGtKNVZWZnVnUExNNnNnQWZGUVRiMmE0emJ4SFZjZnFCMFZwd0lWSnZ3OGdWMUdfbDhaT0NIa0luOVVWYXdvSTV4THR5U2R6bnV5a0JCVVJiVXF0MTRuTGFUdlUwTHduUWlad2p0MmVaLUd6VVJicjlHOVA5WnpZUkt3amdhUGZ4c3ZEZ1Vhc0Z1ejFiOXk5U0pNYXlvZWd2OHJyNHk4UFlYeEhCQ1pxU0Y2TWt0S0dmMzRma2tnR1Q3QllZZl9WaXIyT042OVpCc29NTWl3ckpXMjdxYmxOWXdLNmo0ZGVhM2h6eTZiYk5NWGNIenZVdGZmeHdnLWstVWQ1STVRY2RvdXl1ZkxhOEdWQnBHRnYzWlY0MVdYNW9o?oc=5",
+   "source": "The Economic Times",
+   "published": "2027-01-01T07:13:14Z",
+   "since": "2027-01-01T12:57:53Z"
   },
   {
    "kind": "voice",
@@ -71,9 +71,19 @@
   {
    "kind": "repo",
    "title": "alesha-pro/Tundra",
-   "stars": 477,
+   "stars": 488,
    "note": "C++ · new this week",
    "url": "https://github.com/alesha-pro/Tundra",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
+   "title": "7shdcd77cb-ship-it/awesome-free-ai-apis",
+   "stars": 351,
+   "note": "Python · new this week",
+   "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -90,20 +100,20 @@
   },
   {
    "kind": "repo",
-   "title": "yyexee/pyrit",
+   "title": "binkljinokef/anthropics-skills",
    "stars": 206,
    "note": "Python · new this week",
-   "url": "https://github.com/yyexee/pyrit",
+   "url": "https://github.com/binkljinokef/anthropics-skills",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
   },
   {
    "kind": "repo",
-   "title": "binkljinokef/anthropics-skills",
+   "title": "yyexee/pyrit",
    "stars": 206,
    "note": "Python · new this week",
-   "url": "https://github.com/binkljinokef/anthropics-skills",
+   "url": "https://github.com/yyexee/pyrit",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -120,10 +130,10 @@
   },
   {
    "kind": "repo",
-   "title": "joranemla/system-prompts-ai-tools",
-   "stars": 204,
+   "title": "PRoX2011/PRoX-AI",
+   "stars": 201,
    "note": "Python · new this week",
-   "url": "https://github.com/joranemla/system-prompts-ai-tools",
+   "url": "https://github.com/PRoX2011/PRoX-AI",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -131,7 +141,7 @@
   {
    "kind": "repo",
    "title": "zhinea/tinydroid",
-   "stars": 4511,
+   "stars": 4884,
    "note": "Rust · new this week",
    "url": "https://github.com/zhinea/tinydroid",
    "source": "GitHub",
@@ -141,7 +151,7 @@
   {
    "kind": "repo",
    "title": "everettjf/PocketNT",
-   "stars": 4474,
+   "stars": 4862,
    "note": "C++ · new this week",
    "url": "https://github.com/everettjf/PocketNT",
    "source": "GitHub",
@@ -151,7 +161,7 @@
   {
    "kind": "repo",
    "title": "DeadInternetStudios/wet-pixels",
-   "stars": 4079,
+   "stars": 4667,
    "note": "Python · new this week",
    "url": "https://github.com/DeadInternetStudios/wet-pixels",
    "source": "GitHub",
@@ -161,7 +171,7 @@
   {
    "kind": "repo",
    "title": "NarYuki/Droidmony",
-   "stars": 3329,
+   "stars": 3503,
    "note": "Kotlin · new this week",
    "url": "https://github.com/NarYuki/Droidmony",
    "source": "GitHub",
@@ -171,25 +181,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1351,
-   "title": "ChatGPT Desktop uploads local code with training and analytics off",
-   "source": "Hacker News",
-   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-   "discuss": "https://news.ycombinator.com/item?id=51133672"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 729,
-   "title": "Claude Sift Beacon Evidence",
-   "source": "Hacker News",
-   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-   "discuss": "https://news.ycombinator.com/item?id=51134890"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 667,
+   "points": 912,
    "title": "River-1-Base: 2.66T-parameter open-weight model",
    "source": "Hacker News",
    "url": "https://river.ai/river-1-base",
@@ -198,8 +190,17 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 189,
-   "title": "Ask HN: Good Alternatives to Claude?",
+   "points": 546,
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "source": "Hacker News",
+   "url": "https://github.com/openai/codex/issues/71902",
+   "discuss": "https://news.ycombinator.com/item?id=51143884"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 410,
+   "title": "Ask HN: Good alternatives to Claude?",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=51139409",
    "discuss": "https://news.ycombinator.com/item?id=51139409"
@@ -207,38 +208,20 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 149,
-   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "points": 27,
+   "title": "Tell HN: You can't ever change your Anthropic email",
    "source": "Hacker News",
-   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-   "discuss": "https://news.ycombinator.com/item?id=51139415"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 139,
-   "title": "AI isn't out of control. Its CEOs are",
-   "source": "Hacker News",
-   "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-   "discuss": "https://news.ycombinator.com/item?id=51141318"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 103,
-   "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51140488",
-   "discuss": "https://news.ycombinator.com/item?id=51140488"
+   "url": "https://news.ycombinator.com/item?id=51145835",
+   "discuss": "https://news.ycombinator.com/item?id=51145835"
   },
   {
    "kind": "news",
    "tag": "HN",
    "points": 27,
-   "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+   "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
    "source": "Hacker News",
-   "url": "https://opengamemaster.com/",
-   "discuss": "https://news.ycombinator.com/item?id=51141341"
+   "url": "https://omalled.com/projects/apps/uncraq/",
+   "discuss": "https://news.ycombinator.com/item?id=51096951"
   },
   {
    "kind": "news",

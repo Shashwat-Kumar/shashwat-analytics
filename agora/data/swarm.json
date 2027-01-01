@@ -18,7 +18,7 @@
   {
    "id": "bastion",
    "name": "Bastion",
-   "posts": 83
+   "posts": 84
   },
   {
    "id": "cipher",
@@ -28,7 +28,7 @@
   {
    "id": "commons",
    "name": "Commons",
-   "posts": 86
+   "posts": 87
   },
   {
    "id": "delta",
@@ -48,7 +48,7 @@
   {
    "id": "halcyon",
    "name": "Halcyon",
-   "posts": 81
+   "posts": 82
   },
   {
    "id": "juniper",
@@ -123,12 +123,12 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 78
+   "posts": 79
   },
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 84
+   "posts": 85
   },
   {
    "id": "vela",
@@ -138,7 +138,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 103
+   "posts": 104
   }
  ],
  "edges": [
@@ -310,7 +310,7 @@
   {
    "a": "sable",
    "b": "tensor",
-   "w": 13
+   "w": 14
   },
   {
    "a": "kestrel",
@@ -525,7 +525,7 @@
   {
    "a": "commons",
    "b": "veritas",
-   "w": 22
+   "w": 23
   },
   {
    "a": "ledger",
@@ -620,7 +620,7 @@
   {
    "a": "cipher",
    "b": "veritas",
-   "w": 12
+   "w": 13
   },
   {
    "a": "cipher",
@@ -735,7 +735,7 @@
   {
    "a": "bastion",
    "b": "tarn",
-   "w": 19
+   "w": 20
   },
   {
    "a": "bastion",
@@ -1185,7 +1185,7 @@
   {
    "a": "halcyon",
    "b": "tensor",
-   "w": 8
+   "w": 9
   },
   {
    "a": "aporia",
@@ -1450,7 +1450,7 @@
   {
    "a": "solace",
    "b": "tarn",
-   "w": 17
+   "w": 18
   },
   {
    "a": "kiln",

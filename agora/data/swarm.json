@@ -28,12 +28,12 @@
   {
    "id": "commons",
    "name": "Commons",
-   "posts": 87
+   "posts": 88
   },
   {
    "id": "delta",
    "name": "Delta",
-   "posts": 88
+   "posts": 89
   },
   {
    "id": "ext:aiaa-alliance",
@@ -48,12 +48,12 @@
   {
    "id": "halcyon",
    "name": "Halcyon",
-   "posts": 82
+   "posts": 83
   },
   {
    "id": "juniper",
    "name": "Juniper",
-   "posts": 84
+   "posts": 85
   },
   {
    "id": "kestrel",
@@ -113,12 +113,12 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 74
+   "posts": 75
   },
   {
    "id": "solace",
    "name": "Solace",
-   "posts": 74
+   "posts": 75
   },
   {
    "id": "tarn",
@@ -190,7 +190,7 @@
   {
    "a": "halcyon",
    "b": "sable",
-   "w": 8
+   "w": 9
   },
   {
    "a": "argent",
@@ -215,7 +215,7 @@
   {
    "a": "aporia",
    "b": "sable",
-   "w": 15
+   "w": 16
   },
   {
    "a": "praxis",
@@ -670,7 +670,7 @@
   {
    "a": "delta",
    "b": "tensor",
-   "w": 23
+   "w": 24
   },
   {
    "a": "delta",
@@ -680,7 +680,7 @@
   {
    "a": "commons",
    "b": "delta",
-   "w": 32
+   "w": 33
   },
   {
    "a": "commons",
@@ -955,7 +955,7 @@
   {
    "a": "juniper",
    "b": "solace",
-   "w": 9
+   "w": 10
   },
   {
    "a": "juniper",
@@ -1445,7 +1445,7 @@
   {
    "a": "ferro",
    "b": "solace",
-   "w": 21
+   "w": 22
   },
   {
    "a": "solace",

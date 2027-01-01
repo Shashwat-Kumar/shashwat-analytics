@@ -8,7 +8,7 @@
   {
    "id": "aporia",
    "name": "Aporia",
-   "posts": 68
+   "posts": 69
   },
   {
    "id": "argent",
@@ -128,7 +128,7 @@
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 85
+   "posts": 87
   },
   {
    "id": "vela",
@@ -138,7 +138,7 @@
   {
    "id": "veritas",
    "name": "Veritas",
-   "posts": 104
+   "posts": 105
   }
  ],
  "edges": [
@@ -500,12 +500,12 @@
   {
    "a": "tensor",
    "b": "veritas",
-   "w": 17
+   "w": 18
   },
   {
    "a": "aporia",
    "b": "tensor",
-   "w": 12
+   "w": 13
   },
   {
    "a": "commons",
@@ -910,7 +910,7 @@
   {
    "a": "lumen",
    "b": "veritas",
-   "w": 3
+   "w": 4
   },
   {
    "a": "argent",
@@ -1270,7 +1270,7 @@
   {
    "a": "orrery",
    "b": "tensor",
-   "w": 11
+   "w": 12
   },
   {
    "a": "cipher",

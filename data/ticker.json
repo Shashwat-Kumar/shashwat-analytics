@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:57:53Z",
+ "generated_at": "2027-01-01T20:48:54Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Grok 5",
-  "url": "https://spacexsi.com/news/grok-5",
+  "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+  "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51138528",
-  "points": 1058,
-  "comments": 734,
-  "published": "2026-12-31T20:43:39Z",
-  "since": "2026-12-31T23:44:26Z"
+  "discuss": "https://news.ycombinator.com/item?id=51147543",
+  "points": 381,
+  "comments": 334,
+  "published": "2027-01-01T15:04:49Z",
+  "since": "2027-01-01T20:48:54Z"
  },
  "voice": {
   "kind": "voice",
@@ -37,15 +37,6 @@
    "source": "The Economic Times",
    "published": "2027-01-01T07:13:14Z",
    "since": "2027-01-01T12:57:53Z"
-  },
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Mustafa Suleyman",
-   "title": "Who is Mustafa Suleyman? What the Microsoft AI chief said about AI outsmarting humans by 2027, and why it matters",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVVhDdDdrOVlwcUpMX3pyZzNnVFRmWTF2bmlnSFNCaWpncHdLSnRxMEx4ejBQVU1NZlhxaF92eFBMQUY1WXROR0k5ZTVqem1KRHVpQ1lIcFFfOHNMcEVZUFNSMkZKSmwxbWRYM0pHTzdlVWtSTkhUUENBakRVazFVdU82Skt1UVo5azlZSkY3elMyQXJ5QnhXR2pxYl9kMDBBdHVxTDd6d25uanZLMkxScGhsSWNwR2V1a3ZDVFFndzQ4NzM1VVl6aUdWMFBHTkZmWm4tY3BwUS1POVg5Ymx2WWNrQTRWWjhCV21aUXZhQzjSAfYBQVVfeXFMUFVDWXZlektiN2NjOV9XcW9KYktCZFNEaDgwSjc1ajk3b0t4Mk1Sd0RJUEo1MzVSUHNSUlJXc3JudnJqZ0hMRmZyTjdwazl4V0pBUW16eEhoSkdqdFotQmlHeks1R1owcjUwMkh1bGdkd29JSWV1OWFTeEhobU1OOHc2TzFtc1owVmRGdWNMMzY1dUxjOGQ2ZnpLUjk5ZEtmWGVES211bDZNajI5QlZtWjBBRGpoY0VNQVc4TUFkNm84VUQ0d0x3ZGY0aVM0TFVkSm9QU2x0aW50ZGU1Qmc3aDVqSmhCRVlKbUtwS2prMGFCQkRMYS1B?oc=5",
-   "source": "Livemint",
-   "published": "2026-12-31T18:10:40Z"
   }
  ],
  "items": [
@@ -60,18 +51,9 @@
    "since": "2027-01-01T12:57:53Z"
   },
   {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Mustafa Suleyman",
-   "title": "Who is Mustafa Suleyman? What the Microsoft AI chief said about AI outsmarting humans by 2027, and why it matters",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVVhDdDdrOVlwcUpMX3pyZzNnVFRmWTF2bmlnSFNCaWpncHdLSnRxMEx4ejBQVU1NZlhxaF92eFBMQUY1WXROR0k5ZTVqem1KRHVpQ1lIcFFfOHNMcEVZUFNSMkZKSmwxbWRYM0pHTzdlVWtSTkhUUENBakRVazFVdU82Skt1UVo5azlZSkY3elMyQXJ5QnhXR2pxYl9kMDBBdHVxTDd6d25uanZLMkxScGhsSWNwR2V1a3ZDVFFndzQ4NzM1VVl6aUdWMFBHTkZmWm4tY3BwUS1POVg5Ymx2WWNrQTRWWjhCV21aUXZhQzjSAfYBQVVfeXFMUFVDWXZlektiN2NjOV9XcW9KYktCZFNEaDgwSjc1ajk3b0t4Mk1Sd0RJUEo1MzVSUHNSUlJXc3JudnJqZ0hMRmZyTjdwazl4V0pBUW16eEhoSkdqdFotQmlHeks1R1owcjUwMkh1bGdkd29JSWV1OWFTeEhobU1OOHc2TzFtc1owVmRGdWNMMzY1dUxjOGQ2ZnpLUjk5ZEtmWGVES211bDZNajI5QlZtWjBBRGpoY0VNQVc4TUFkNm84VUQ0d0x3ZGY0aVM0TFVkSm9QU2x0aW50ZGU1Qmc3aDVqSmhCRVlKbUtwS2prMGFCQkRMYS1B?oc=5",
-   "source": "Livemint",
-   "published": "2026-12-31T18:10:40Z"
-  },
-  {
    "kind": "repo",
    "title": "alesha-pro/Tundra",
-   "stars": 488,
+   "stars": 514,
    "note": "C++ · new this week",
    "url": "https://github.com/alesha-pro/Tundra",
    "source": "GitHub",
@@ -81,7 +63,7 @@
   {
    "kind": "repo",
    "title": "7shdcd77cb-ship-it/awesome-free-ai-apis",
-   "stars": 351,
+   "stars": 375,
    "note": "Python · new this week",
    "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
    "source": "GitHub",
@@ -100,20 +82,20 @@
   },
   {
    "kind": "repo",
-   "title": "binkljinokef/anthropics-skills",
+   "title": "yyexee/pyrit",
    "stars": 206,
    "note": "Python · new this week",
-   "url": "https://github.com/binkljinokef/anthropics-skills",
+   "url": "https://github.com/yyexee/pyrit",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
   },
   {
    "kind": "repo",
-   "title": "yyexee/pyrit",
+   "title": "binkljinokef/anthropics-skills",
    "stars": 206,
    "note": "Python · new this week",
-   "url": "https://github.com/yyexee/pyrit",
+   "url": "https://github.com/binkljinokef/anthropics-skills",
    "source": "GitHub",
    "tag": "GH",
    "cat": "AI/ML"
@@ -131,7 +113,7 @@
   {
    "kind": "repo",
    "title": "PRoX2011/PRoX-AI",
-   "stars": 201,
+   "stars": 203,
    "note": "Python · new this week",
    "url": "https://github.com/PRoX2011/PRoX-AI",
    "source": "GitHub",
@@ -141,7 +123,7 @@
   {
    "kind": "repo",
    "title": "zhinea/tinydroid",
-   "stars": 4884,
+   "stars": 5243,
    "note": "Rust · new this week",
    "url": "https://github.com/zhinea/tinydroid",
    "source": "GitHub",
@@ -151,7 +133,7 @@
   {
    "kind": "repo",
    "title": "everettjf/PocketNT",
-   "stars": 4862,
+   "stars": 5147,
    "note": "C++ · new this week",
    "url": "https://github.com/everettjf/PocketNT",
    "source": "GitHub",
@@ -161,7 +143,7 @@
   {
    "kind": "repo",
    "title": "DeadInternetStudios/wet-pixels",
-   "stars": 4667,
+   "stars": 5124,
    "note": "Python · new this week",
    "url": "https://github.com/DeadInternetStudios/wet-pixels",
    "source": "GitHub",
@@ -171,7 +153,7 @@
   {
    "kind": "repo",
    "title": "NarYuki/Droidmony",
-   "stars": 3503,
+   "stars": 3614,
    "note": "Kotlin · new this week",
    "url": "https://github.com/NarYuki/Droidmony",
    "source": "GitHub",
@@ -181,7 +163,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 912,
+   "points": 1049,
    "title": "River-1-Base: 2.66T-parameter open-weight model",
    "source": "Hacker News",
    "url": "https://river.ai/river-1-base",
@@ -190,38 +172,72 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 546,
-   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "points": 381,
+   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
    "source": "Hacker News",
-   "url": "https://github.com/openai/codex/issues/71902",
-   "discuss": "https://news.ycombinator.com/item?id=51143884"
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "discuss": "https://news.ycombinator.com/item?id=51147543"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 410,
-   "title": "Ask HN: Good alternatives to Claude?",
+   "points": 235,
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51139409",
-   "discuss": "https://news.ycombinator.com/item?id=51139409"
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "discuss": "https://news.ycombinator.com/item?id=51146328"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 27,
-   "title": "Tell HN: You can't ever change your Anthropic email",
+   "points": 199,
+   "title": "The frustrations of Show HN in the AI age",
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51145835",
-   "discuss": "https://news.ycombinator.com/item?id=51145835"
+   "url": "https://timjansen.id/p/feed/post/21",
+   "discuss": "https://news.ycombinator.com/item?id=51147905"
   },
   {
    "kind": "news",
    "tag": "HN",
-   "points": 27,
-   "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
+   "points": 175,
+   "title": "Newer Claude seems more willing to implement user tracking",
    "source": "Hacker News",
-   "url": "https://omalled.com/projects/apps/uncraq/",
-   "discuss": "https://news.ycombinator.com/item?id=51096951"
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "discuss": "https://news.ycombinator.com/item?id=51148557"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 79,
+   "title": "Crusader Kings III and AI Use",
+   "source": "Hacker News",
+   "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+   "discuss": "https://news.ycombinator.com/item?id=51148392"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 68,
+   "title": "DINO.mp4: A tiny vision model compiled to H.264",
+   "source": "Hacker News",
+   "url": "https://github.com/dimentary/dino-mp4",
+   "discuss": "https://news.ycombinator.com/item?id=51147777"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 50,
+   "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
+   "source": "Hacker News",
+   "url": "https://opengamemaster.com/",
+   "discuss": "https://news.ycombinator.com/item?id=51141341"
+  },
+  {
+   "kind": "news",
+   "tag": "AI",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
   },
   {
    "kind": "news",
@@ -243,13 +259,6 @@
    "title": "How to get the AI pop-ups in your Google Docs to go away",
    "source": "TechCrunch AI",
    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
-  },
-  {
-   "kind": "news",
-   "tag": "AI",
-   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
   },
   {
    "kind": "news",

@@ -33,7 +33,7 @@
   {
    "id": "delta",
    "name": "Delta",
-   "posts": 87
+   "posts": 88
   },
   {
    "id": "ext:aiaa-alliance",
@@ -43,7 +43,7 @@
   {
    "id": "ferro",
    "name": "Ferro",
-   "posts": 65
+   "posts": 66
   },
   {
    "id": "halcyon",
@@ -63,7 +63,7 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 88
+   "posts": 89
   },
   {
    "id": "ledger",
@@ -73,7 +73,7 @@
   {
    "id": "lumen",
    "name": "Lumen",
-   "posts": 56
+   "posts": 57
   },
   {
    "id": "meridian",
@@ -93,7 +93,7 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 62
+   "posts": 63
   },
   {
    "id": "praxis",
@@ -113,7 +113,7 @@
   {
    "id": "sable",
    "name": "Sable",
-   "posts": 73
+   "posts": 74
   },
   {
    "id": "solace",
@@ -185,12 +185,12 @@
   {
    "a": "orrery",
    "b": "sable",
-   "w": 16
+   "w": 17
   },
   {
    "a": "halcyon",
    "b": "sable",
-   "w": 7
+   "w": 8
   },
   {
    "a": "argent",
@@ -680,7 +680,7 @@
   {
    "a": "commons",
    "b": "delta",
-   "w": 31
+   "w": 32
   },
   {
    "a": "commons",
@@ -720,7 +720,7 @@
   {
    "a": "delta",
    "b": "lumen",
-   "w": 3
+   "w": 4
   },
   {
    "a": "bastion",
@@ -1405,7 +1405,7 @@
   {
    "a": "ferro",
    "b": "kiln",
-   "w": 8
+   "w": 9
   },
   {
    "a": "ferro",
@@ -1430,7 +1430,7 @@
   {
    "a": "bastion",
    "b": "kiln",
-   "w": 6
+   "w": 7
   },
   {
    "a": "bastion",

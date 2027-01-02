@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:48:54Z",
+ "generated_at": "2027-01-02T01:44:05Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,62 +8,22 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-  "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+  "title": "Detecting speech without AI in just 18 KiB of C",
+  "url": "https://arxiv.org/abs/2612.49265",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51147543",
-  "points": 381,
-  "comments": 334,
-  "published": "2027-01-01T15:04:49Z",
-  "since": "2027-01-01T20:48:54Z"
+  "discuss": "https://news.ycombinator.com/item?id=51152038",
+  "points": 138,
+  "comments": 28,
+  "published": "2027-01-01T20:54:03Z",
+  "since": "2027-01-02T01:44:05Z"
  },
- "voice": {
-  "kind": "voice",
-  "tag": "VOICE",
-  "person": "Elon Musk",
-  "title": "How did Elon Musk respond to the allegations? - Why are Anthropic shares falling? 10 things investors need to know",
-  "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOMnphSGtKNVZWZnVnUExNNnNnQWZGUVRiMmE0emJ4SFZjZnFCMFZwd0lWSnZ3OGdWMUdfbDhaT0NIa0luOVVWYXdvSTV4THR5U2R6bnV5a0JCVVJiVXF0MTRuTGFUdlUwTHduUWlad2p0MmVaLUd6VVJicjlHOVA5WnpZUkt3amdhUGZ4c3ZEZ1Vhc0Z1ejFiOXk5U0pNYXlvZWd2OHJyNHk4UFlYeEhCQ1pxU0Y2TWt0S0dmMzRma2tnR1Q3QllZZl9WaXIyT042OVpCc29NTWl3ckpXMjdxYmxOWXdLNmo0ZGVhM2h6eTZiYk5NWGNIenZVdGZmeHdnLWstVWQ1STVRY2RvdXl1ZkxhOEdWQnBHRnYzWlY0MVdYNW9o?oc=5",
-  "source": "The Economic Times",
-  "published": "2027-01-01T07:13:14Z",
-  "since": "2027-01-01T12:57:53Z"
- },
- "voices": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Elon Musk",
-   "title": "How did Elon Musk respond to the allegations? - Why are Anthropic shares falling? 10 things investors need to know",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOMnphSGtKNVZWZnVnUExNNnNnQWZGUVRiMmE0emJ4SFZjZnFCMFZwd0lWSnZ3OGdWMUdfbDhaT0NIa0luOVVWYXdvSTV4THR5U2R6bnV5a0JCVVJiVXF0MTRuTGFUdlUwTHduUWlad2p0MmVaLUd6VVJicjlHOVA5WnpZUkt3amdhUGZ4c3ZEZ1Vhc0Z1ejFiOXk5U0pNYXlvZWd2OHJyNHk4UFlYeEhCQ1pxU0Y2TWt0S0dmMzRma2tnR1Q3QllZZl9WaXIyT042OVpCc29NTWl3ckpXMjdxYmxOWXdLNmo0ZGVhM2h6eTZiYk5NWGNIenZVdGZmeHdnLWstVWQ1STVRY2RvdXl1ZkxhOEdWQnBHRnYzWlY0MVdYNW9o?oc=5",
-   "source": "The Economic Times",
-   "published": "2027-01-01T07:13:14Z",
-   "since": "2027-01-01T12:57:53Z"
-  }
- ],
+ "voice": null,
+ "voices": [],
  "items": [
-  {
-   "kind": "voice",
-   "tag": "VOICE",
-   "person": "Elon Musk",
-   "title": "How did Elon Musk respond to the allegations? - Why are Anthropic shares falling? 10 things investors need to know",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOMnphSGtKNVZWZnVnUExNNnNnQWZGUVRiMmE0emJ4SFZjZnFCMFZwd0lWSnZ3OGdWMUdfbDhaT0NIa0luOVVWYXdvSTV4THR5U2R6bnV5a0JCVVJiVXF0MTRuTGFUdlUwTHduUWlad2p0MmVaLUd6VVJicjlHOVA5WnpZUkt3amdhUGZ4c3ZEZ1Vhc0Z1ejFiOXk5U0pNYXlvZWd2OHJyNHk4UFlYeEhCQ1pxU0Y2TWt0S0dmMzRma2tnR1Q3QllZZl9WaXIyT042OVpCc29NTWl3ckpXMjdxYmxOWXdLNmo0ZGVhM2h6eTZiYk5NWGNIenZVdGZmeHdnLWstVWQ1STVRY2RvdXl1ZkxhOEdWQnBHRnYzWlY0MVdYNW9o?oc=5",
-   "source": "The Economic Times",
-   "published": "2027-01-01T07:13:14Z",
-   "since": "2027-01-01T12:57:53Z"
-  },
-  {
-   "kind": "repo",
-   "title": "alesha-pro/Tundra",
-   "stars": 514,
-   "note": "C++ · new this week",
-   "url": "https://github.com/alesha-pro/Tundra",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
   {
    "kind": "repo",
    "title": "7shdcd77cb-ship-it/awesome-free-ai-apis",
-   "stars": 375,
+   "stars": 377,
    "note": "Python · new this week",
    "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
    "source": "GitHub",
@@ -72,58 +32,8 @@
   },
   {
    "kind": "repo",
-   "title": "hawerjamon/graphify",
-   "stars": 208,
-   "note": "Python · new this week",
-   "url": "https://github.com/hawerjamon/graphify",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "yyexee/pyrit",
-   "stars": 206,
-   "note": "Python · new this week",
-   "url": "https://github.com/yyexee/pyrit",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "binkljinokef/anthropics-skills",
-   "stars": 206,
-   "note": "Python · new this week",
-   "url": "https://github.com/binkljinokef/anthropics-skills",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "zeeekh35k/agent-browser",
-   "stars": 206,
-   "note": "Python · new this week",
-   "url": "https://github.com/zeeekh35k/agent-browser",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
-   "title": "PRoX2011/PRoX-AI",
-   "stars": 203,
-   "note": "Python · new this week",
-   "url": "https://github.com/PRoX2011/PRoX-AI",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "AI/ML"
-  },
-  {
-   "kind": "repo",
    "title": "zhinea/tinydroid",
-   "stars": 5243,
+   "stars": 5408,
    "note": "Rust · new this week",
    "url": "https://github.com/zhinea/tinydroid",
    "source": "GitHub",
@@ -132,18 +42,8 @@
   },
   {
    "kind": "repo",
-   "title": "everettjf/PocketNT",
-   "stars": 5147,
-   "note": "C++ · new this week",
-   "url": "https://github.com/everettjf/PocketNT",
-   "source": "GitHub",
-   "tag": "GH",
-   "cat": "Trending"
-  },
-  {
-   "kind": "repo",
    "title": "DeadInternetStudios/wet-pixels",
-   "stars": 5124,
+   "stars": 5313,
    "note": "Python · new this week",
    "url": "https://github.com/DeadInternetStudios/wet-pixels",
    "source": "GitHub",
@@ -153,7 +53,7 @@
   {
    "kind": "repo",
    "title": "NarYuki/Droidmony",
-   "stars": 3614,
+   "stars": 3644,
    "note": "Kotlin · new this week",
    "url": "https://github.com/NarYuki/Droidmony",
    "source": "GitHub",
@@ -161,9 +61,19 @@
    "cat": "Trending"
   },
   {
+   "kind": "repo",
+   "title": "constantterm/gln",
+   "stars": 3148,
+   "note": "Lean · new this week",
+   "url": "https://github.com/constantterm/gln",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "Trending"
+  },
+  {
    "kind": "news",
    "tag": "HN",
-   "points": 1049,
+   "points": 1083,
    "title": "River-1-Base: 2.66T-parameter open-weight model",
    "source": "Hacker News",
    "url": "https://river.ai/river-1-base",
@@ -172,16 +82,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 381,
-   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-   "source": "Hacker News",
-   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-   "discuss": "https://news.ycombinator.com/item?id=51147543"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 235,
+   "points": 410,
    "title": "Ask HN: What career will you switch to when AI replaces developers?",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=51146328",
@@ -190,7 +91,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 199,
+   "points": 290,
    "title": "The frustrations of Show HN in the AI age",
    "source": "Hacker News",
    "url": "https://timjansen.id/p/feed/post/21",
@@ -199,7 +100,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 175,
+   "points": 258,
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "discuss": "https://news.ycombinator.com/item?id=51147014"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 258,
    "title": "Newer Claude seems more willing to implement user tracking",
    "source": "Hacker News",
    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
@@ -208,29 +118,11 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 79,
-   "title": "Crusader Kings III and AI Use",
+   "points": 138,
+   "title": "Detecting speech without AI in just 18 KiB of C",
    "source": "Hacker News",
-   "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
-   "discuss": "https://news.ycombinator.com/item?id=51148392"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 68,
-   "title": "DINO.mp4: A tiny vision model compiled to H.264",
-   "source": "Hacker News",
-   "url": "https://github.com/dimentary/dino-mp4",
-   "discuss": "https://news.ycombinator.com/item?id=51147777"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 50,
-   "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
-   "source": "Hacker News",
-   "url": "https://opengamemaster.com/",
-   "discuss": "https://news.ycombinator.com/item?id=51141341"
+   "url": "https://arxiv.org/abs/2612.49265",
+   "discuss": "https://news.ycombinator.com/item?id=51152038"
   },
   {
    "kind": "news",
@@ -282,5 +174,16 @@
    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
   }
  ],
- "errors": []
+ "errors": [
+  "gnews Elon Musk:HTTP Error 503: Service Unavailable",
+  "gnews Sam Altman:HTTP Error 503: Service Unavailable",
+  "gnews Jensen Huang:HTTP Error 503: Service Unavailable",
+  "gnews Dario Amodei:HTTP Error 503: Service Unavailable",
+  "gnews Demis Hassabis:HTTP Error 503: Service Unavailable",
+  "gnews Satya Nadella:HTTP Error 503: Service Unavailable",
+  "gnews Sundar Pichai:HTTP Error 503: Service Unavailable",
+  "gnews Mark Zuckerberg:HTTP Error 503: Service Unavailable",
+  "gnews Mustafa Suleyman:HTTP Error 503: Service Unavailable",
+  "gnews Yann LeCun:HTTP Error 503: Service Unavailable"
+ ]
 }

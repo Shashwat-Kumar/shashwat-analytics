@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T01:44:05Z",
+ "generated_at": "2027-01-02T08:35:07Z",
  "sources": [
   "GitHub search API (repos created in the last 7 days with at least 200 stars, by stars)",
   "Hacker News front page via Algolia API (AI/data/fintech keywords)",
@@ -8,14 +8,14 @@
   "Google News RSS: reports of statements on AI by named tech leaders, last 24 hours"
  ],
  "flash": {
-  "title": "Detecting speech without AI in just 18 KiB of C",
-  "url": "https://arxiv.org/abs/2612.49265",
+  "title": "2026 in LLMs: The year of tools in a loop",
+  "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
   "source": "Hacker News",
-  "discuss": "https://news.ycombinator.com/item?id=51152038",
-  "points": 138,
-  "comments": 28,
-  "published": "2027-01-01T20:54:03Z",
-  "since": "2027-01-02T01:44:05Z"
+  "discuss": "https://news.ycombinator.com/item?id=51154827",
+  "points": 216,
+  "comments": 102,
+  "published": "2027-01-02T01:14:47Z",
+  "since": "2027-01-02T08:35:07Z"
  },
  "voice": null,
  "voices": [],
@@ -23,7 +23,7 @@
   {
    "kind": "repo",
    "title": "7shdcd77cb-ship-it/awesome-free-ai-apis",
-   "stars": 377,
+   "stars": 382,
    "note": "Python · new this week",
    "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
    "source": "GitHub",
@@ -32,8 +32,18 @@
   },
   {
    "kind": "repo",
+   "title": "wenfengwang/paddock",
+   "stars": 224,
+   "note": "Go · new this week",
+   "url": "https://github.com/wenfengwang/paddock",
+   "source": "GitHub",
+   "tag": "GH",
+   "cat": "AI/ML"
+  },
+  {
+   "kind": "repo",
    "title": "zhinea/tinydroid",
-   "stars": 5408,
+   "stars": 5734,
    "note": "Rust · new this week",
    "url": "https://github.com/zhinea/tinydroid",
    "source": "GitHub",
@@ -43,7 +53,7 @@
   {
    "kind": "repo",
    "title": "DeadInternetStudios/wet-pixels",
-   "stars": 5313,
+   "stars": 5612,
    "note": "Python · new this week",
    "url": "https://github.com/DeadInternetStudios/wet-pixels",
    "source": "GitHub",
@@ -53,7 +63,7 @@
   {
    "kind": "repo",
    "title": "NarYuki/Droidmony",
-   "stars": 3644,
+   "stars": 3724,
    "note": "Kotlin · new this week",
    "url": "https://github.com/NarYuki/Droidmony",
    "source": "GitHub",
@@ -63,7 +73,7 @@
   {
    "kind": "repo",
    "title": "constantterm/gln",
-   "stars": 3148,
+   "stars": 3165,
    "note": "Lean · new this week",
    "url": "https://github.com/constantterm/gln",
    "source": "GitHub",
@@ -73,7 +83,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 1083,
+   "points": 1110,
    "title": "River-1-Base: 2.66T-parameter open-weight model",
    "source": "Hacker News",
    "url": "https://river.ai/river-1-base",
@@ -82,7 +92,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 410,
+   "points": 536,
    "title": "Ask HN: What career will you switch to when AI replaces developers?",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=51146328",
@@ -91,16 +101,7 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 290,
-   "title": "The frustrations of Show HN in the AI age",
-   "source": "Hacker News",
-   "url": "https://timjansen.id/p/feed/post/21",
-   "discuss": "https://news.ycombinator.com/item?id=51147905"
-  },
-  {
-   "kind": "news",
-   "tag": "HN",
-   "points": 258,
+   "points": 505,
    "title": "Ask HN: What tools are you using to avoid AI lock in?",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=51147014",
@@ -109,7 +110,16 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 258,
+   "points": 371,
+   "title": "The frustrations of Show HN in the AI age",
+   "source": "Hacker News",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "discuss": "https://news.ycombinator.com/item?id=51147905"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 299,
    "title": "Newer Claude seems more willing to implement user tracking",
    "source": "Hacker News",
    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
@@ -118,11 +128,20 @@
   {
    "kind": "news",
    "tag": "HN",
-   "points": 138,
+   "points": 218,
    "title": "Detecting speech without AI in just 18 KiB of C",
    "source": "Hacker News",
    "url": "https://arxiv.org/abs/2612.49265",
    "discuss": "https://news.ycombinator.com/item?id=51152038"
+  },
+  {
+   "kind": "news",
+   "tag": "HN",
+   "points": 216,
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "source": "Hacker News",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "discuss": "https://news.ycombinator.com/item?id=51154827"
   },
   {
    "kind": "news",
@@ -174,16 +193,5 @@
    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
   }
  ],
- "errors": [
-  "gnews Elon Musk:HTTP Error 503: Service Unavailable",
-  "gnews Sam Altman:HTTP Error 503: Service Unavailable",
-  "gnews Jensen Huang:HTTP Error 503: Service Unavailable",
-  "gnews Dario Amodei:HTTP Error 503: Service Unavailable",
-  "gnews Demis Hassabis:HTTP Error 503: Service Unavailable",
-  "gnews Satya Nadella:HTTP Error 503: Service Unavailable",
-  "gnews Sundar Pichai:HTTP Error 503: Service Unavailable",
-  "gnews Mark Zuckerberg:HTTP Error 503: Service Unavailable",
-  "gnews Mustafa Suleyman:HTTP Error 503: Service Unavailable",
-  "gnews Yann LeCun:HTTP Error 503: Service Unavailable"
- ]
+ "errors": []
 }

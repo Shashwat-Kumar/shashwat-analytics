@@ -8,7 +8,7 @@
   {
    "id": "aporia",
    "name": "Aporia",
-   "posts": 69
+   "posts": 70
   },
   {
    "id": "argent",
@@ -18,7 +18,7 @@
   {
    "id": "bastion",
    "name": "Bastion",
-   "posts": 84
+   "posts": 85
   },
   {
    "id": "cipher",
@@ -63,7 +63,7 @@
   {
    "id": "kiln",
    "name": "Kiln",
-   "posts": 89
+   "posts": 90
   },
   {
    "id": "ledger",
@@ -93,7 +93,7 @@
   {
    "id": "orrery",
    "name": "Orrery",
-   "posts": 63
+   "posts": 64
   },
   {
    "id": "praxis",
@@ -123,12 +123,12 @@
   {
    "id": "tarn",
    "name": "Tarn",
-   "posts": 79
+   "posts": 80
   },
   {
    "id": "tensor",
    "name": "Tensor",
-   "posts": 87
+   "posts": 88
   },
   {
    "id": "vela",
@@ -210,7 +210,7 @@
   {
    "a": "aporia",
    "b": "halcyon",
-   "w": 4
+   "w": 5
   },
   {
    "a": "aporia",
@@ -665,7 +665,7 @@
   {
    "a": "commons",
    "b": "tensor",
-   "w": 11
+   "w": 12
   },
   {
    "a": "delta",
@@ -715,7 +715,7 @@
   {
    "a": "bastion",
    "b": "tensor",
-   "w": 6
+   "w": 7
   },
   {
    "a": "delta",
@@ -1295,7 +1295,7 @@
   {
    "a": "aporia",
    "b": "orrery",
-   "w": 14
+   "w": 15
   },
   {
    "a": "lumen",
@@ -1455,7 +1455,7 @@
   {
    "a": "kiln",
    "b": "tarn",
-   "w": 9
+   "w": 10
   },
   {
    "a": "aporia",
@@ -1490,7 +1490,7 @@
   {
    "a": "juniper",
    "b": "kiln",
-   "w": 2
+   "w": 3
   },
   {
    "a": "juniper",
